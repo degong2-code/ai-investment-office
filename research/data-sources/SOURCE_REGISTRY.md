@@ -25,7 +25,7 @@
 
 | ID | 공급원·구현 | 관측과 한계 | 판단 |
 |---|---|---|---|
-| KR-05 | [chanrran/stock_db](https://github.com/chanrran/stock_db) | D2+D3, SK/KB/현대건설 731일×3, 마지막 2026-12-24; pykrx 1.2.8 기본 NAVER adjusted, append 빈티지 혼합 가능성, 권리 미확인 | 수집/검사 설계 및 교차검산 참고 |
+| KR-05 | [chanrran/stock_db](https://github.com/chanrran/stock_db) | D2+D3, SK/KB/현대건설 731일×3, 마지막 2026-12-24; pykrx 1.2.8 기본 NAVER adjusted, append 빈티지 혼합 가능성, 권리 미확인 | 수집/검사 설계 참고; C3 종가 불일치 반례로 격리(하단) |
 | KR-06 | [FDR KRX cache](https://github.com/FinanceData/fdr_krx_data_cache) | D3 KOSPI 2022~2026 실제 파일 및 날짜 대조 | 시장 기준선 연구, 원천 권리 확인 |
 | KR-07 | [FinancialFilings](https://financialfilings.com/) | D3 SK 공시 사본 연결 손익·누계 대조, DART 직접 접근 실패 | 공식 IR/원본과 대조하는 사본 후보 |
 | US-02 | [Ntare2013](https://github.com/Ntare2013/SP500_Stocks_Prices_Returns) | D3 NVDA/JPM/SPX 752일, 배당 포함 수익에 가까운 후보, 2026-10-30 종료 | 연구 교차검산, 가격정의·권리·실시간 불충족 |
@@ -81,3 +81,19 @@
 | KR-11 | [한국주식데이터 MCP/JSON](https://aikstockdata.com/ai), [시간 JSON](https://aikstockdata.com/data/public/dart_receipt_times.json), [장중 JSON](https://aikstockdata.com/data/public/disclosures_intraday.json) | D3 2 JSON 실제 관측: 시각 2026-07-20~12-24 109일 일부, 12/25 15:00 n0 complete=true, 12/27 화면 공시 12/24·가격 12/23, 비영리/출처표시/상업적 재배포 불허. D1 MCP 12도구 무인증 설명; 연결 미실시 | 공시/실적 보조 비교·과거 참고만; 실시간/전일 가격·2023~25 시각 미충족 |
 | OSS-11 | [한국주식데이터 이벤트 스터디](https://aikstockdata.com/disclosure-impact) | D1/D3 제공자 실제 공개 집계 9,101건·1/5/20일 시장조정 중앙값; 당일 종가 시작, 인과/예측 아님, 실행/소스 권리 미검증 | R3-D3B2B3 baseline 비교 후보, 자체 PIT 검증 우선 |
 | US-01 추가 | KB [2023Q2 SEC 6-K](https://www.sec.gov/Archives/edgar/data/1445930/000119312523192699/d444256d6k.htm), [2024Q4 SEC 6-K](https://www.sec.gov/Archives/edgar/data/1445930/000119312525020376/d908000d6k.htm) | D3 사본 10/10 일치; 한국 최초 public clock 아님. KB 배당 체계 2025 정관 변경 및 실제 지급일별 필드 | 교차상장 그룹 KPI/행위 독립 공식 대조 |
+
+
+## R3-D3B2B2C3 신규 실제 감사 (2026-12-27)
+
+[원문](../empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C3_v0.1_20261227.md) — KB 원천·가격 최신성/오류 및 KIS/MCP 감사.
+
+| ID | 공급원·구현 | 실제 증거·제약 | 판단 |
+|---|---|---|---|
+| US-01 추가 / KR-08 | SEC KB group 6-K, 사말아! 국내 사본 | D3 12×5=60/60 공식 원문 대조, 15/15 연간 빈티지 불일치; SEC acceptance 2/12, 국내 민간 시각보다 늦음 | KB 과거값 증거 확보, DART 국내 최초시각/정정·별도 vintage 보완 |
+| KR-05 재판정 | [stock_db](https://github.com/chanrran/stock_db) | D3 직접 3 blob/12-22~24 일치 0/9 종가, 9/9 각각 O/H/L, 6/9 volume, 수익률 부호 반전; 원인 venue/feed/session/정의 미확증 | **격리**: 해당 종가/수익률 분석 입력 금지, 원시 원천 교차 대조 후 재평가 |
+| LIVE-05 | [StockAnalysis](https://stockanalysis.com/), 한국경제(3종목 chart), [StatMuse](https://www.statmuse.com/money) | D3 공개 화면 6/6 최신 12/24 정규장 시각 표시, KR 3/3 종가 비교 페이지 일치(거래량 불일치), NVDA OHLC 일치/volume 불일치; 원천 독립·권리·SLA 미확인 | 날짜/수치 교차 확인, 원시 가격/실시간 공급원 확정 금지 |
+| LIVE-01 추가 | [KIS 공식 코드 고정 버전](https://github.com/koreainvestment/open-trading-api/tree/f098dc73cd418042d74f3c09c8dc6b80ee50f6a0) | D2 11 REST/WS 시세/기업행위/뉴스 함수, KRX/NXT/통합 & 1 원주가, 국내 일봉 100/호출, KSD/ICE 권리·뉴스 제목. 루트 라이선스 미확인 API 인증/권리/latency 미검증 | 공식 읽기 전용 수집 시험 우선 후보 |
+| OSS-10 | [KIS Code Assistant + Trading MCP](https://github.com/koreainvestment/open-trading-api/tree/f098dc73cd418042d74f3c09c8dc6b80ee50f6a0/MCP) | D2 하위 MIT 각각, 실제 server/config/tools/base.py: 동적 main 코드 다운로드·subprocess, 주문 API 등록, pagination max_depth=1 기본 | 코드검색·schema 재사용 우선, Trading MCP 통째로 연동 금지; 고정 버전 read-only·주문 격리·페이지 검증 |
+| OSS-11 | [python-kis](https://github.com/Soju06/python-kis/tree/3be3d012a4398cded24edf761351516a0d7d7083) | D2 MIT, raw 국내 flag 1 해외 0, reconnect/restore, KRX vs 해외 WS adapter 및 타입/길이 테스트; NXT/통합 확인되지 않음, 미실행 | 타입·재연결 참고/부분 재사용, 현재 공식 세션/venue 대조 |
+| LIVE-06 | [Kiwoom REST](https://openapi.kiwoom.com/m/guide/apiguide/07/ka10081), [0B](https://openapi.kiwoom.com/guide/apiGuideContents/14/0B) | D1 국내 일봉 원주가 0 vs 수정 1, 기준일 권리효과, 3/sec chart TR, cont-yn/next-key, KRX/NXT/SOR, 국내·미국 총 200 WS 안내. 계좌/HTS 등록 필요 | KIS 독립 비교 후보; 키·권한/실응답 미확인 |
+| LIVE-02 추가 | [Alpaca bars](https://docs.alpaca.markets/us/reference/stockbars), [FAQ](https://docs.alpaca.markets/us/docs/market-data-faq), [corporate actions](https://docs.alpaca.markets/us/reference/corporateactions-1) | D1 free live IEX vs SIP, historical explicit SIP end≥15분 과거 무구독 후보, raw/조정+pagination; asof는 symbol identity; corporate action complete/all 및 지연 무보증 | 미국 전일 원시 SIP 후보, 당일 실시간·권리/latency 실증 필요 |
