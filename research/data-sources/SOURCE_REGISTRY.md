@@ -64,3 +64,20 @@
 | KR-08 | [Samara KB 공시목록](https://samara.kr/company/00688996/disclosures), [현대건설 공시목록](https://samara.kr/company/00164478/disclosures) | D3 24개 사본 날짜 후보, 2 현대건설 DART 헤더·원문 표 사본; AI 요약/표 추출 오차·권리·실시간 미검증 | 후보 검증에만 이용, 원문·접수번호·최초시각 추가 확인 |
 | KR-03 추가 | [OpenDART list](https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001), 회사 IR | D1 rcept_dt 날짜만/키/정정 포함 옵션; D3 현대건설 헤더 2 및 KB PDF 일부. 공식 현대건설 IR 게시 27/14일 후 | DART/KIND/IR 원천 대조·시각 및 실시간 수신 별도; 국내 24 전체 원문 미확증 |
 | NEWS-02 | [SEC RSS](https://www.sec.gov/files/about/secrss.shtml), [structured RSS](https://www.sec.gov/data-research/structured-data/structured-disclosure-rss-feeds) | D1 latest/company/form, structured RSS 10분; 실시간 뉴스 전체/원문 수신 미검증 | 이벤트 백업 후보, 주 경로 실측 필요 |
+
+
+## R3-D3B2B2C2 신규 실제 감사 (2026-12-27)
+
+[연구 원문](../empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C2_v0.1_20261227.md) — 국내 24 공시 ID·사본·비교표 차이, 민간 시각 모순, 기업행위 및 공개 AI 도구.
+
+| ID | 공급원·구현 | 관측과 제약 | 판단 |
+|---|---|---|---|
+| KR-08 추가 | 사말아! 실제 24 공시 표(원문 보고서 ID 표) | D3 24/24 ID·5항목×24, 동일 단위 53/105 차이, 공식 SEC 2×5 대조 일치; 사본 최초 vintage/권리 미확인 | 원천 대조 후보, 단독 확정 금지 |
+| KR-09 | [KRX KIND 상세검색/공시 viewer](https://kind.krx.co.kr/disclosure/details.do?method=searchDetailsMain) | D3 DART ID→KIND 후보 9/24 공식 헤더, 본문 0/24, 시간·정정 미확인 | 공식 정상 UI/허용 경로 원천 후보 |
+| OSS-09 | [krx-kind-data-api](https://github.com/beaten-by-the-market/krx-kind-data-api/tree/aa03c840b700e21de5cf185ea8cb45cb7c46ba80) | D2 parser/endpoint/iframe 문서; 시각·정정 원/후속 구분, long range 0건 문제 보고. 라이선스 명시 미발견 | 설계 참고/권리 확인·실제 호출 전 직접 재사용 유보 |
+| OSS-10 | [krx-kind-py](https://github.com/jaepil-choi/krx-kind-py/tree/2ceecaee9e5f1ed29a427751cef2134722b5b14d) | D2 client/catalog/pagination/문서 refs, 제공자 실행보고 확인; 라이선스 명시 미발견 | 설계 참고, 권리·원천 접근 조건 검증 |
+| NEWS-03 | [AWAKEPLUS](https://www.awakeplus.co.kr/data/view/20250718800158) | D3 16/24 표시 시각; 현대건설 2025Q2 기사보다 약 15분 늦음·순익 귀속 혼용 사례 | 최초 public clock/자동 normalized series 금지, 대조만 |
+| KR-10 | [FSC 주식권리일정정보 V2](https://www.data.go.kr/data/15059609/openapi.do) | D1 REST JSON/XML, D+1 13시 이후, 공공누리 2유형; key 실응답 미검증 | corporate-action 이력 보조, 시의성/권리 제약 |
+| KR-11 | [한국주식데이터 MCP/JSON](https://aikstockdata.com/ai), [시간 JSON](https://aikstockdata.com/data/public/dart_receipt_times.json), [장중 JSON](https://aikstockdata.com/data/public/disclosures_intraday.json) | D3 2 JSON 실제 관측: 시각 2026-07-20~12-24 109일 일부, 12/25 15:00 n0 complete=true, 12/27 화면 공시 12/24·가격 12/23, 비영리/출처표시/상업적 재배포 불허. D1 MCP 12도구 무인증 설명; 연결 미실시 | 공시/실적 보조 비교·과거 참고만; 실시간/전일 가격·2023~25 시각 미충족 |
+| OSS-11 | [한국주식데이터 이벤트 스터디](https://aikstockdata.com/disclosure-impact) | D1/D3 제공자 실제 공개 집계 9,101건·1/5/20일 시장조정 중앙값; 당일 종가 시작, 인과/예측 아님, 실행/소스 권리 미검증 | R3-D3B2B3 baseline 비교 후보, 자체 PIT 검증 우선 |
+| US-01 추가 | KB [2023Q2 SEC 6-K](https://www.sec.gov/Archives/edgar/data/1445930/000119312523192699/d444256d6k.htm), [2024Q4 SEC 6-K](https://www.sec.gov/Archives/edgar/data/1445930/000119312525020376/d908000d6k.htm) | D3 사본 10/10 일치; 한국 최초 public clock 아님. KB 배당 체계 2025 정관 변경 및 실제 지급일별 필드 | 교차상장 그룹 KPI/행위 독립 공식 대조 |
