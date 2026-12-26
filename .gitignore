@@ -1,0 +1,32 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets/
+# Private runtime, financial data and user records
+local/
+private/
+portfolio-private/
+data/
+raw-data/
+artifacts/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+# development
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db

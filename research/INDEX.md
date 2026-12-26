@@ -1,0 +1,21 @@
+# 연구 색인
+
+기준일: 2026-12-27 (KST). 원문별 관측·검증 한계와 다음 연구를 반드시 함께 읽는다. 아래 8건은 2026-12-26 연구 결과를 이관한 것이다. 정본은 향후 변경 이력을 추적하고, 연구 보고서는 작성 시점의 근거/한계를 보존한다. 제품 정본 외 7건의 연구 보고서는 확정된 매매 전략이 아니다.
+
+| 날짜 | 문서 | 내용과 검증 범위 |
+|---|---|---|
+| 2026-12-26 | [AI_INVESTMENT_OFFICE_PRODUCT_CANON_v0.2_20261226.md](../docs/PROJECT_CANON.md) | 제품 정본 v0.2 — 사용자 합의 방향·후보 설계·가상 조건 테스트. 실제 운영 미검증 |
+| 2026-12-26 | [AI_INVESTMENT_OFFICE_DATA_SOURCE_RESEARCH_v0.1_20261226.md](data-sources/AI_INVESTMENT_OFFICE_DATA_SOURCE_RESEARCH_v0.1_20261226.md) | R2 — 공급원 예비 연구; 실제 접근/가격/권한 미검증 |
+| 2026-12-26 | [AI_INVESTMENT_OFFICE_STRATEGY_RESEARCH_R3A_v0.1_20261226.md](investment-strategies/AI_INVESTMENT_OFFICE_STRATEGY_RESEARCH_R3A_v0.1_20261226.md) | R3-A — 전략 연구 지도; 문헌·코드 검토, 실증 미완료 |
+| 2026-12-26 | [AI_INVESTMENT_OFFICE_LONG_TERM_METHODS_R3B1_v0.1_20261226.md](investment-strategies/AI_INVESTMENT_OFFICE_LONG_TERM_METHODS_R3B1_v0.1_20261226.md) | R3-B1 — 장기 가치/팩터 방법론과 가상 검산 |
+| 2026-12-26 | [AI_INVESTMENT_OFFICE_PRICE_DRIVERS_R3D1_v0.1_20261226.md](price-drivers/AI_INVESTMENT_OFFICE_PRICE_DRIVERS_R3D1_v0.1_20261226.md) | R3-D1 — 주가 영향 요소·가설 지도 |
+| 2026-12-26 | [AI_INVESTMENT_OFFICE_CORPORATE_INDUSTRY_R3D2_v0.1_20261226.md](fundamental-analysis/AI_INVESTMENT_OFFICE_CORPORATE_INDUSTRY_R3D2_v0.1_20261226.md) | R3-D2 — 기업·산업·실적/기대 분석 규약, 가상 계산 |
+| 2026-12-26 | [AI_INVESTMENT_OFFICE_CROSS_MARKET_SECTOR_R3D3A_v0.1_20261226.md](macro-analysis/AI_INVESTMENT_OFFICE_CROSS_MARKET_SECTOR_R3D3A_v0.1_20261226_public.md) | R3-D3A — 외부시장·업종 실증 문헌과 미국 소표본 검산; 원시 관측값 44행 비공개 |
+| 2026-12-26 | [AI_INVESTMENT_OFFICE_SECTOR_FUNDAMENTAL_R3D3B1_v0.1_20261226.md](sector-analysis/AI_INVESTMENT_OFFICE_SECTOR_FUNDAMENTAL_R3D3B1_v0.1_20261226.md) | R3-D3B1 — 업종별 기업 내부 실적 영향, 실제 발표 사례 및 후보 KPI |
+
+## 이관 검증
+- [MIGRATION_MANIFEST.md](MIGRATION_MANIFEST.md): 로컬 원본/공개본 SHA-256 및 이관 범위. 원문 미확인 상태에서 요약으로 재구성하지 않았다. D3A 공개본에서는 원시 관측값만 공개하지 않으며 자료 URL, 기간, 산식, 제한, 결과를 보존한다.
+- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R3-D3B2. R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
+
+## 회차 추가 형식
+회차 ID·기준일·상위 목적/자료·검증 수준·새 사실/근거·결정 변화·실패·미해결 및 다음 단계. 검증에 필요한 실제 소스/버전/입력·알려진 제약을 기록. 색인과 현재 상태를 함께 업데이트한다.

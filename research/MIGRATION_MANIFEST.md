@@ -1,0 +1,14 @@
+# Research migration manifest — 2026-12-27
+
+Eight original Markdown documents in the prior project were matched to local files by Library identity and byte size. Public versions are compared by SHA-256. The full original remains in Library for the D3A report, with 44 rows of raw index/yield values withheld from the public copy pending redistribution-policy verification. No private Library IDs or local paths are published.
+
+| Original source filename | Repository path | Original SHA-256 | Public SHA-256 | Change |
+|---|---|---|---|---|
+| AI_INVESTMENT_OFFICE_PRODUCT_CANON_v0.2_20261226.md | docs/PROJECT_CANON.md | 94c060d838b98f73e7047cbd3c39cf7497487c46daefd67a2e7395e5e5fd73a4 | 94c060d838b98f73e7047cbd3c39cf7497487c46daefd67a2e7395e5e5fd73a4 | Byte-identical |
+| AI_INVESTMENT_OFFICE_DATA_SOURCE_RESEARCH_v0.1_20261226.md | research/data-sources/AI_INVESTMENT_OFFICE_DATA_SOURCE_RESEARCH_v0.1_20261226.md | 853aaa3bd8aa903adb4151304dc89a5299e9f919d32be50d7d2007e2302714b3 | 853aaa3bd8aa903adb4151304dc89a5299e9f919d32be50d7d2007e2302714b3 | Byte-identical |
+| AI_INVESTMENT_OFFICE_STRATEGY_RESEARCH_R3A_v0.1_20261226.md | research/investment-strategies/AI_INVESTMENT_OFFICE_STRATEGY_RESEARCH_R3A_v0.1_20261226.md | 727b3d4e8d91d0d528cf85a6ac4079ef14e0eae655aed8d6cdc60504d427fa84 | 727b3d4e8d91d0d528cf85a6ac4079ef14e0eae655aed8d6cdc60504d427fa84 | Byte-identical |
+| AI_INVESTMENT_OFFICE_LONG_TERM_METHODS_R3B1_v0.1_20261226.md | research/investment-strategies/AI_INVESTMENT_OFFICE_LONG_TERM_METHODS_R3B1_v0.1_20261226.md | 8ddf6c3feed2999cbf59165a628f66d99eecd5355bc045769a5e605732abed03 | 8ddf6c3feed2999cbf59165a628f66d99eecd5355bc045769a5e605732abed03 | Byte-identical |
+| AI_INVESTMENT_OFFICE_PRICE_DRIVERS_R3D1_v0.1_20261226.md | research/price-drivers/AI_INVESTMENT_OFFICE_PRICE_DRIVERS_R3D1_v0.1_20261226.md | 8f1a17c39caec880133e2b1ed260d2cbabd7f3a674da17ecf9cf992ea2bffb93 | 8f1a17c39caec880133e2b1ed260d2cbabd7f3a674da17ecf9cf992ea2bffb93 | Byte-identical |
+| AI_INVESTMENT_OFFICE_CORPORATE_INDUSTRY_R3D2_v0.1_20261226.md | research/fundamental-analysis/AI_INVESTMENT_OFFICE_CORPORATE_INDUSTRY_R3D2_v0.1_20261226.md | ed085991702d937c52218b3123682767b6aaf4c2ef276e9c8561131f911d465b | ed085991702d937c52218b3123682767b6aaf4c2ef276e9c8561131f911d465b | Byte-identical |
+| AI_INVESTMENT_OFFICE_CROSS_MARKET_SECTOR_R3D3A_v0.1_20261226.md | research/macro-analysis/AI_INVESTMENT_OFFICE_CROSS_MARKET_SECTOR_R3D3A_v0.1_20261226_public.md | 4047d0176dffcef0e316b4ec710681821403573da28be198ab0a9511b1721b30 | 6d4de0e7980edcbee6aace65636d82bf7ad2ce1d0eb7f697c57d1b070e27735b | Raw data table withheld; public copy |
+| AI_INVESTMENT_OFFICE_SECTOR_FUNDAMENTAL_R3D3B1_v0.1_20261226.md | research/sector-analysis/AI_INVESTMENT_OFFICE_SECTOR_FUNDAMENTAL_R3D3B1_v0.1_20261226.md | 3731da30a9f287925432b3de776d2b62921c9120a2f7ea190a7edf99f273829d | 3731da30a9f287925432b3de776d2b62921c9120a2f7ea190a7edf99f273829d | Byte-identical |
