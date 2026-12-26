@@ -34,6 +34,18 @@
 | OSS-06 | [Johnbrick123/sp500-data](https://github.com/Johnbrick123/sp500-data) | D2 query/adjust/verify 검사, 릴리스 parquet 미실증, 원천 CRSP 권리 주의 | 설계/품질 게이트 참고 |
 | OSS-01 추가 | DartLab financeSource.ts/worker | D2+D3, 실제 음수 연간 손익에 누계 휴리스틱 적용해 B1 불일치 3/3 정확히 재현; Python backend와 배포 revision은 별개 | 해당 변환 자동 채택 금지, 원천·시점·분기 항등식 검증 |
 
+## R3-D3B2B2B 신규 실제 감사 (2026-12-27)
+[연구 원문](../empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2B_v0.1_20261227.md) — 3종목과 XNYS 파일 SHA256 독립 검산 및 실제 날짜·가격 비교.
+
+| ID | 공급원·구현 | 관측과 제약 | 판단 |
+|---|---|---|---|
+| US-05 | [PlainBacktest market-data snapshot](https://github.com/Sixian-Li/plain-backtest/tree/36adf234a7b98e1bb30356350a9274d33e63f835/data) | D2+D3 DHI/NVDA/JPM 752×3, 251×3 warm-up, XNYS/hash 4/4; 2026-08-04 종료, split+dividend adjusted, vendor-adjusted volume, CC BY 4.0 명시/상류 계약 미확인 | 연구 가격 후보 우선, 실거래 원시 시가/거래량·실시간 불충족; 출처 표시/권리 검증 |
+| OSS-07 | [PlainBacktest](https://github.com/Sixian-Li/plain-backtest) | D2 자연어 strategy Skills, 실험 lineage·immutable run, PyBroker+reference ledger, tests/gates, isolated shadow update. 자체 실행 미실시; MIT + PyBroker Commons Clause | DartLab과 함께 우선 벤치마크; 기능별 재사용·라이선스·실행 확인 |
+| US-01 추가 | [DHI SEC 8-K index](https://www.sec.gov/Archives/edgar/data/882184/000088218425000018/0000882184-25-000018-index.htm) | D3 직접 원문/접수 시각(11:26:40) 및 EX-99.1 경로 2025-04-17 | PIT accession/acceptance 경로, IR 시각 분리 |
+| LIVE-03 | [Twelve Data US](https://support.twelvedata.com/en/articles/9935903-us-stock-market-data) | D1 real-time 약 5% volume venue, EOD 전시장 ET 자정 이후; 인증 실제 응답 미검증 | 거래량/공식 open/close 대체 금지, 후보 |
+| LIVE-04 | [Tiingo EOD](https://www.tiingo.com/documentation/end-of-day), [24x5](https://www.tiingo.com/documentation/equity-realtime-stock-data) | D1 EOD raw/adjusted, dividend/split, EST 17:30 대부분/20시까지 정정, derived 24x5 prevClose adjClose 및 prevDate=null fallback, tngoLast 조건부 mid. 인증·권리·지연 미검증 | EOD 기업행위 및 최신 가격 후보, field/session/정정 fail-closed |
+| US-06 | [Macrosights](https://www.macrosights.com/data/dhi-stock-price), [Odin500](https://www.odin500.com/historical-data/dhi) | D1+D3 web preview 2026-12-24 close 확인 DHI, full dataset 도구 미취득, source vintage·가격 조정·권리 제한 | 현재값 교차 확인 및 데이터 후보, SLA 아님 |
+
 ## 운용/검증 규칙
 - 원천별로 기준일, 실제 제공/최종 시각, 거래 세션, 지연, 호출 한도, 요금, 인증, 계약/라이선스, 조회 성공률, 필드, 버전, 독립 대조 결과를 갱신한다.
 - 공식/원천의 사용권과 공개 소프트웨어 코드 라이선스, 공개 데이터셋의 선언 라이선스를 각각 분리한다. 권리 불확실 원시 자료·비밀키는 GitHub에 저장하지 않는다.
