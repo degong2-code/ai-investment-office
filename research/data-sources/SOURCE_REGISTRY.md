@@ -19,6 +19,21 @@
 | OSS-05 | [dart-fss](https://github.com/josw123/dart-fss), [EdgarTools](https://github.com/dgunning/edgartools) | 공시 원본 추출 | D1, 실제 호출/권리 조건 미검증 | 어댑터 비교 후보 |
 | NEWS-01 | DART/SEC·기업 IR·뉴스 원천 | 최초 공시/실적/뉴스 시각 | 여러 기업 공식 IR 소표본 확인; API 수집 지연·뉴스 범위·권리/정정 미검증 | 별도 연구 필요 |
 
+## R3-D3B2B2A 신규 실제 감사 (2026-12-27)
+
+[연구 원문](../empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2A_v0.1_20261227.md), 핵심 가격 파일 SHA·회계 변환 재현·권리/시점 한계 포함.
+
+| ID | 공급원·구현 | 관측과 한계 | 판단 |
+|---|---|---|---|
+| KR-05 | [chanrran/stock_db](https://github.com/chanrran/stock_db) | D2+D3, SK/KB/현대건설 731일×3, 마지막 2026-12-24; pykrx 1.2.8 기본 NAVER adjusted, append 빈티지 혼합 가능성, 권리 미확인 | 수집/검사 설계 및 교차검산 참고 |
+| KR-06 | [FDR KRX cache](https://github.com/FinanceData/fdr_krx_data_cache) | D3 KOSPI 2022~2026 실제 파일 및 날짜 대조 | 시장 기준선 연구, 원천 권리 확인 |
+| KR-07 | [FinancialFilings](https://financialfilings.com/) | D3 SK 공시 사본 연결 손익·누계 대조, DART 직접 접근 실패 | 공식 IR/원본과 대조하는 사본 후보 |
+| US-02 | [Ntare2013](https://github.com/Ntare2013/SP500_Stocks_Prices_Returns) | D3 NVDA/JPM/SPX 752일, 배당 포함 수익에 가까운 후보, 2026-10-30 종료 | 연구 교차검산, 가격정의·권리·실시간 불충족 |
+| US-03 | [securities-js/market-data](https://github.com/securities-js/market-data) | D3 JPM 752일+배당/분할; 시가 없음, legacy, DHI/NVDA 파일 미발견 | 기업행위 대조 |
+| US-04 | [Nishikantsay H1](https://github.com/Nishikantsay/S-P-500-Stocks-Dataset-2025.ipynb) | D3 3종목 122일 시가/종가/거래량, DHI 630일 공백 | 샘플 검산 |
+| OSS-06 | [Johnbrick123/sp500-data](https://github.com/Johnbrick123/sp500-data) | D2 query/adjust/verify 검사, 릴리스 parquet 미실증, 원천 CRSP 권리 주의 | 설계/품질 게이트 참고 |
+| OSS-01 추가 | DartLab financeSource.ts/worker | D2+D3, 실제 음수 연간 손익에 누계 휴리스틱 적용해 B1 불일치 3/3 정확히 재현; Python backend와 배포 revision은 별개 | 해당 변환 자동 채택 금지, 원천·시점·분기 항등식 검증 |
+
 ## 운용/검증 규칙
 - 원천별로 기준일, 실제 제공/최종 시각, 거래 세션, 지연, 호출 한도, 요금, 인증, 계약/라이선스, 조회 성공률, 필드, 버전, 독립 대조 결과를 갱신한다.
 - 공식/원천의 사용권과 공개 소프트웨어 코드 라이선스, 공개 데이터셋의 선언 라이선스를 각각 분리한다. 권리 불확실 원시 자료·비밀키는 GitHub에 저장하지 않는다.
