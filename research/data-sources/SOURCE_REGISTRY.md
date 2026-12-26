@@ -51,3 +51,16 @@
 - 공식/원천의 사용권과 공개 소프트웨어 코드 라이선스, 공개 데이터셋의 선언 라이선스를 각각 분리한다. 권리 불확실 원시 자료·비밀키는 GitHub에 저장하지 않는다.
 - 실시간/당일/이전 거래일의 가격은 별개의 데이터 계약이다. 정보 최신성이 부족하거나 확인할 수 없다면 경고 및 사용 차단; 과거 연구용 공급원으로 자동 대체하지 않는다.
 - 업데이트는 새로운 근거 및 연구 회차 링크와 함께 한다. 기존 연구 보고서를 사후에 수정하여 당시 결론을 바꾸지 않는다.
+
+
+## R3-D3B2B2C 신규 실제 감사 (2026-12-27)
+[연구 원문](../empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C_v0.1_20261227.md)—72개 발표날짜 후보 및 시점/정의 감사.
+
+| ID | 공급원·구현 | 관측과 제약 | 판단 |
+|---|---|---|---|
+| OSS-08 | [edgar-pit](https://github.com/broiisapro/edgar-pit/tree/4b13ed553e691643e27baf36bb82e784c8f0af3d) | D2 10개 소스/테스트/문서, MIT. SGML+UTC·정정 버전·DuckDB/dbt/cache provenance. 제공자 40 issuer와 header/API 차이 보고; 직접 API/SGML 대조 실패. split ratio 휴리스틱·imputation 한계 | 미국 PIT 우선 비교군; imputed/unknown 단기 차단, 기업행위 확인, 원천 KPI/한국 별도 |
+| US-01 추가 | [SEC API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) 및 SEC index/EX-99.1 | D1 공식 일반 지연 submissions <1초/XBRL <1분, 혼잡 예외. D3 JPM 12 접수시각 원문/EX-99.1, NVDA 2 index; JSON payload/SGML 직접 미확보 | 공시 이벤트 우선 직접 시험; 접수/배포/실수신 분리, 원천 대조, 실제 지연 검증 |
+| US-06 | [NVIDIA IR](https://investor.nvidia.com/financial-info/quarterly-results/default.aspx), [JPM IR](https://www.jpmorganchase.com/ir/quarterly-earnings) | 12분기 NVDA 원문, JPM 12 SEC EX-99.1, 날짜/GAAP/분할 및 reported/managed 관측. 초기 실제 수신 시간 미확증 | 당시 IR/EX 원천 우선, split/정의·정정 별도 |
+| KR-08 | [Samara KB 공시목록](https://samara.kr/company/00688996/disclosures), [현대건설 공시목록](https://samara.kr/company/00164478/disclosures) | D3 24개 사본 날짜 후보, 2 현대건설 DART 헤더·원문 표 사본; AI 요약/표 추출 오차·권리·실시간 미검증 | 후보 검증에만 이용, 원문·접수번호·최초시각 추가 확인 |
+| KR-03 추가 | [OpenDART list](https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001), 회사 IR | D1 rcept_dt 날짜만/키/정정 포함 옵션; D3 현대건설 헤더 2 및 KB PDF 일부. 공식 현대건설 IR 게시 27/14일 후 | DART/KIND/IR 원천 대조·시각 및 실시간 수신 별도; 국내 24 전체 원문 미확증 |
+| NEWS-02 | [SEC RSS](https://www.sec.gov/files/about/secrss.shtml), [structured RSS](https://www.sec.gov/data-research/structured-data/structured-disclosure-rss-feeds) | D1 latest/company/form, structured RSS 10분; 실시간 뉴스 전체/원문 수신 미검증 | 이벤트 백업 후보, 주 경로 실측 필요 |
