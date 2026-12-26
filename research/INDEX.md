@@ -13,6 +13,10 @@
 | 2026-12-26 | [AI_INVESTMENT_OFFICE_CROSS_MARKET_SECTOR_R3D3A_v0.1_20261226.md](macro-analysis/AI_INVESTMENT_OFFICE_CROSS_MARKET_SECTOR_R3D3A_v0.1_20261226_public.md) | R3-D3A — 외부시장·업종 실증 문헌과 미국 소표본 검산; 원시 관측값 44행 비공개 |
 | 2026-12-26 | [AI_INVESTMENT_OFFICE_SECTOR_FUNDAMENTAL_R3D3B1_v0.1_20261226.md](sector-analysis/AI_INVESTMENT_OFFICE_SECTOR_FUNDAMENTAL_R3D3B1_v0.1_20261226.md) | R3-D3B1 — 업종별 기업 내부 실적 영향, 실제 발표 사례 및 후보 KPI |
 
+## 연구 방법론 (모든 회차 공통)
+- [UDRP 0.1.0-alpha.4 원문](methodology/UDRP-alpha.4.md) — 사용자 제공 전문. 방법론 후보 자체의 성능은 미검증.
+- [AI IV 연구 운영 표준 v0.1](RESEARCH_OPERATING_STANDARD.md) — 각 꼭지의 기존 성과·데이터/API 발굴 및 감사, 실시간/당일 정보 최신성, 회차 기록과 방법론 개선 규칙. 2026-12-27 도입, 실제 적용 효과는 후속 회차에서 검증.
+
 ## GitHub 정본 신규 회차
 
 | 날짜 | 문서 | 실제 관측과 한계 |
