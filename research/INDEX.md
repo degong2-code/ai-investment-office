@@ -13,9 +13,15 @@
 | 2026-12-26 | [AI_INVESTMENT_OFFICE_CROSS_MARKET_SECTOR_R3D3A_v0.1_20261226.md](macro-analysis/AI_INVESTMENT_OFFICE_CROSS_MARKET_SECTOR_R3D3A_v0.1_20261226_public.md) | R3-D3A — 외부시장·업종 실증 문헌과 미국 소표본 검산; 원시 관측값 44행 비공개 |
 | 2026-12-26 | [AI_INVESTMENT_OFFICE_SECTOR_FUNDAMENTAL_R3D3B1_v0.1_20261226.md](sector-analysis/AI_INVESTMENT_OFFICE_SECTOR_FUNDAMENTAL_R3D3B1_v0.1_20261226.md) | R3-D3B1 — 업종별 기업 내부 실적 영향, 실제 발표 사례 및 후보 KPI |
 
+## GitHub 정본 신규 회차
+
+| 날짜 | 문서 | 실제 관측과 한계 |
+|---|---|---|
+| 2026-12-27 | [AI_INVESTMENT_OFFICE_EMPIRICAL_PILOT_R3D3B2A_v0.1_20261227.md](empirical-validation/AI_INVESTMENT_OFFICE_EMPIRICAL_PILOT_R3D3B2A_v0.1_20261227.md) | 6개 공시 사례 첫 반응 및 4개 이후 5일, 미국 FRED 21개 변화와 KOSPI 시차 20개 실제 계산; 패널/표본외 실증 미완료 |
+
 ## 이관 검증
 - [MIGRATION_MANIFEST.md](MIGRATION_MANIFEST.md): 로컬 원본/공개본 SHA-256 및 이관 범위. 원문 미확인 상태에서 요약으로 재구성하지 않았다. D3A 공개본에서는 원시 관측값만 공개하지 않으며 자료 URL, 기간, 산식, 제한, 결과를 보존한다.
-- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R3-D3B2. R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
+- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R3-D3B2B. R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
 
 ## 회차 추가 형식
 회차 ID·기준일·상위 목적/자료·검증 수준·새 사실/근거·결정 변화·실패·미해결 및 다음 단계. 검증에 필요한 실제 소스/버전/입력·알려진 제약을 기록. 색인과 현재 상태를 함께 업데이트한다.
