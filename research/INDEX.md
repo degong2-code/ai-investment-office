@@ -31,11 +31,13 @@
 
 | 2026-12-27 | [AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C_v0.1_20261227.md](empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C_v0.1_20261227.md) | R3-D3B2B2C — 72/72 발표일 후보, NVDA 12 IR/JPM 12 SEC index+EX-99.1, 국내 24 사본 목록, 48 달력 연결, 분할·순익 정의·게시일 오류, edgar-pit 소스 감사/API 명세; 전체 PIT·권리·실시간 미확증 |
 
+| 2026-12-27 | [AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C2_v0.1_20261227.md](empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C2_v0.1_20261227.md) | R3-D3B2B2C2 — 국내 24/24 그룹 공시 사본 표/ID, 16 시각 후보, KIND 9 헤더, SEC 10/10, 동일 단위 53/105 비교값 차이; KB 배당/소각·FSC 권리 API·KIND 구현 2·AI/MCP 공개 JSON 실제 관측, 최초시각/원천/권리/실증 미완료 |
+
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
 ## 이관 검증
 - [MIGRATION_MANIFEST.md](MIGRATION_MANIFEST.md): 로컬 원본/공개본 SHA-256 및 이관 범위. 원문 미확인 상태에서 요약으로 재구성하지 않았다. D3A 공개본에서는 원시 관측값만 공개하지 않으며 자료 URL, 기간, 산식, 제한, 결과를 보존한다.
-- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R3-D3B2B2C2(원천 PIT 레코드·기업행위·원시가격 및 품질 게이트). R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
+- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R3-D3B2B2C3(원천 PIT 레코드·기업행위·원시가격 및 품질 게이트). R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
 
 ## 회차 추가 형식
 회차 ID·기준일·상위 목적/자료·검증 수준·새 사실/근거·결정 변화·실패·미해결 및 다음 단계. 검증에 필요한 실제 소스/버전/입력·알려진 제약을 기록. 색인과 현재 상태를 함께 업데이트한다.
