@@ -23,7 +23,9 @@ R3-D3B2B2C2 — 6종목 가격 후보 4,449/4,449 및 2022 가격 warm-up 1,491,
 
 - R3-D3B2B2C v0.1: [발표일 패널과 SEC PIT 구현 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C_v0.1_20261227.md). NVDA 12개 원문 및 분할 전후 EPS, FY 항등식 3/4 및 1백만 달러 차이; JPM 12 SEC 접수·EX-99.1 장전, KB/현대 24 공시 사본(일부 공식 IR/DART 헤더), 2 IR 게시일 27/14일 지연 확인, 순익 귀속 범위 차이. edgar-pit 10개 소스/테스트 라이선스 D2 감사, SEC/API/RSS/OpenDART 최신성 명세. SEC JSON 실제 필드/SGML 실패, 국내 원문·전체 PIT/기업행위·실시간 미완료.
 
-- R3-D3B2B2C2 v0.1: [국내 PIT/기업행위/MCP 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C2_v0.1_20261227.md). 24/24 공시 사본 표/ID, 공식 KIND 9/24 헤더, DART 이번 1/24 헤더 및 본문 직접 미취득; 16/24 민간 표시 시각 및 당시 보도와 약 15분 모순, 동일 단위 53/105 비교값 비동일, KB SEC 10/10. 2 KIND 공개 구현 코드 D2/권리 미확인, KB 배당 기준일 정관 변경 및 소각 계획 구분, FSC 권리 API D+1 및 한국주식데이터 무인증 MCP/JSON 실데이터(공시 12/24, 가격 12/23)와 기존 이벤트 연구. 전일종가·당일/실시간 신호 승격 금지.\n\n원문 위치와 증거 한계는 [연구 색인](../research/INDEX.md). 이관 이전 회차 문서는 해당 작성 당시 상태를 보존한다. 최신 진행 상태는 이 문서가 우선한다.
+- R3-D3B2B2C2 v0.1: [국내 PIT/기업행위/MCP 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C2_v0.1_20261227.md). 24/24 공시 사본 표/ID, 공식 KIND 9/24 헤더, DART 이번 1/24 헤더 및 본문 직접 미취득; 16/24 민간 표시 시각 및 당시 보도와 약 15분 모순, 동일 단위 53/105 비교값 비동일, KB SEC 10/10. 2 KIND 공개 구현 코드 D2/권리 미확인, KB 배당 기준일 정관 변경 및 소각 계획 구분, FSC 권리 API D+1 및 한국주식데이터 무인증 MCP/JSON 실데이터(공시 12/24, 가격 12/23)와 기존 이벤트 연구. 전일종가·당일/실시간 신호 승격 금지.
+
+원문 위치와 증거 한계는 [연구 색인](../research/INDEX.md). 이관 이전 회차 문서는 해당 작성 당시 상태를 보존한다. 최신 진행 상태는 이 문서가 우선한다.
 
 ## 연구 운영 방식 (2026-12-27)
 사용자 제공 [UDRP-alpha.4 원문](../research/methodology/UDRP-alpha.4.md)과 [AI IV 연구 운영 표준 v0.1](../research/RESEARCH_OPERATING_STANDARD.md)을 각 개별 연구 꼭지의 공통 방법으로 채택하였다. 기존 투자자/AI 프로젝트·공개 소스·부분 구현·데이터/API를 적극 발굴해 검증하며, 최신 정보의 실제 제공 시각·지연·사용권을 검토한다. 방법론 적용 효과와 실제 API 응답은 새로 검증해야 하며 이 변경 자체는 데이터 수집·투자 실증·제품 개발 완료가 아니다.
