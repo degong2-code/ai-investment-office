@@ -1,0 +1,26 @@
+# 데이터 공급원 및 공개 구현 등록부 (living registry)
+
+최초 작성: 2026-12-27 KST. 근거: [R2 원래 예비조사](AI_INVESTMENT_OFFICE_DATA_SOURCE_RESEARCH_v0.1_20261226.md), [R3-D3B2B1 실제 감사](../empirical-validation/AI_INVESTMENT_OFFICE_PIT_DATA_ACCESS_R3D3B2B1_v0.1_20261227.md). 채택 확정 또는 실시간 보증이 아니다. D1 명세/문서, D2 실제 소스 검사, D3 일부 데이터 관측; 실제 서비스 응답/범위/권리는 별도.
+
+| ID | 공급원·구현 | 용도 | 최신성/제약 및 검증 | 판단 |
+|---|---|---|---|---|
+| KR-01 | [KRX Open API](https://openapi.krx.co.kr/contents/OPP/MAIN/main/index.cmd) | 한국 시장 과거 데이터 | D1, 2026-12-24 20:00 신규 키 중단, 2027년 Q1 종료 예정 | 신규 구조 의존 금지, 이관 추적 |
+| KR-02 | [FSC 주식시세 V3](https://www.data.go.kr/data/15094808/openapi.do) | 한국 일별 원시 OHLCV 등 | D1, 2020-01-02 이후; 다음 거래일 13:00 이후, KRX 거래량/NXT 제외. 인증 응답 미검증 | 과거 연구 후보, 장전 전일 종가와 당일 가격 불충족 |
+| KR-03 | [OpenDART 원본 XBRL](https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS003&apiId=2019019) | 공시 접수·정기 실적 원본 | D1, key/접수번호; 최초 공개 시간·정정 이력 확인 필요 | 국내 PIT 원천 후보 |
+| KR-04 | [OpenDART 일괄](https://opendart.fss.or.kr/disclosureinfo/fnltt/dwld/main.do) | 다수 재무 레코드 | D1, 갱신/정정 재생성 가능, historical vintage 아님 | 원본 확인과 함께 과거 연구 보조 |
+| US-01 | [SEC EDGAR](https://data.sec.gov/submissions/CIK0001045810.json) | filing/acceptance/financial facts | D1 경로, 본문 직접 접근 실패; CIK/accn/기간·공시시각 연결 필요 | 미국 PIT 원천 후보 |
+| LIVE-01 | [KIS Developers](https://apiportal.koreainvestment.com/apiservice) | 국내/해외 시세 | D1 후보, 인증/지연/시장 세션/권리 미검증 | 당일 공급원 시험 최우선 후보 중 하나 |
+| LIVE-02 | [Alpaca snapshot](https://docs.alpaca.markets/us/reference/stocksnapshotsingle) | 미국 current/오늘/전일 bar | D1, IEX/SIP/delayed SIP 피드·권한 별도, 인증 응답 미확인 | 미국 당일 공급원 시험 후보 |
+| HUB-01 | [DartLab public hub](https://huggingface.co/datasets/eddmpython/dartlab-data) | DART/EDGAR/가격/거시/AI 재사용 | D2+D3: 일부 원시 데이터 시점 필드 확인, 정규화 SK하이닉스 공식 발표 불일치, NVDA 접수 ID 공백, 삼성 가격 23일 지연 화면 관측 | 가장 유관한 기존 프로젝트 중 하나; 원시·모듈 분리 검증 후 채택, 표준화 그대로 사용 금지 |
+| OSS-01 | [DartLab code](https://github.com/eddmpython/dartlab) | 정규화·PIT·AI 연결 | D2, Apache-2.0 코드, strict EDGAR vs 공통 fail-open PIT 차이; 소스 버전 보고서 고정 | 벤치마킹 우선 |
+| OSS-02 | [sec-pit-facts](https://github.com/arnavsharma0727/sec-pit-facts) | 공개 PIT 구현 | D1, 코드/권리 미해결 | 참고 후보 |
+| OSS-03 | [finance-factor_inv](https://github.com/Choe-Useong/finance-factor_inv) | 국내 DART 일괄 TXT 파서 | D2, 금융업 제외, 시점/컬럼/권리 한계 | 부분 아이디어 참고 |
+| OSS-04 | [FinanceDataReader](https://github.com/FinanceData/FinanceDataReader) | 과거 OHLCV 가격 교차 확인 | D2 NAVER adapter, 조정주가/서비스 계약/재배포권 미검증 | 독립 비교 후보 |
+| OSS-05 | [dart-fss](https://github.com/josw123/dart-fss), [EdgarTools](https://github.com/dgunning/edgartools) | 공시 원본 추출 | D1, 실제 호출/권리 조건 미검증 | 어댑터 비교 후보 |
+| NEWS-01 | DART/SEC·기업 IR·뉴스 원천 | 최초 공시/실적/뉴스 시각 | 여러 기업 공식 IR 소표본 확인; API 수집 지연·뉴스 범위·권리/정정 미검증 | 별도 연구 필요 |
+
+## 운용/검증 규칙
+- 원천별로 기준일, 실제 제공/최종 시각, 거래 세션, 지연, 호출 한도, 요금, 인증, 계약/라이선스, 조회 성공률, 필드, 버전, 독립 대조 결과를 갱신한다.
+- 공식/원천의 사용권과 공개 소프트웨어 코드 라이선스, 공개 데이터셋의 선언 라이선스를 각각 분리한다. 권리 불확실 원시 자료·비밀키는 GitHub에 저장하지 않는다.
+- 실시간/당일/이전 거래일의 가격은 별개의 데이터 계약이다. 정보 최신성이 부족하거나 확인할 수 없다면 경고 및 사용 차단; 과거 연구용 공급원으로 자동 대체하지 않는다.
+- 업데이트는 새로운 근거 및 연구 회차 링크와 함께 한다. 기존 연구 보고서를 사후에 수정하여 당시 결론을 바꾸지 않는다.
