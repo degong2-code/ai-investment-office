@@ -35,11 +35,13 @@
 
 | 2026-12-27 | [AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C3_v0.1_20261227.md](empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C3_v0.1_20261227.md) | R3-D3B2B2C3 — KB 12 공식 SEC 원문 60/60, 연간 빈티지 15/15 차이, 최신 6종목 웹 표시 및 기존 국내 종가 0/9 일치; KIS 공식 코드/AI MCP·python-kis·Kiwoom·Alpaca 검사. 가격 후보 격리, 권리·실시간 미확증 |
 
+| 2026-12-27 | [AI_INVESTMENT_OFFICE_API_PROVIDER_DEEP_RESEARCH_R2B0_v0.1_20261227.md](data-sources/AI_INVESTMENT_OFFICE_API_PROVIDER_DEEP_RESEARCH_R2B0_v0.1_20261227.md) | R2-B0 — KIS HTS/MTS 무료/통합 피드·$5 권리 불명, 키움 SDK 16 파일·시세/주문 격리, KIS 추가 3 및 AI extensions 3 파일, Kakao 100개 batch·조정/세션 반례, Alpaca 비용·권리/뉴스/컨센서스; 인증 실응답 0, 주/대체 후보와 R2-B1 시험 계획 |
+
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
 ## 이관 검증
 - [MIGRATION_MANIFEST.md](MIGRATION_MANIFEST.md): 로컬 원본/공개본 SHA-256 및 이관 범위. 원문 미확인 상태에서 요약으로 재구성하지 않았다. D3A 공개본에서는 원시 관측값만 공개하지 않으며 자료 URL, 기간, 산식, 제한, 결과를 보존한다.
-- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R3-D3B2B2C4(원시가격 교차 검증 반례 해결, 시점/기업행위·품질 게이트). R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
+- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R2-B1(API 권리/실응답 및 뉴스/컨센서스, C4 병행)·R3-D3B2B2C4(원시가격 교차 검증 반례 해결, 시점/기업행위·품질 게이트). R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
 
 ## 회차 추가 형식
 회차 ID·기준일·상위 목적/자료·검증 수준·새 사실/근거·결정 변화·실패·미해결 및 다음 단계. 검증에 필요한 실제 소스/버전/입력·알려진 제약을 기록. 색인과 현재 상태를 함께 업데이트한다.

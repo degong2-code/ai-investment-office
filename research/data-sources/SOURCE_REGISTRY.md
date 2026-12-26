@@ -97,3 +97,19 @@
 | OSS-11 | [python-kis](https://github.com/Soju06/python-kis/tree/3be3d012a4398cded24edf761351516a0d7d7083) | D2 MIT, raw 국내 flag 1 해외 0, reconnect/restore, KRX vs 해외 WS adapter 및 타입/길이 테스트; NXT/통합 확인되지 않음, 미실행 | 타입·재연결 참고/부분 재사용, 현재 공식 세션/venue 대조 |
 | LIVE-06 | [Kiwoom REST](https://openapi.kiwoom.com/m/guide/apiguide/07/ka10081), [0B](https://openapi.kiwoom.com/guide/apiGuideContents/14/0B) | D1 국내 일봉 원주가 0 vs 수정 1, 기준일 권리효과, 3/sec chart TR, cont-yn/next-key, KRX/NXT/SOR, 국내·미국 총 200 WS 안내. 계좌/HTS 등록 필요 | KIS 독립 비교 후보; 키·권한/실응답 미확인 |
 | LIVE-02 추가 | [Alpaca bars](https://docs.alpaca.markets/us/reference/stockbars), [FAQ](https://docs.alpaca.markets/us/docs/market-data-faq), [corporate actions](https://docs.alpaca.markets/us/reference/corporateactions-1) | D1 free live IEX vs SIP, historical explicit SIP end≥15분 과거 무구독 후보, raw/조정+pagination; asof는 symbol identity; corporate action complete/all 및 지연 무보증 | 미국 전일 원시 SIP 후보, 당일 실시간·권리/latency 실증 필요 |
+
+
+## R2-B0 공급원 선택 심층 감사 (2026-12-27)
+[연구 원문](AI_INVESTMENT_OFFICE_API_PROVIDER_DEEP_RESEARCH_R2B0_v0.1_20261227.md) — 주 공급원 KIS 우선 시험, 키움 독립 대조/대체, Kakao batch 보조, Alpaca SIP 보완. 인증 실응답 0, 최종 선정/권리 미확증.
+
+| ID | 공급원·구현 | 관측 및 제약 | 판단 |
+|---|---|---|---|
+| LIVE-01 추가 | KIS [공식 코드](https://github.com/koreainvestment/open-trading-api/tree/f098dc73cd418042d74f3c09c8dc6b80ee50f6a0), [미국 시세 이용료](https://securities.koreainvestment.com/main/bond/research/_static/TF03ca050000.jsp) | D1+D2, 30종목 국내 J/NX 멀티시세, 지수/FX/국채/금선물, 무료 Nasdaq TotalView 약 50% vs 유료 전체거래소, HTS/MTS $5(2026-12-04 설명서); API 적용/유량/권리 미확증 | 주 공급원 1차 시험, feed 확인 후 결정 |
+| LIVE-06 추가 | [Kiwoom 공식 SDK/CLI/MCP](https://github.com/Kiwoom-Securities/Kiwoom-REST-API/tree/9234fda16a6631588e210a608cabf66186dc40ef), [사용안내](https://openapi.kiwoom.com/intro) | D2 16 파일, Apache-2.0, 337 API/31 WS 설명, 주문 default off·read/account_read, CLI 소스 비공개 별도 패키지. KR 5/s & chart 3/s, US 5/s/피크3/s, 합200 WS. US 안내 $8/월 또는 전월 거래, API feed/권리 미확증 | 독립 대조/대체 우선, SDK 부분 재사용/주문 및 계좌 읽기 격리 |
+| LIVE-07 | [KakaoPay Securities Connect](https://connect.kakaopaysec.com/docs) | D1 REST 한·미 100종목 batch, 10/s; 응답시각≠체결, 신규 미체결·정지 OK, 수정주가·국내 과거 OHLC KRX/volume KRX+NXT, 오늘 봉 세션 다름, US 무료 부분 feed | 스크리닝 시험 후보, 원시가격/실시간성/거래량 단독 금지 |
+| LIVE-08 | [LS Open API](https://openapi.ls-sec.co.kr/apiservice) | D1 양국 REST/WS, g3101/g3103/g3203/GSC/GSH, 상세 동적 접근 제한 | 대체 탐색 후보, quota/권리/소스 확인 |
+| LIVE-03 추가 | [Twelve Data 한국](https://twelvedata.com/exchanges?country=South+Korea), [EOD 권리](https://support.twelvedata.com/en/articles/12682324-end-of-day-eod-pricing-market-data) | D1 XKRX/XKOS/XKON EOD, Pro 최소 시작 $99/월, 타회사 시스템 EOD 전달 Enterprise+ | 한국 당일/장전 요구 부적합, 권리/AI 전송 별도 |
+| LIVE-02 추가 | [Alpaca Basic/Plus](https://docs.alpaca.markets/us/v1.1/docs/about-market-data-api) | D1 Basic free, 실시간 IEX/30WS/200min 역사 API/최근15분 제한, Plus $99/월 SIP/all exchanges/WS 무제한/10k min; 한국 미지원 | 미국 SIP 역사 대조·유료 조건부 |
+| OSS-12 | [KIS AI extensions](https://github.com/koreainvestment/kis-ai-extensions/tree/104b87a8f0c2cd4c9e8073efa3de6ae46ff776a6) | README 및 2 skills/file tree 검토, 전략·백테스트·주문 MCP/hooks 안내; 실제 실행/코드 라이선스 미확인 | 설계 참고, 주문/직접 실행 금지 |
+| NEWS-04 | [NAVER News](https://developers.naver.com/docs/serviceapi/search/news/news.md), [Alpaca news](https://docs.alpaca.markets/us/docs/streaming-real-time-news) | D1 max100/요청·일25k 검색·pubDate 제공시각, US WS/REST ID/created_at/updated_at/권한에 따른 지연 | 당일 뉴스 후보, 최초 공개/실제 수신·본문/AI 사용권 검증 |
+| EST-01 | [FnSpace](https://fnspace1.fnguide.com/Customer/Info) | D0 공식 검색색인 컨센서스 패키지 Academy/Professional/Startup 월 7/35/98만원 표시, 직접 접근 4/4 실패; 개인 적격성/PIT/가격·권리 불명 | 독립 후속 연구, 구매 미확정 |
