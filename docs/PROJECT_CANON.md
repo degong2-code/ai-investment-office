@@ -183,6 +183,10 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [DL2](../research/investment-strategies/AI_INVESTMENT_OFFICE_DUAL_DECISION_CONTRACT_R3DL2_v0.1_20261227.md)에 따라 A/B 각각 하위 질문과 P0/P1·시점·단순 기준선·독립/증분 테스트를 별도 사전등록하고 D4b-1(차트/일목/RSI/지지저항·보유/청산) → D4b-2/3(수급/파생), D4c(매매정책), B3c/M(A 및 B 외부 연결)를 중요도에 따라 교대/연결한다. A-only, B-only, A+B 비교는 동일 목표·비용/위험·공통표본 및 coverage를 보고한다. 별도 검증 전 전략별 정량 가중치를 확정하지 않는다. 기존 전체 PIT/raw/권리·실행·비용 및 Claude Pro 별도 승인·안전 게이트 유지.
 
+### 13.4 기술적 판단의 시점 계약 (R3-D4b-1)
+
+[기술 분석·시점 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_TECHNICAL_TIMING_R3D4B1_v0.1_20261227.md): B 시세/완료봉/수정여부/권리·실행 시각/정정 필수. 표시용 일목 구름·Chikou와 계산시점 분리, RSI seed/variant/flat/warmup 고정, prior-only breakout 및 pivot 확인 지연·prefix stability 필수. 추세/가격 위치/모멘텀/수급/변동·위험 분리하고 RSI/일목 중복 가중 금지. 실제 거래 가능 가격·체결 순서/비용/시간순 OOS 필요. 차트 AI 확률 미검증, 로컬 계산 결과 기반 Claude Pro 해석 기본 가정. 4,449 후보 기술 진단은 수익성 증거 아님. 하나 분봉/Alpaca V2/WS 대조 및 R2-B2 실제 API/권리 gate 유지. 다음 D4b-2 및 동급 B3c/M.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan

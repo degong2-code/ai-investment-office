@@ -1,0 +1,640 @@
+{
+  "total": {
+    "warmup": 1491,
+    "days": 4449,
+    "invalidOHLC": 0,
+    "duplicateDates": 0,
+    "ichimokuCurrentVsForward": 1249,
+    "ichimokuDisplacement25vs26": 82,
+    "ichimokuPrevStateVsCurrent": 401,
+    "chikouFuturePopulated": 4293,
+    "prior20Up": 424,
+    "prior20Down": 179,
+    "inclusive20Up": 0,
+    "inclusive20Down": 0,
+    "retrospectivePivotHigh": 595,
+    "retrospectivePivotLow": 602,
+    "confirmedPivotHigh": 595,
+    "confirmedPivotLow": 603,
+    "rsiCrosstab": {
+      "mid/below": 1209,
+      "mid/inside": 533,
+      "mid/above": 2154,
+      "high/above": 508,
+      "low/below": 44,
+      "high/inside": 1
+    },
+    "diffs": {
+      "ewm": {
+        "max": 6.637966833977771e-7,
+        "p95": 1.822823492148018e-8,
+        "mean": 6.760489454730424e-9
+      },
+      "trailing30": {
+        "max": 11.881332234677657,
+        "p95": 5.503265690414807,
+        "mean": 2.115252862819926
+      },
+      "trailing60": {
+        "max": 1.5370471837873296,
+        "p95": 0.6412920659718608,
+        "mean": 0.23119129135868935
+      },
+      "cutler": {
+        "max": 30.622973516901666,
+        "p95": 15.818478564580268,
+        "mean": 6.370074918882378
+      }
+    },
+    "statesDifferent": {
+      "ewm": 0,
+      "trailing30": 190,
+      "trailing60": 22,
+      "cutler": 668,
+      "prior": 266
+    },
+    "prefix": {
+      "sampled": 147,
+      "wilderMismatch": 0,
+      "cloudMismatch": 0,
+      "chikouLeak": 141,
+      "pivotUnconfirmable": 35
+    }
+  },
+  "per": [
+    {
+      "sym": "SK",
+      "repo": "chanrran/stock_db",
+      "blob": "7fe242872fb7eac078ebb3d91becc2b5b9de32da",
+      "warmup": 246,
+      "days": 731,
+      "invalidOHLC": 0,
+      "duplicateDates": 0,
+      "ichimokuCurrentVsForward": 225,
+      "ichimokuDisplacement25vs26": 16,
+      "ichimokuPrevStateVsCurrent": 65,
+      "chikouFuturePopulated": 705,
+      "prior20Up": 73,
+      "prior20Down": 23,
+      "inclusive20Up": 0,
+      "inclusive20Down": 0,
+      "retrospectivePivotHigh": 95,
+      "retrospectivePivotLow": 87,
+      "confirmedPivotHigh": 95,
+      "confirmedPivotLow": 87,
+      "rsiCrosstab": {
+        "mid/below": 116,
+        "mid/inside": 108,
+        "mid/above": 407,
+        "high/above": 95,
+        "low/below": 5
+      },
+      "diffs": {
+        "ewm": {
+          "max": 2.0090375585368747e-7,
+          "p95": 5.4360427270694345e-9,
+          "mean": 4.5008398017848096e-9
+        },
+        "trailing30": {
+          "max": 7.655189943444704,
+          "p95": 5.27028207314298,
+          "mean": 2.0298127855751953
+        },
+        "trailing60": {
+          "max": 0.8472600486711812,
+          "p95": 0.5409344185305969,
+          "mean": 0.21041731792649646
+        },
+        "cutler": {
+          "max": 25.51755212964814,
+          "p95": 15.419374723022315,
+          "mean": 6.211904605621064
+        }
+      },
+      "statesDifferent": {
+        "ewm": 0,
+        "trailing30": 21,
+        "trailing60": 2,
+        "cutler": 100,
+        "prior": 36
+      },
+      "prefix": {
+        "sampled": 24,
+        "wilderMismatch": 0,
+        "cloudMismatch": 0,
+        "chikouLeak": 23,
+        "pivotUnconfirmable": 1
+      }
+    },
+    {
+      "sym": "KB",
+      "repo": "chanrran/stock_db",
+      "blob": "44e5c347fbfc23b47e93cac044c49af90cf01916",
+      "warmup": 246,
+      "days": 731,
+      "invalidOHLC": 0,
+      "duplicateDates": 0,
+      "ichimokuCurrentVsForward": 219,
+      "ichimokuDisplacement25vs26": 12,
+      "ichimokuPrevStateVsCurrent": 73,
+      "chikouFuturePopulated": 705,
+      "prior20Up": 59,
+      "prior20Down": 27,
+      "inclusive20Up": 0,
+      "inclusive20Down": 0,
+      "retrospectivePivotHigh": 93,
+      "retrospectivePivotLow": 95,
+      "confirmedPivotHigh": 93,
+      "confirmedPivotLow": 95,
+      "rsiCrosstab": {
+        "mid/inside": 91,
+        "mid/above": 353,
+        "high/above": 48,
+        "mid/below": 235,
+        "low/below": 4
+      },
+      "diffs": {
+        "ewm": {
+          "max": 6.637966833977771e-7,
+          "p95": 3.93080696881043e-8,
+          "mean": 5.935504410815446e-9
+        },
+        "trailing30": {
+          "max": 11.881332234677657,
+          "p95": 5.678323824076237,
+          "mean": 2.1085013195003905
+        },
+        "trailing60": {
+          "max": 1.3852735433268961,
+          "p95": 0.6382082563927298,
+          "mean": 0.22913062161161077
+        },
+        "cutler": {
+          "max": 25.58312974968726,
+          "p95": 15.777234390159784,
+          "mean": 6.403283865759912
+        }
+      },
+      "statesDifferent": {
+        "ewm": 0,
+        "trailing30": 17,
+        "trailing60": 1,
+        "cutler": 102,
+        "prior": 38
+      },
+      "prefix": {
+        "sampled": 24,
+        "wilderMismatch": 0,
+        "cloudMismatch": 0,
+        "chikouLeak": 23,
+        "pivotUnconfirmable": 10
+      }
+    },
+    {
+      "sym": "HDEC",
+      "repo": "chanrran/stock_db",
+      "blob": "a09330dd51b6be4fc7cdb22d548bf1fba302f948",
+      "warmup": 246,
+      "days": 731,
+      "invalidOHLC": 0,
+      "duplicateDates": 0,
+      "ichimokuCurrentVsForward": 240,
+      "ichimokuDisplacement25vs26": 14,
+      "ichimokuPrevStateVsCurrent": 77,
+      "chikouFuturePopulated": 705,
+      "prior20Up": 44,
+      "prior20Down": 44,
+      "inclusive20Up": 0,
+      "inclusive20Down": 0,
+      "retrospectivePivotHigh": 95,
+      "retrospectivePivotLow": 97,
+      "confirmedPivotHigh": 95,
+      "confirmedPivotLow": 97,
+      "rsiCrosstab": {
+        "mid/below": 363,
+        "mid/above": 194,
+        "mid/inside": 121,
+        "high/above": 44,
+        "low/below": 9
+      },
+      "diffs": {
+        "ewm": {
+          "max": 1.5357689164829935e-7,
+          "p95": 1.2987435127342906e-8,
+          "mean": 3.122107318686039e-9
+        },
+        "trailing30": {
+          "max": 10.083259266703436,
+          "p95": 5.260941950370167,
+          "mean": 1.9855556736055693
+        },
+        "trailing60": {
+          "max": 1.16994003357253,
+          "p95": 0.6833130157132601,
+          "mean": 0.22371068713044595
+        },
+        "cutler": {
+          "max": 28.02611991704707,
+          "p95": 14.914741544918243,
+          "mean": 5.872349486014102
+        }
+      },
+      "statesDifferent": {
+        "ewm": 0,
+        "trailing30": 24,
+        "trailing60": 3,
+        "cutler": 110,
+        "prior": 28
+      },
+      "prefix": {
+        "sampled": 24,
+        "wilderMismatch": 0,
+        "cloudMismatch": 0,
+        "chikouLeak": 23,
+        "pivotUnconfirmable": 8
+      }
+    },
+    {
+      "sym": "DHI",
+      "repo": "Sixian-Li/plain-backtest",
+      "blob": "6cdefe79da2983ef0438afaf798eefd0428f7ae1",
+      "warmup": 251,
+      "days": 752,
+      "invalidOHLC": 0,
+      "duplicateDates": 0,
+      "ichimokuCurrentVsForward": 201,
+      "ichimokuDisplacement25vs26": 13,
+      "ichimokuPrevStateVsCurrent": 75,
+      "chikouFuturePopulated": 726,
+      "prior20Up": 56,
+      "prior20Down": 41,
+      "inclusive20Up": 0,
+      "inclusive20Down": 0,
+      "retrospectivePivotHigh": 106,
+      "retrospectivePivotLow": 118,
+      "confirmedPivotHigh": 106,
+      "confirmedPivotLow": 119,
+      "rsiCrosstab": {
+        "mid/above": 301,
+        "high/above": 74,
+        "mid/inside": 87,
+        "mid/below": 270,
+        "low/below": 19,
+        "high/inside": 1
+      },
+      "diffs": {
+        "ewm": {
+          "max": 6.107182883852147e-7,
+          "p95": 1.505522106981516e-8,
+          "mean": 1.1540394772190306e-8
+        },
+        "trailing30": {
+          "max": 8.757654243994878,
+          "p95": 5.454220201239465,
+          "mean": 2.033272471035066
+        },
+        "trailing60": {
+          "max": 1.0248012270370808,
+          "p95": 0.6033668597411861,
+          "mean": 0.22665003094377856
+        },
+        "cutler": {
+          "max": 29.593471624197583,
+          "p95": 14.18392216154621,
+          "mean": 6.00103581707068
+        }
+      },
+      "statesDifferent": {
+        "ewm": 0,
+        "trailing30": 43,
+        "trailing60": 3,
+        "cutler": 103,
+        "prior": 54
+      },
+      "prefix": {
+        "sampled": 25,
+        "wilderMismatch": 0,
+        "cloudMismatch": 0,
+        "chikouLeak": 24,
+        "pivotUnconfirmable": 6
+      }
+    },
+    {
+      "sym": "NVDA",
+      "repo": "Sixian-Li/plain-backtest",
+      "blob": "13576ff4e215037057c344b793494ec22e701fd5",
+      "warmup": 251,
+      "days": 752,
+      "invalidOHLC": 0,
+      "duplicateDates": 0,
+      "ichimokuCurrentVsForward": 190,
+      "ichimokuDisplacement25vs26": 15,
+      "ichimokuPrevStateVsCurrent": 64,
+      "chikouFuturePopulated": 726,
+      "prior20Up": 91,
+      "prior20Down": 17,
+      "inclusive20Up": 0,
+      "inclusive20Down": 0,
+      "retrospectivePivotHigh": 107,
+      "retrospectivePivotLow": 106,
+      "confirmedPivotHigh": 107,
+      "confirmedPivotLow": 106,
+      "rsiCrosstab": {
+        "mid/inside": 80,
+        "mid/above": 420,
+        "high/above": 125,
+        "mid/below": 126,
+        "low/below": 1
+      },
+      "diffs": {
+        "ewm": {
+          "max": 3.4280925120810934e-7,
+          "p95": 2.7939051960856887e-8,
+          "mean": 9.207345004628142e-9
+        },
+        "trailing30": {
+          "max": 8.030162479571445,
+          "p95": 5.4370646786279195,
+          "mean": 2.048052869658047
+        },
+        "trailing60": {
+          "max": 1.1647546526659838,
+          "p95": 0.6130285923844383,
+          "mean": 0.21650693195139242
+        },
+        "cutler": {
+          "max": 27.564023334472417,
+          "p95": 15.874364148712367,
+          "mean": 6.316803468043663
+        }
+      },
+      "statesDifferent": {
+        "ewm": 0,
+        "trailing30": 34,
+        "trailing60": 6,
+        "cutler": 108,
+        "prior": 60
+      },
+      "prefix": {
+        "sampled": 25,
+        "wilderMismatch": 0,
+        "cloudMismatch": 0,
+        "chikouLeak": 24,
+        "pivotUnconfirmable": 3
+      }
+    },
+    {
+      "sym": "JPM",
+      "repo": "Sixian-Li/plain-backtest",
+      "blob": "cc66b6a198ed4cff6778f902693d95a7eb2cd243",
+      "warmup": 251,
+      "days": 752,
+      "invalidOHLC": 0,
+      "duplicateDates": 0,
+      "ichimokuCurrentVsForward": 174,
+      "ichimokuDisplacement25vs26": 12,
+      "ichimokuPrevStateVsCurrent": 47,
+      "chikouFuturePopulated": 726,
+      "prior20Up": 101,
+      "prior20Down": 27,
+      "inclusive20Up": 0,
+      "inclusive20Down": 0,
+      "retrospectivePivotHigh": 99,
+      "retrospectivePivotLow": 99,
+      "confirmedPivotHigh": 99,
+      "confirmedPivotLow": 99,
+      "rsiCrosstab": {
+        "mid/above": 479,
+        "high/above": 122,
+        "mid/below": 99,
+        "mid/inside": 46,
+        "low/below": 6
+      },
+      "diffs": {
+        "ewm": {
+          "max": 3.78276553192336e-7,
+          "p95": 1.0428081509417098e-8,
+          "mean": 6.069001599146147e-9
+        },
+        "trailing30": {
+          "max": 10.133706302219451,
+          "p95": 6.165749208178241,
+          "mean": 2.480125694506222
+        },
+        "trailing60": {
+          "max": 1.5370471837873296,
+          "p95": 0.7641710519950067,
+          "mean": 0.27988558917942474
+        },
+        "cutler": {
+          "max": 30.622973516901666,
+          "p95": 18.298523791716846,
+          "mean": 7.397683410699294
+        }
+      },
+      "statesDifferent": {
+        "ewm": 0,
+        "trailing30": 51,
+        "trailing60": 7,
+        "cutler": 145,
+        "prior": 50
+      },
+      "prefix": {
+        "sampled": 25,
+        "wilderMismatch": 0,
+        "cloudMismatch": 0,
+        "chikouLeak": 24,
+        "pivotUnconfirmable": 7
+      }
+    }
+  ],
+  "synthetic": {
+    "flatRsi": {
+      "pinned_TA_Lib_main": 50,
+      "pinned_pandas_ta_classic": 50,
+      "pinned_bukosabino_ta": 100,
+      "policy": "flat evidence only; no directional signal",
+      "flat15_30_60WindowRows": 0,
+      "note": "zero-total changed from 0 to 50 after pinned TA-Lib inspection; independently reran standardized function over the six price sets, aggregates unchanged (no flat 15/30/60 row)."
+    },
+    "pivot": {
+      "highs": [
+        1,
+        2,
+        5,
+        4,
+        3
+      ],
+      "pivotIndex": 2,
+      "confirmationIndex": 4,
+      "alternativeContinuation": [
+        6,
+        7
+      ]
+    },
+    "ambiguousOHLC": {
+      "entry": 100,
+      "stop": 95,
+      "target": 105,
+      "open": 100,
+      "high": 106,
+      "low": 94,
+      "close": 100,
+      "gapOpen": 93
+    }
+  },
+  "basis": "2022 warmup; 2023-2025 technical diagnostics only; quarantined KR and adjusted US; no execution, no raw data, no authenticated actual response",
+  "sources": [
+    {
+      "repo": "xgboosted/pandas-ta-classic",
+      "commit": "b41de9d6bc17ea058ec3925226aac6f1db964a3a",
+      "path": "pandas_ta_classic/overlap/ichimoku.py",
+      "blob": "9bcca404f5118db8b72141ffeab4f320ad1ea0aa"
+    },
+    {
+      "repo": "xgboosted/pandas-ta-classic",
+      "commit": "b41de9d6bc17ea058ec3925226aac6f1db964a3a",
+      "path": "pandas_ta_classic/momentum/rsi.py",
+      "blob": "96afc1479337f1a552c44d39a840b644b2437df2"
+    },
+    {
+      "repo": "xgboosted/pandas-ta-classic",
+      "commit": "b41de9d6bc17ea058ec3925226aac6f1db964a3a",
+      "path": "pandas_ta_classic/overlap/rma.py",
+      "blob": "a34add15588126620ea5f0a4df72ed3d09a69135"
+    },
+    {
+      "repo": "xgboosted/pandas-ta-classic",
+      "commit": "b41de9d6bc17ea058ec3925226aac6f1db964a3a",
+      "path": "tests/contracts/test_lookahead.py",
+      "blob": "441cba9412ca68ba1d412e268a31260c85795cd5"
+    },
+    {
+      "repo": "xgboosted/pandas-ta-classic",
+      "commit": "b41de9d6bc17ea058ec3925226aac6f1db964a3a",
+      "path": "LICENSE",
+      "blob": "295c0dba54a4a0114f96de69ecac76b5c8f1b174"
+    },
+    {
+      "repo": "TA-Lib/ta-lib",
+      "commit": "38e2d860eb3e78b446fb041b5aa1a50604433f75",
+      "path": "src/ta_func/ta_RSI.c",
+      "blob": "79452ac4ae0f5d2a70529d1e9c29e0571b71b46c"
+    },
+    {
+      "repo": "TA-Lib/ta-lib",
+      "commit": "38e2d860eb3e78b446fb041b5aa1a50604433f75",
+      "path": "src/ta_func/ta_ICHIMOKU.c",
+      "blob": "bdd76adac374bdbc48e3350661eb24325eb91f92"
+    },
+    {
+      "repo": "TA-Lib/ta-lib",
+      "commit": "38e2d860eb3e78b446fb041b5aa1a50604433f75",
+      "path": "ta_codegen/input/ichimoku/ichimoku.md",
+      "blob": "a9eb127a5bfaf932499006c656549a7620a8258b"
+    },
+    {
+      "repo": "TA-Lib/ta-lib",
+      "commit": "38e2d860eb3e78b446fb041b5aa1a50604433f75",
+      "path": "LICENSE",
+      "blob": "5cd2c8428d648c6daf2618e8300979f8d5c0932e"
+    },
+    {
+      "repo": "bukosabino/ta",
+      "commit": "a890410710a6e483c9ba08da7f3dd5089e4b9dff",
+      "path": "ta/trend.py",
+      "blob": "553afad82eb2f3456d6601f29b7033a7cad53e89"
+    },
+    {
+      "repo": "bukosabino/ta",
+      "commit": "a890410710a6e483c9ba08da7f3dd5089e4b9dff",
+      "path": "ta/momentum.py",
+      "blob": "69a4cda7b478459f0eda8370ba398e04d73e1110"
+    },
+    {
+      "repo": "bukosabino/ta",
+      "commit": "a890410710a6e483c9ba08da7f3dd5089e4b9dff",
+      "path": "LICENSE",
+      "blob": "96fbf93fe23a71129c9b78befb8364ce125b3093"
+    },
+    {
+      "repo": "freqtrade/freqtrade",
+      "commit": "6649ba69cc8067b7ac8e1ce5091e3cf7a9ca2c34",
+      "path": "docs/lookahead-analysis.md",
+      "blob": "248fce7636865827e53f002579a02d166d1315b0"
+    },
+    {
+      "repo": "freqtrade/freqtrade",
+      "commit": "6649ba69cc8067b7ac8e1ce5091e3cf7a9ca2c34",
+      "path": "docs/recursive-analysis.md",
+      "blob": "fe13aa6a87d20b1231e208dc6eed83b7271d1503"
+    },
+    {
+      "repo": "freqtrade/freqtrade",
+      "commit": "6649ba69cc8067b7ac8e1ce5091e3cf7a9ca2c34",
+      "path": "LICENSE",
+      "blob": "9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc"
+    },
+    {
+      "repo": "GregoryMorse/trendln",
+      "commit": "82dcb119a667f1a1ef5dd8e5a55624236e56973d",
+      "path": "trendln/__init__.py",
+      "blob": "a3c46508bb1e573a9c74691a37ab2a6fb1116679"
+    },
+    {
+      "repo": "GregoryMorse/trendln",
+      "commit": "82dcb119a667f1a1ef5dd8e5a55624236e56973d",
+      "path": "README.md",
+      "blob": "2691e49aaee94e9fc15d3448ff318487cb9dd2f8"
+    },
+    {
+      "repo": "GregoryMorse/trendln",
+      "commit": "82dcb119a667f1a1ef5dd8e5a55624236e56973d",
+      "path": "LICENSE",
+      "blob": "86dd8d61cbd8281f770fbf7b99996b073b3a9b62"
+    },
+    {
+      "repo": "facioquo/stock-indicators-dotnet",
+      "commit": "c97364b82190d337f417e4a0d4b2ed7363bcc6dc",
+      "path": "src/Indicators/e-j/Ichimoku/Ichimoku.Series.cs",
+      "blob": "ec379d0d1c9ff153e43a665f7a2eb8ad1f04b400"
+    },
+    {
+      "repo": "facioquo/stock-indicators-dotnet",
+      "commit": "c97364b82190d337f417e4a0d4b2ed7363bcc6dc",
+      "path": "docs/indicators/ichimoku.md",
+      "blob": "3e05aab7fadfa63f796a260741e4c517a1dbfabe"
+    },
+    {
+      "repo": "ntalegeofrey/Implementing-the-Ichimoku-trading-strategy-with-Python",
+      "commit": "74f4621a29169a0724df6e3656c414895e97e1b8",
+      "path": "ichimoku.py",
+      "blob": "7e47b85e9a5eac0926302981f01968470c71cf72"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "commit": "225337af3d8e93b9b093999e91f5a480f6e86d96",
+      "path": "skills/technical-analyst/SKILL.md",
+      "blob": "b868cf137c0a29dd9ae16dc49c6433c38cbf0d02"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "commit": "225337af3d8e93b9b093999e91f5a480f6e86d96",
+      "path": "skills/technical-analyst/scripts/_price_bars.py",
+      "blob": "8f547d35a2fb907ba62f48d9d8ae679afc9ae444"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "commit": "225337af3d8e93b9b093999e91f5a480f6e86d96",
+      "path": "skills/technical-analyst/scripts/weekly_price_action.py",
+      "blob": "bcf347736cffb8594593e5f51b12604ff9210cb5"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "commit": "225337af3d8e93b9b093999e91f5a480f6e86d96",
+      "path": "LICENSE",
+      "blob": "f04a7bced8bb1f03ce92fbdc6912594b0c37d3c0"
+    }
+  ],
+  "independent_method": "R3D4B1_DIAGNOSTIC_METHOD_v0.1.mjs"
+}

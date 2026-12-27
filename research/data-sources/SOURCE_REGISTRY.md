@@ -250,3 +250,20 @@
 | OSS-42 | [StockValuation.io](https://github.com/stockvaluation-io/stockvaluation_io/tree/c506bc1785970fc5a9ad716b04265bde2016362f) Apache-2.0 | D2 10파일, evidence/claims/scenario/provenance validation 및 tests | gate/schema 참고, per-field PIT 미래 source date·Korea/금융 coverage 별도 |
 | OSS-43 | [equity-research-skill](https://github.com/rollingSirius/equity-research-skill/tree/3d94e64ff53b325d866ea4bff69ad81a5adca8f5) MIT | D2 7파일, bank/semiconductor KPI 및 DCF/reverse/MC, output checker tests | 방법/계산 참고, capital/reinvestment·MC/threshold 미검증 |
 | OSS-44 | [Deutsche-bank-equity-valuation](https://github.com/Chanakya-jamalla/Deutsche-bank-equity-valuation/tree/9e2f3dae481329324109c35c1f5046c31f674d34) MIT | D2 5파일, RI terminal growth 추가 곱; 별도 JS D3 128.5714 vs 129.3740 | 실제 코드 채택 금지, RI/DDM 교차 검산·capital bridge 추가 |
+
+## R3-D4b-1 기술 분석·시점 (2026-12-27)
+[보고서](../empirical-validation/AI_INVESTMENT_OFFICE_TECHNICAL_TIMING_R3D4B1_v0.1_20261227.md); 4,449 후보가격 기술 진단, raw price/rights gate 유지; 인증·실전 성과 0.
+
+| ID | 공급원/구현 | 관측/판단 |
+|---|---|---|
+| LIVE-11 | [하나증권 분봉](https://developers.hanaw.com/apis/domestic-stock/quotes/get-candle-minute) | D1 bearer, 1/10/60m, KRX/NXT/SOR, adjusted default vs ORIGINAL, 전/당일, cursor, 진행봉 current; 누적 거래대금. 세션/시각·권리·response·quota 미확증, read-only 대조 후보 |
+| LIVE-02 보완 | [Alpaca V2 bars](https://docs.alpaca.markets/us/reference/stockbars), [WS](https://docs.alpaca.markets/us/docs/real-time-stock-pricing-data) | D1 raw vs adjustment, SIP/IEX, asof symbol mapping, updatedBars/correction/cancel. V3 다른 비미국 feed와 혼용 금지. permission/latency·PIT revision 실응답 미확증 |
+| TECH-API-01 | [Alpha Vantage RSI](https://www.alphavantage.co/documentation/#rsi) / [Twelve Data](https://twelvedata.com/docs/technical-indicators) | D1 지표 API 후보, raw basis/seed/시점·권리/실응답 미확증; 비교 진단만 |
+| OSS-45 | [xgboosted/pandas-ta-classic](https://github.com/xgboosted/pandas-ta-classic/tree/b41de9d6bc17ea058ec3925226aac6f1db964a3a) | D2 5 files, MIT: 표시 vs 인과 shift; lookahead=False; RMA seed; 테스트 참고 |
+| OSS-46 | [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib/tree/38e2d860eb3e78b446fb041b5aa1a50604433f75) | D2 4 files, BSD-style: pinned main Ichimoku raw output + DisplayShift, RSI flat50; 배포 확인 필요 |
+| OSS-47 | [bukosabino/ta](https://github.com/bukosabino/ta/tree/a890410710a6e483c9ba08da7f3dd5089e4b9dff) | D2 3 files, MIT: visual mean fill 및 min_periods, RSI 100/seed 차이; 그대로 채택 금지 |
+| OSS-48 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade/tree/6649ba69cc8067b7ac8e1ce5091e3cf7a9ca2c34) | D2 3 files, GPL3: lookahead·recursive 검증 설계 참고, 전체 bot/주문/코드 복사 제외 |
+| OSS-49 | [GregoryMorse/trendln](https://github.com/GregoryMorse/trendln/tree/82dcb119a667f1a1ef5dd8e5a55624236e56973d) | D2 3 files, MIT: centered extrema, prefix/confirmation gate 필요 |
+| OSS-50 | [facioquo/stock-indicators-dotnet](https://github.com/facioquo/stock-indicators-dotnet/tree/c97364b82190d337f417e4a0d4b2ed7363bcc6dc) | D2 2 files, 시리즈/stream 참고, Chikou chart-only, 라이선스 미조회 |
+| OSS-51 | [ntalegeofrey/Implementing-the-Ichimoku-trading-strategy-with-Python](https://github.com/ntalegeofrey/Implementing-the-Ichimoku-trading-strategy-with-Python/tree/74f4621a29169a0724df6e3656c414895e97e1b8) | D2 1 files, 예제 반례, 원래 산식·체결 부적격, license 미확인 |
+| OSS-52 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills/tree/225337af3d8e93b9b093999e91f5a480f6e86d96) | D2 4 files, MIT: Claude chart skill/weekly cutoff/gap validator/revision; arbitrary probability 미채택 FMP key/권리 검증 별도 |
