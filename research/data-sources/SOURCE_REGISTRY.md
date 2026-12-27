@@ -171,3 +171,17 @@
 | KR-02 추가 | [FSC 주식시세정보](https://www.data.go.kr/data/15094808/openapi.do), [KRX Open API](https://openapi.krx.co.kr/) | D1 FSC 공식 문서 실시간 표현에도 D+1 13시 명시; KRX 12/24 신규키 종료·2027Q1 공공데이터 이관 색인, 기존 API 약관 직접 | 연구 원시값 후보 FSC, live KIS/Toss/Kiwoom; 신규 KRX key 의존 금지, 권리/응답 검증 필요 |
 | OSS-28 | [KXT](https://github.com/pumpkinredbean/kxt/tree/dcf59d3f744f403b1fd573181264e1bb4074093d) | D2 11파일 MIT(meta), KIS/Toss 공통 DTO/기능 capability/페이지 처리·mock, KIS daily J 한 페이지, session·source time 결측→now 및 OHL/zero 보정, Toss 반복 cursor guard 누락, order 포함 | 부분 계약/transport/테스트 참고, 전체 채택·주문 금지, 실제 응답/권리·정규장 세션 검증 |
 | OSS-29 | [krx-openapi](https://github.com/seokhoonj/krx-openapi/tree/e2258d5f200cf26bcc45722cfee754787abab17d) | D2 6파일 MIT(meta), KRX day batch/field catalog/status/redirect key 차단/read-only Claude skill, 기존 종료예정 API 의존 | FSC 후속 adapter 설계 참고, 신규 키/기존 서비스 전체 설치 금지 |
+
+
+## R3-D3B2B2C4B 국내 원공시·PIT 빈티지 및 공시 수집기 (2026-12-27)
+[원문](../empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C4B_v0.1_20261227.md). 12/12 현대건설 DART 공식 viewer/실제 iframe 문서 ID, 총 60+60 수치, 24/50 동일단위 비교값 차이. 공식 최초 공개시각 미검증.
+
+| ID | 원천·구현 | 증거·한계 | 판단 |
+|---|---|---|---|
+| KR-12 추가 C4B | [OpenDART 목록](https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001), [원본](https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019003), [약관](https://opendart.fss.or.kr/intro/terms.do) | D1 N 정정포함, date-only, I001/I002, 100/page, ZIP binary, 통상 20k 가변, 무료 원칙·한도/키 제3자 이용 금지; D3 12 공식 viewer body 별도 | 공식 API 우선 local receipt·원문 수집; 원문권리/시간/정정/키 승인 및 실제 응답 전 미채택 |
+| KR-14 | [현대건설 DART](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250122800166), [IR](https://newsroom.hdec.kr/kr/invest/irpt.aspx) | D3 12/12 공식 잠정 본문, D4 24/50 동일 단위 빈티지 차이, 11/12 IR 날짜 2 지연; 단위 공식 헤더 전수/최초시각/chain 미확증 | receipt별 값 보존, 날짜만으로 intraday signal 금지 |
+| KR-15 | [FSS DART RSS 과거 이용 안내](https://www.klca.or.kr/KLCADownload/eBook/P8785.pdf#page=2) | D1 2015 관심사 5영업일·최근 50개, 현재 feed 응답/누락/시각 미검증 | 실시간 감지 보조 후보, list backfill·누락/지연 실측 후 |
+| OSS-30 | [opendart-client](https://github.com/seokhoonj/opendart-client/tree/a8d0e2b30a37e78323ce916faba0857844dbb5be) | D2 7파일 MIT, typed errors/pagination/raw ZIP/key redaction, test fixtures; missing total_page→1, cap, snapshot consistency 부족 | 1순위 공식 transport 후보, 원장/페이지 completeness·권리 추가, 실행 미실시 |
+| OSS-31 | [OpenDartReader](https://github.com/FinanceData/OpenDartReader/tree/7cae2d86ad05e34d4f6cc82d90a5651723288c8c) | D2 6파일 MIT, viewer single/multi/ZIP fixture, list status/timeout/first-file 한계 | 원문 resolver·fixture 보조 후보, 공식 API 우선 |
+| OSS-32 | [VolumeQuant](https://github.com/VolumeQuant/quant_py-main/tree/81b4247f0e401e3f619e30439be8b1f96b640c59) | D2 실제 잠정실적 백테스트 3파일; latest-only ticker+period, raw numeric/단위 분리 미발견; 트리 조회 실패·license 미확증 | 반례 및 테스트 아이디어만, 직접 복제 금지 |
+| OSS-33 | [OpenProxy MCP](https://github.com/MarcoYou/open-proxy-mcp/tree/ff55a47c352e0c201c4a1d8968e3e89195963b96) | D1 3파일 LICENSE PolyForm Noncommercial, 잠정실적/직전 주간 컨센서스 등 문서, runtime 소스/실응답 미확인 | 동형 제품 요구사항 참고, 채택/권리 미확정 |

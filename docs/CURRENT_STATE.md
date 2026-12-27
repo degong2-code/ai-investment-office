@@ -37,20 +37,22 @@ R3-D3B2B2C3 — KB 12/12 SEC 6-K 60/60 공식 원문 수치 일치, 15/15 빈티
 
 - R3-D3B2B2C4 v0.1: [국내 시세 정의 변화·거래대금 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C4_v0.1_20261227.md). 2026-09-14 KRX 자체 애프터마켓 신설 공식/서비스 근거, 직전일 2/2 정규장 종가 일치→신설일 0/2, 12/11~24 AlphaSquare OHLCV 150/150 vs StockAnalysis 종가 2/30(방향 7/27 불일치), 2025 사건창 인접 7/7 일치. stock_db 2023~25 거래대금 2,193/2,193 및 전체 양의 volume 7,792/7,792 close×vol proxy(코드 원문). KXT 및 KRX CLI/skill 등 신규 4 tree·2 repo 실제 17파일, pykrx/stock_db 추가 9소스 및 3 blob 감사. **KR-05 격리 유지; 거래대금/VWAP·수급 결측 차단, 15:30 정규 종가와 20시 이후 최종 체결가/venue 분리.** 공급원 실제 인증·시각·권리 미확증. C4B 현대건설 원문·최초공개·시세/권리 검증, R2-B2 뉴스·컨센서스 병행.
 
+- R3-D3B2B2C4B v0.1: [현대건설 공식 원공시·PIT 빈티지·기존 수집기 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C4B_v0.1_20261227.md). 현대건설 12/12 DART 원문 및 dcmNo, 당해 60/전기 60 수치 직접 확인. 동일 단위 24/50 차이(7/10 분기쌍), 2023/24 연간 합 8/8 반올림범위 초과 및 2025 4/4 내, IR 목록 11/12(2건 지연), 공식 시:분 최초공개 0/12. OpenDART API/약관, 3 tree/4 repo 19파일 D1/D2 감사; MIT opendart-client 우선 local transport 후보, OpenDartReader viewer fixture, 기존 VolumeQuant latest-only/단위 반례, OpenProxy D1 문서. 과거 최초시각/정정 ancestry·KPI·권리·실제 인증 0/원시 가격 격리 유지.
+
 원문 위치와 증거 한계는 [연구 색인](../research/INDEX.md). 이관 이전 회차 문서는 해당 작성 당시 상태를 보존한다. 최신 진행 상태는 이 문서가 우선한다.
 
 ## 연구 운영 방식 (2026-12-27)
 사용자 제공 [UDRP-alpha.4 원문](../research/methodology/UDRP-alpha.4.md)과 [AI IV 연구 운영 표준 v0.1](../research/RESEARCH_OPERATING_STANDARD.md)을 각 개별 연구 꼭지의 공통 방법으로 채택하였다. 기존 투자자/AI 프로젝트·공개 소스·부분 구현·데이터/API를 적극 발굴해 검증하며, 최신 정보의 실제 제공 시각·지연·사용권을 검토한다. 방법론 적용 효과와 실제 API 응답은 새로 검증해야 하며 이 변경 자체는 데이터 수집·투자 실증·제품 개발 완료가 아니다.
 
-## 다음 작업 (R1-B, R3-D3B2B2C4B 및 R2-B2 병행)
+## 다음 작업 (R1-B, R3-D3B2B2C4C 및 R2-B2 병행)
 
-72/72 발표일 후보 및 4,449/4,449 가격 날짜 후보를 바탕으로 다음 순서: ① C4에서 발견한 KRX 2026-09-14 제도 변경 전후·15:30 종가 vs 최종가/거래량 범위 및 2023~25 사건창 원시값 추가 재대조(7/7 일부 일치, 격리 유지); 거래대금 close×volume proxy 전부 차단, 기간별 규정/거래소/세션·가격종류·출처/실제 시각 정의 및 KIS/Toss/Kiwoom/FSC/Alpaca 공식 읽기 전용 응답 시험은 별도 승인 이후, ② 현대건설 12분기 공식 원문 및 KB 국내 최초 공개·정정 chain, 나머지 48개 원문 KPI 및 72 전체 PIT/SEC API/SGML, ③ 권리 실제 ex-session/2022 재무 warm-up 및 2026 관찰 구간, ④ 외부 시장/업종·거시 시계열, ⑤ 실제 장중/장전/공시·뉴스 최신성 및 정의 검증. 최신 거래일 표시로 실제 시세/거래량 정확성·권리 확정 금지. 일자만 일치해도 distinct underlying venue/session 필요. MCP 동적 코드실행/주문 도구 제거 및 pagination 검사 전 연동 금지. FSC D+1/무인증 공개 MCP 가격의 최신성 제약 유지. 사용권·비용·키 별도 확인. 전체 PIT/가격/권리 게이트 전에 실증 승격 금지.
+72/72 발표일 후보 및 4,449/4,449 가격 날짜 후보를 바탕으로 다음 순서: ① C4에서 발견한 KRX 2026-09-14 제도 변경 전후·15:30 종가 vs 최종가/거래량 범위 및 2023~25 사건창 원시값 추가 재대조(7/7 일부 일치, 격리 유지); 거래대금 close×volume proxy 전부 차단, 기간별 규정/거래소/세션·가격종류·출처/실제 시각 정의 및 KIS/Toss/Kiwoom/FSC/Alpaca 공식 읽기 전용 응답 시험은 별도 승인 이후, ② KB 12 국내 원문·현대건설 12 공식 단위 전수/분기별 KPI 및 국내 24 최초 공개·정정 chain, 나머지 48개 원문 KPI 및 72 전체 PIT/SEC API/SGML, ③ 권리 실제 ex-session/2022 재무 warm-up 및 2026 관찰 구간, ④ 외부 시장/업종·거시 시계열, ⑤ 실제 장중/장전/공시·뉴스 최신성 및 정의 검증. 최신 거래일 표시로 실제 시세/거래량 정확성·권리 확정 금지. 일자만 일치해도 distinct underlying venue/session 필요. MCP 동적 코드실행/주문 도구 제거 및 pagination 검사 전 연동 금지. FSC D+1/무인증 공개 MCP 가격의 최신성 제약 유지. 사용권·비용·키 별도 확인. 전체 PIT/가격/권리 게이트 전에 실증 승격 금지.
 
-R1-A2 후속: PRISM DART correction/body/pagination gate와 LangAlpha lineage/시계열/partial batch 계약을 참고하되 전체 설치·주문/토큰 기능 제외. C4 시세 정의 변화·거래대금 반례를 반영하고 C4B 현대건설 공식 원문 우선. FMP는 R2-B2 개인용 직접 조회/Claude 연결 조건부 비교 후보만; 독립 학습·평가·검증 DB에는 무허가 사용하지 않는다.
+R1-A2 후속: PRISM DART correction/body/pagination gate와 LangAlpha lineage/시계열/partial batch 계약을 참고하되 전체 설치·주문/토큰 기능 제외. C4 시세 정의 변화·거래대금 반례를 반영하고 C4B 현대건설 공식 원문 12/12 확인; C4C KB 국내 원문/정정·시간/KPI를 우선. OpenDART MIT opendart-client 1차 시험, OpenDartReader viewer/ZIP fixture 비교. 원장 별도, Claude Pro에 키 제공 금지. FMP는 R2-B2 개인용 직접 조회/Claude 연결 조건부 비교 후보만; 독립 학습·평가·검증 DB에는 무허가 사용하지 않는다.
 
 R1-B: Claude Pro는 기본 설계 가정, 최종 운영 채택은 G07 검증 후. 별도 승인 후 공식 CLI/SDK에서 실제 로그인/Pro 및 usage credits off 확인, 격리 환경·가상 snapshot read-only 소표본, model/도구/schema/5h·weekly·비용·실패 검증 및 독립 비교. 승인 전 사용자 계정·키·과금/설치 접근 금지. 실제 quota unknown/rejected 또는 데이터 stale/rights_blocked이면 AI 분석 보류, 독립 수집/계산은 계속 가능하도록 설계.
 
-R2-B2: Toss/KIS 우선 read-only 후보, Kiwoom/Alpaca 대조, Kakao 스크리닝 보조. 계정별 TR/feed/세션/권리(비표시·개인 보관·외부 AI·재배포), 현행 quota/요금 및 공식 TLS 확인; 인증 시험은 별도 승인 이후 6종목 12/22~24 및 열린 장에서 원주가/세션/거래량·최신성, 100/200/500 요청 계획, 실제 뉴스·공시 이벤트 검증. Toss 약관 전문 확인, FnSpace DB·제3자 제한 때문에 별도 허락 없으면 PIT 원자료 보관/AI 전송 금지; 컨센서스 pre-release vintage와 국내외 대체 자료 경로 추가 연구. R2-B 최종 선정 보류.
+R2-B2: Toss/KIS 우선 read-only 후보, Kiwoom/Alpaca 대조, Kakao 스크리닝 보조. 계정별 TR/feed/세션/권리(비표시·개인 보관·외부 AI·재배포), 현행 quota/요금 및 공식 TLS 확인; 인증 시험은 별도 승인 이후 6종목 12/22~24 및 열린 장에서 원주가/세션/거래량·최신성, 100/200/500 요청 계획, 실제 뉴스·공시 이벤트 검증. C4B OpenDART date-only 및 RSS 50건 제한 후보: 장중 최초공개·관측시간·정정/중복·전체 페이지/누락/오류 판별, key 로컬 전용·개인 약관/AI 데이터 권한 확인. Toss 약관 전문 확인, FnSpace DB·제3자 제한 때문에 별도 허락 없으면 PIT 원자료 보관/AI 전송 금지; 컨센서스 pre-release vintage와 국내외 대체 자료 경로 추가 연구. R2-B 최종 선정 보류.
 
 전일 종가·당일 시가/시세·당일 발표/뉴스의 가용성과 실제 최신성/시장 세션은 계속 별도 검증한다. FSC D+1 자료는 이 요구를 충족하지 않는다. KIS/Alpaca 등 공급원은 명세/권한/실응답 검증 전 채택 확정 금지. 유사 AI 투자 프로젝트 탐색, 원천/구현 검사, 실제 레코드 검증, 판단 변화와 실패를 회차별 누적한다. DartLab은 별도 벤치마킹 대상이며 표준화 수치 그대로 이용 금지.
 
