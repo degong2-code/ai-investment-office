@@ -159,3 +159,15 @@
 | LIVE-10 | [Financial Modeling Prep](https://financialmodelingprep.com/) | D1 공식 Claude MCP·가격·AI 정책; Basic EOD/250일일 호출, 상위 tier 조건; 구독 별도, 개인 AI 사용 조건부, 무허가 시스템 eval/development·독립 DB·재제공 제약 | 개인적 직접 조회 비교 후보, 평가/연구 DB·AI 시스템 개발에는 별도 권리 없이는 투입 금지. 인증/요금 결제/coverage 미확증 |
 | NEWS-06 | [PRISM 뉴스 수집 소스](https://github.com/dragon1086/prism-insight/tree/9c610bcb7458c67317ed6d5073fe8df2ae3e54b9) | D2 KIS 국내/해외 제목 feed, 4-page/종목·SQLite 같은 serial 정정/동초 cursor 경계 문제 | 원문/정정·수신시각·권리 미확증; 모니터링 후보만 |
 | KR-12 | [PRISM DART 공시 수집 소스](https://github.com/dragon1086/prism-insight/tree/9c610bcb7458c67317ed6d5073fe8df2ae3e54b9) | D2 public filing catalog/정정·날짜-only·본문 coverage 차단 및 테스트 의도, 실제 DART 조회 0 | C4 공식 최초공개·정정 chain 교차 검증의 비교 구현, 미확인 실제 값 유보 |
+
+
+## R3-D3B2B2C4 시세 정의 변경 및 거래대금 감사 (2026-12-27)
+[원문](../empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C4_v0.1_20261227.md). 신규 정규장/장후 가격 계약 반례. 2026-09-14 KRX 자체 after 16~20시 신설, 정규장 15:30 유지. NXT/통합 단순 원인 확정 금지.
+
+| ID | 원천·구현 | 실제 관측과 한계 | 판단 |
+|---|---|---|---|
+| KR-05 재판정 C4 | [stock_db](https://github.com/chanrran/stock_db/tree/3de942c0487072f9d876b2baa684bd5f478ca2da), [pykrx v1.2.8](https://github.com/sharebook-kr/pykrx/tree/fb0d9b30332989bd30e3f88b8c3d3cf115217dbc) | D3 30/30 OHLCV AlphaSquare, StockAnalysis 종가 2/30, 방향 7/27 불일치, KRX 제도 경계 2/2→0/2, 2025 사건 7/7. D2 default adjusted NAVER fchart(no venue/session), 거래대금 근사·수급 결측 0. 근사 산식 2,193/2,193 연구기간·7,792/7,792 전체 | 격리 유지; regular close/last 별도, proxy notional/VWAP·결측 0 금지, 2025 표본 일치만 인정 |
+| KR-13 | [KRX KIND 시장운영 공지](https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm), [Npay 2026-09-14 KRX 애프터 안내](https://help.pay.naver.com/faq/content.help?faqId=18245) | D1 정규 종가·최종 체결가·고저 범위 구분, 16~20시 KRX after, 연말 예외 달력; 종목별 eligibility/원시 체결 미확증 | 날짜별 rule version 및 정규/장후 상태 계약 우선 |
+| KR-02 추가 | [FSC 주식시세정보](https://www.data.go.kr/data/15094808/openapi.do), [KRX Open API](https://openapi.krx.co.kr/) | D1 FSC 공식 문서 실시간 표현에도 D+1 13시 명시; KRX 12/24 신규키 종료·2027Q1 공공데이터 이관 색인, 기존 API 약관 직접 | 연구 원시값 후보 FSC, live KIS/Toss/Kiwoom; 신규 KRX key 의존 금지, 권리/응답 검증 필요 |
+| OSS-28 | [KXT](https://github.com/pumpkinredbean/kxt/tree/dcf59d3f744f403b1fd573181264e1bb4074093d) | D2 11파일 MIT(meta), KIS/Toss 공통 DTO/기능 capability/페이지 처리·mock, KIS daily J 한 페이지, session·source time 결측→now 및 OHL/zero 보정, Toss 반복 cursor guard 누락, order 포함 | 부분 계약/transport/테스트 참고, 전체 채택·주문 금지, 실제 응답/권리·정규장 세션 검증 |
+| OSS-29 | [krx-openapi](https://github.com/seokhoonj/krx-openapi/tree/e2258d5f200cf26bcc45722cfee754787abab17d) | D2 6파일 MIT(meta), KRX day batch/field catalog/status/redirect key 차단/read-only Claude skill, 기존 종료예정 API 의존 | FSC 후속 adapter 설계 참고, 신규 키/기존 서비스 전체 설치 금지 |

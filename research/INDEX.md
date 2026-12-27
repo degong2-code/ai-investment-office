@@ -43,11 +43,13 @@
 
 | 2026-12-27 | [AI_INVESTMENT_OFFICE_DATA_PIPELINE_REUSE_R1A2_v0.1_20261227.md](ai-operation/AI_INVESTMENT_OFFICE_DATA_PIPELINE_REUSE_R1A2_v0.1_20261227.md) | R1-A2 — PRISM/LangAlpha 고정 2 repo 60파일·7 issue, KIS 시세/뉴스/수급/DART·PIT 및 source lineage/correction/권한 반례; FMP 공식 Claude MCP·조건부 AI 권리·요금, 가상 산술 4건·인증 0 |
 
+| 2026-12-27 | [AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C4_v0.1_20261227.md](empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C4_v0.1_20261227.md) | C4 — KRX 2026-09-14 장후 제도 변경 전후 2/2→0/2, 30행 OHLCV 대조/종가 2/30·방향 7/27, 2025 사건 7/7, 거래대금 proxy 7,792/7,792, KXT/KRX skill·pykrx/stock_db 소스 26파일 감사; 인증 0·원시/권리/전체 PIT 미승격 |
+
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
 ## 이관 검증
 - [MIGRATION_MANIFEST.md](MIGRATION_MANIFEST.md): 로컬 원본/공개본 SHA-256 및 이관 범위. 원문 미확인 상태에서 요약으로 재구성하지 않았다. D3A 공개본에서는 원시 관측값만 공개하지 않으며 자료 URL, 기간, 산식, 제한, 결과를 보존한다.
-- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R1-B(Claude Pro 가상 read-only/실사용량 시험, 승인 필요)·R2-B2(API 실제 권리/실응답 및 뉴스/컨센서스, C4 병행)·R3-D3B2B2C4(원시가격 교차 검증 반례 해결, 시점/기업행위·품질 게이트). R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
+- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R1-B(Claude Pro 가상 read-only/실사용량 시험, 승인 필요)·R2-B2(API 실제 권리/실응답 및 뉴스/컨센서스, C4 병행)·R3-D3B2B2C4B(현대건설 원문·국내 최초시각/정정, C4 가격정의·proxy 반례 및 원시가격/기업행위·권리 게이트). R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
 
 ## 회차 추가 형식
 회차 ID·기준일·상위 목적/자료·검증 수준·새 사실/근거·결정 변화·실패·미해결 및 다음 단계. 검증에 필요한 실제 소스/버전/입력·알려진 제약을 기록. 색인과 현재 상태를 함께 업데이트한다.

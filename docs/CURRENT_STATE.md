@@ -35,16 +35,18 @@ R3-D3B2B2C3 — KB 12/12 SEC 6-K 60/60 공식 원문 수치 일치, 15/15 빈티
 
 - R1-A2 v0.1 (병행): [데이터 파이프라인 재사용·Claude Pro 연결 심층 감사](../research/ai-operation/AI_INVESTMENT_OFFICE_DATA_PIPELINE_REUSE_R1A2_v0.1_20261227.md). PRISM/LangAlpha 고정 2 repo 60파일·7 issue, 공급원/시세 정의/뉴스·수급·DART·PIT 경로 및 결측·정정·주문 격리 반례. FMP 공식 Claude MCP·요금·AI 사용정책 직접 확인: 개인 분석 조건부 후보, 무허가 AI 평가/개발·독립 DB/외부 제공 금지. 시세 조정 4개 가상 산술 검증(패키지 실행 아님), 실제 인증/실응답 0. C4/R2-B2에 재사용 후보·권리 제한 반영; R1-B 평가에는 가상 또는 별도 승인 데이터만.
 
+- R3-D3B2B2C4 v0.1: [국내 시세 정의 변화·거래대금 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C4_v0.1_20261227.md). 2026-09-14 KRX 자체 애프터마켓 신설 공식/서비스 근거, 직전일 2/2 정규장 종가 일치→신설일 0/2, 12/11~24 AlphaSquare OHLCV 150/150 vs StockAnalysis 종가 2/30(방향 7/27 불일치), 2025 사건창 인접 7/7 일치. stock_db 2023~25 거래대금 2,193/2,193 및 전체 양의 volume 7,792/7,792 close×vol proxy(코드 원문). KXT 및 KRX CLI/skill 등 신규 4 tree·2 repo 실제 17파일, pykrx/stock_db 추가 9소스 및 3 blob 감사. **KR-05 격리 유지; 거래대금/VWAP·수급 결측 차단, 15:30 정규 종가와 20시 이후 최종 체결가/venue 분리.** 공급원 실제 인증·시각·권리 미확증. C4B 현대건설 원문·최초공개·시세/권리 검증, R2-B2 뉴스·컨센서스 병행.
+
 원문 위치와 증거 한계는 [연구 색인](../research/INDEX.md). 이관 이전 회차 문서는 해당 작성 당시 상태를 보존한다. 최신 진행 상태는 이 문서가 우선한다.
 
 ## 연구 운영 방식 (2026-12-27)
 사용자 제공 [UDRP-alpha.4 원문](../research/methodology/UDRP-alpha.4.md)과 [AI IV 연구 운영 표준 v0.1](../research/RESEARCH_OPERATING_STANDARD.md)을 각 개별 연구 꼭지의 공통 방법으로 채택하였다. 기존 투자자/AI 프로젝트·공개 소스·부분 구현·데이터/API를 적극 발굴해 검증하며, 최신 정보의 실제 제공 시각·지연·사용권을 검토한다. 방법론 적용 효과와 실제 API 응답은 새로 검증해야 하며 이 변경 자체는 데이터 수집·투자 실증·제품 개발 완료가 아니다.
 
-## 다음 작업 (R1-B, R3-D3B2B2C4 및 R2-B2 병행)
+## 다음 작업 (R1-B, R3-D3B2B2C4B 및 R2-B2 병행)
 
-72/72 발표일 후보 및 4,449/4,449 가격 날짜 후보를 바탕으로 다음 순서: ① KR-05 종가 0/9 일치 원인/거래소·세션·수정 정의 검증 및 2023~25 사건창 가격 재대조(격리, 원시/권리 게이트 유지), KIS/Toss/Kiwoom/Alpaca 공식 읽기 전용 응답 시험은 별도 승인 이후, ② 현대건설 12분기 공식 원문 및 KB 국내 최초 공개·정정 chain, 나머지 48개 원문 KPI 및 72 전체 PIT/SEC API/SGML, ③ 권리 실제 ex-session/2022 재무 warm-up 및 2026 관찰 구간, ④ 외부 시장/업종·거시 시계열, ⑤ 실제 장중/장전/공시·뉴스 최신성 및 정의 검증. 최신 거래일 표시로 실제 시세/거래량 정확성·권리 확정 금지. 일자만 일치해도 distinct underlying venue/session 필요. MCP 동적 코드실행/주문 도구 제거 및 pagination 검사 전 연동 금지. FSC D+1/무인증 공개 MCP 가격의 최신성 제약 유지. 사용권·비용·키 별도 확인. 전체 PIT/가격/권리 게이트 전에 실증 승격 금지.
+72/72 발표일 후보 및 4,449/4,449 가격 날짜 후보를 바탕으로 다음 순서: ① C4에서 발견한 KRX 2026-09-14 제도 변경 전후·15:30 종가 vs 최종가/거래량 범위 및 2023~25 사건창 원시값 추가 재대조(7/7 일부 일치, 격리 유지); 거래대금 close×volume proxy 전부 차단, 기간별 규정/거래소/세션·가격종류·출처/실제 시각 정의 및 KIS/Toss/Kiwoom/FSC/Alpaca 공식 읽기 전용 응답 시험은 별도 승인 이후, ② 현대건설 12분기 공식 원문 및 KB 국내 최초 공개·정정 chain, 나머지 48개 원문 KPI 및 72 전체 PIT/SEC API/SGML, ③ 권리 실제 ex-session/2022 재무 warm-up 및 2026 관찰 구간, ④ 외부 시장/업종·거시 시계열, ⑤ 실제 장중/장전/공시·뉴스 최신성 및 정의 검증. 최신 거래일 표시로 실제 시세/거래량 정확성·권리 확정 금지. 일자만 일치해도 distinct underlying venue/session 필요. MCP 동적 코드실행/주문 도구 제거 및 pagination 검사 전 연동 금지. FSC D+1/무인증 공개 MCP 가격의 최신성 제약 유지. 사용권·비용·키 별도 확인. 전체 PIT/가격/권리 게이트 전에 실증 승격 금지.
 
-R1-A2 후속: PRISM DART correction/body/pagination gate와 LangAlpha lineage/시계열/partial batch 계약을 참고하되 전체 설치·주문/토큰 기능 제외. C4 국내 종가 0/9 원인 검증과 현대건설 공식 원문 우선. FMP는 R2-B2 개인용 직접 조회/Claude 연결 조건부 비교 후보만; 독립 학습·평가·검증 DB에는 무허가 사용하지 않는다.
+R1-A2 후속: PRISM DART correction/body/pagination gate와 LangAlpha lineage/시계열/partial batch 계약을 참고하되 전체 설치·주문/토큰 기능 제외. C4 시세 정의 변화·거래대금 반례를 반영하고 C4B 현대건설 공식 원문 우선. FMP는 R2-B2 개인용 직접 조회/Claude 연결 조건부 비교 후보만; 독립 학습·평가·검증 DB에는 무허가 사용하지 않는다.
 
 R1-B: Claude Pro는 기본 설계 가정, 최종 운영 채택은 G07 검증 후. 별도 승인 후 공식 CLI/SDK에서 실제 로그인/Pro 및 usage credits off 확인, 격리 환경·가상 snapshot read-only 소표본, model/도구/schema/5h·weekly·비용·실패 검증 및 독립 비교. 승인 전 사용자 계정·키·과금/설치 접근 금지. 실제 quota unknown/rejected 또는 데이터 stale/rights_blocked이면 AI 분석 보류, 독립 수집/계산은 계속 가능하도록 설계.
 
