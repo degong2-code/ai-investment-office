@@ -168,6 +168,8 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [DP1a/D4a 기술 진단](../research/empirical-validation/AI_INVESTMENT_OFFICE_SIGNAL_DATA_SENSITIVITY_R3DP1A_D4A_v0.1_20261227.md): 고정 6사 후보 4,449에서 1일 신호의 하루 지연·5/20일·저변동성 결합이 후보 순위에 크게 영향(동률 포함), 예측/전략 우위 아님. 기간별 cutoff/freshness 차등 검증, raw/adjusted/배당/분할·수익률 단위 분리 및 2022~26 수능 예외 근거, top set 동률의 임의 처리 금지. 미국 EOD/PIT TickerDB 개인 조건부 후보를 확인하되 장중 및 한국 장전 부적합·PIT 및 권리 실증 전 사용 확정 금지. Massive의 개인 권리/종료 데이터 삭제 조건처럼 source license와 원장 보존의 충돌을 검토한다. Claude Pro/별도 데이터 구독 구분 및 안전·권리 게이트 유지. 고가치 E/L 공식 자료/기대치 연구 병행.
 
+[R3-B3a/C4C 실적 기대·가치평가 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_EARNINGS_EXPECTATION_AUDIT_R3B3A_v0.1_20261227.md)는 prior company guide, analyst consensus timestamped/basis, prior-year naïve, official as-released actual, adjusted/expense-specific earnings, updated forward guide, price action 및 위험을 분리하도록 보완한다. NVDA 11/11 매출 상단 초과와 margin 5/5/1은 같은 회사의 기술 비교이지 보편 예측 타당성 아님. H20 EPS 정의의 반전·TTM split 혼합 3/9처럼 결정적으로 중요한 입력은 AI보다 먼저 결정론적으로 검증. 은행/비은행 L03·L01과 E01/E02, 업종 KPI 및 same-horizon C2 분리 유지. actual pre-vintage/동일 basis/권리 gate 통과 E01 0/6; 공급원/가격/실행/비용·수익성 확정 금지. 다음 가치·기업 위험 연구(B3b/L), 별도 R2-B2/R1-B 승인. Claude Pro 기본 가정 유지. 이 조정은 투자 전략 또는 가중치 확정 아님.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan

@@ -1,0 +1,71 @@
+{
+  "version": "0.1",
+  "round": "R3-D3B2B3a/C4C",
+  "parent": "902332e79336e8f638fcf89be4394dcaa840d534",
+  "as_of": "2026-12-27",
+  "cohort": "NVDA 2023-02-22 through 2025-11-19 release cohort; prior fixed six 2025 earnings events",
+  "qualification": {
+    "source_actual_provider_snapshots": 0,
+    "E01_qualifying_events": 0,
+    "authenticated_api_calls": 0,
+    "trade_economic_backtests": 0,
+    "third_party_code_runs": 0
+  },
+  "n": 11,
+  "rev": {
+    "above": 11,
+    "within": 0,
+    "below": 0
+  },
+  "rev_mean": 8.886,
+  "rev_median": 7.945,
+  "gm": {
+    "above": 5,
+    "within": 5,
+    "below": 1
+  },
+  "ttm_n": 9,
+  "ttm_mixed": 3,
+  "ttm_examples": [
+    {
+      "i": 6,
+      "raw": 15.29,
+      "adjusted": 2.132,
+      "ratio": 7.1717
+    },
+    {
+      "i": 7,
+      "raw": 12.36,
+      "adjusted": 2.541,
+      "ratio": 4.8642
+    },
+    {
+      "i": 8,
+      "raw": 8.32,
+      "adjusted": 2.938,
+      "ratio": 2.8319
+    }
+  ],
+  "diagnostics": {
+    "nvda_eps_with_H20": -7.955,
+    "nvda_eps_without_H20": 9.091,
+    "nvda_revenue_benzinga": 1.199,
+    "nvda_revenue_visible_alpha": 1.995,
+    "sk_op_fnguide": 12.856,
+    "sk_op_yonhap": 10.161,
+    "dhi_eps_zacks_pre": -3.371,
+    "dhi_eps_stockstory": -5.147,
+    "dhi_yoy": -26.705,
+    "hdec_op_pre": 17.674,
+    "kb_pre": 3.494,
+    "jpm_headline_vs_preview": 9.978,
+    "jpm_yoy": 14.189,
+    "jpm_adjusted_comparator": 9.503
+  },
+  "notes": [
+    "Aggregate arithmetic diagnostics only; relative surprises use estimate denominator for definition sensitivity, not DL1 E01 price denominator.",
+    "TTM sums are rolling quarter EPS, not exact reported annual diluted EPS; split-normalization only; not actual price multiples.",
+    "Actual consensus basis/vintage/rights and raw price gate unverified; no investment performance."
+  ],
+  "source_report": "AI_INVESTMENT_OFFICE_EARNINGS_EXPECTATION_AUDIT_R3B3A_v0.1_20261227.md"
+}

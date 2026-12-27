@@ -222,3 +222,17 @@
 | OSS-35 | [yfinance](https://github.com/ranaroussi/yfinance/tree/76a51077463d0d493fd11c6dfb5790d26c01f5c3) Apache-2.0 | D1/D2 4파일 auto_adjust=False split-adjusted, repair 미래 calibration/flag exception | 원주가 대체 금지; 별도 revision provenance와 as-of gate |
 | OSS-36 | [stock-indicators-python](https://github.com/facioquo/stock-indicators-python/tree/bb03c97d130f775a969d506cb40a7a3081b04931) Apache-2.0 | D2 5파일 ROC·stdev(price level, not return)·C# delegate·warmup tests | 지표 규격/테스트 참고, volatility return SD 별도; 실행 0 |
 | OSS-37 | [tickerdb-python](https://github.com/tickerdb/tickerdb-python/tree/b7d635d8e47bc3429c3b9c9bd21681c238ac4468) MIT | D2 6파일 adjustment, paginated iterator, retry & rate/credits, mocked vs live tests, env key | local read-only SDK/transport 후보, repeat cursor/rights/cutoff/cost guard 별도; 인증 0 |
+
+## R3-B3a/C4C 기대치·가이던스·가치평가 (2026-12-27)
+
+[보고서](../empirical-validation/AI_INVESTMENT_OFFICE_EARNINGS_EXPECTATION_AUDIT_R3B3A_v0.1_20261227.md) — 실제 provider vintage 적격 0/6, 인증 0; 원시 가격·권리·성과 게이트 유지.
+
+| ID | 공급원·구현 | 관측/제약 | 판단 |
+|---|---|---|---|
+| US-EOD-01/EST 추가 | [TickerDB fundamentals](https://tickerdb.com/docs/fundamentals) | D1 8-K 일부 필드만 먼저 갱신, cash/debt fiscal vintage 혼재, analyst 실제 수집일부터·forward PE ~2026-09-11 및 revenue surprise 2026Q3; adjusted Pro/Commercial | 2023~25 기대치 backfill 금지, prospective EOD 후보; 실제 시점·권리/응답 검증 |
+| EST-02 | [OHLC.io](https://ohlc.io/docs/analyst-estimates) | D1 /v2/estimates Pro capability 50 credits/symbol, collection effective_date vs publication as_of, 이미 발표된 period 제외, precise forecast ref time unknown | snapshot 및 vintage 비교 후보, coverage/basis/rights/cost 미확증 |
+| EST-03 | [Eulerpool](https://eulerpool.com/financial-data-api/equity-estimates-history) | D1 old endpoint redirect, archived 2024-12-04~, weekday 2026-12-17~, paid PIT $250/mo addon 안내, 무료 색인과 직접 원문 차이 | 2023 전체 미충족, 부분 조사/새 데이터 조건부; 권리/실응답 비용 별도 |
+| US-06 추가 | NVIDIA 공식 12 IR + 4/15 SEC 8-K | D3 11/11 매출 guide range 상회, margin 5/5/1, H20 정의 반전; actual company guidance ≠ analyst expectations | 사실·전망·기대·특별손익 개별 필드, 발표 전 immutable provider timestamp 필요 |
+| OSS-38 | [gielsss/Post-earnings-announcement-drift](https://github.com/gielsss/Post-earnings-announcement-drift/tree/382a550c7794db4c3f6377ee62b125cbe0990a26) | D2 3파일, BMO/AMC CAR/FF3 + EPS/rev surprise, unknown timing BMO default 및 source 불일치 | 개념/decision log 참고; 권리·코드·실증 미통과 |
+| OSS-39 | [dylan-jeon/earnings-surprise-analysis](https://github.com/dylan-jeon/earnings-surprise-analysis/tree/48777624b929b005ab93ff1ccd4e23dd9bf9afea) | D2 3파일, retrospective Yahoo, date normalization, current index, whole-sample winsorize | 연구 방법 참고, E01 PIT·승격 금지 |
+| OSS-40 | [efesemerci/Earnings-Prediction-Engine](https://github.com/efesemerci/Earnings-Prediction-Engine/tree/223cf556a460db20616e84171731dff313d779ca) | D2 2파일, walk-forward 36m, forecast combination/IC, NaN→0 | 기준선/배합 연구 개념 참고, 권리·실행·결측 검증 필요 |
