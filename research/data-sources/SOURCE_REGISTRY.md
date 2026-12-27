@@ -285,3 +285,12 @@
 | OSS-57 | [technicalindicators JS](https://github.com/anandanand84/technicalindicators/tree/7740f17cf681a2b1ace3009f5f396c14cbadf1f1) MIT | Export 121 class/function entries; browser/node candidate, no direct trade |
 | OSS-58 | [vectorbt](https://github.com/polakowo/vectorbt/tree/44f994f5a5a897a9fff6a9ae3b625a0c9ef91aea) Apache2+Commons Clause | Factory/research framework only conditional, commercial use restriction |
 | OSS-52 보완 | [TraderMonty Claude Skills](https://github.com/tradermonty/claude-trading-skills/tree/225337af3d8e93b9b093999e91f5a480f6e86d96) | breadth/RS/top/exit 9 SKILL/source files. FMP key/rights, heuristic weights, missing reweight/estimated history not calibrated; reusable coverage/provenance/position state |
+
+## R3-D4b-1Y 지표 계산 정의·국면 감사 (2026-12-27)
+[보고서](../empirical-validation/AI_INVESTMENT_OFFICE_REGIME_INDICATORS_R3D4B1Y_v0.1_20261227.md) 및 [정량 진단](../empirical-validation/R3D4B1Y_REGIME_DIAGNOSTICS_v0.1.json). 기존 OSS-45/46/53 (pandas-ta-classic/TA-Lib/LEAN) 동일 pin, Keltner/Squeeze/SuperTrend/CHOP/ER 실제 source/문서 차이. TA-Lib main 신규 구현 배포 여부 미확인. 29 outputs independent diagnostics; data source rights/real API/financial performance not validated.
+
+| ID | 소스 | 판단 |
+|---|---|---|
+| OSS-59 | [regime-detector](https://github.com/vivchar2002-cyber/regime-detector/tree/3f2bb8446bad14656637c1057112a4abdeecfbaf) | D2 7파일 MIT. ADX/BBW/Hurst 2/3 및 진단 인터페이스 참고, tie/insufficient stale/MTF availability·vol vs trend 문제; 전체 채택/실행 보류 |
+| OSS-60 | [epfl-lasa/changepoint-detection](https://github.com/epfl-lasa/changepoint-detection/tree/4cac1ab497e08cd2f87af38f59c36655461b71c3) | D2 univariate online recurrence+MIT license. O(T²), constant hazard r0 상수의 함정, filtered run length 후보/모델 필요; 직접 실행 및 금융 성과 미검증 |
+| OSS-61 | [Sakeeb91/market-regime-detection](https://github.com/Sakeeb91/market-regime-detection/tree/52b2aab9aa088af0f6c8334de9a46dedda43d05b) | D1 README/tree: 계획 위주, 엔진 코드/라이선스 확인 못함, 유보 |

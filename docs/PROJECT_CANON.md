@@ -191,6 +191,10 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [범용 기술적 분석 지표 지도](../research/empirical-validation/AI_INVESTMENT_OFFICE_INDICATOR_UNIVERSE_R3D4B1X_v0.1_20261227.md): RSI·일목은 예시이며 전체 기술적 분석·거래정보 17개 계열, 소스별 registry는 계속 확장. 지표명 개수·인기도·상관·기술 검산과 실제 증분 성과를 구분. 가격·추세·강도·국면·위치·변동/리스크/청산 기술과 거래량·가격분포·미시구조·시장 폭·상대강도·수급·파생이라는 서로 다른 데이터 계열을 전략별 요구에 연결. 실제 bar proxy와 거래 tick/quote/투자자 실제 정보/공개 시점 분리. 계열 중에서 대표·대안·고급을 비교하고 A/B 독립 평가, no indiscriminate voting; 높은 공통 P0 정확도·권리·거래시점/위험 게이트. D4b-1Y 및 D4b-2 수급·거래흐름/시장폭, B3c/M 동급 A/B 연구, D4b-3 파생·D4c·D5. 각 경제적 효과/가중치 검증 전 확정 금지.
 
+### 13.6 B 기술지표의 근본적 측정 역할과 국면 (R3-D4b-1Y)
+
+[국면·추세·모멘텀·변동성 비교](../research/empirical-validation/AI_INVESTMENT_OFFICE_REGIME_INDICATORS_R3D4B1Y_v0.1_20261227.md): 29 출력/12 가상 경로와 4,449 후보, 서로 다른 방향·추세강도/경로효율·가격위치·모멘텀/가속·변동성/위험·전환/신뢰도 별도. ADX≥25인 1,820 중 ER<.2 532, squeeze variant 405일 차이, gap/fixed return/flat/CHOP>100·tie/MTF·state 반례; 대표/고급 후보의 formula ID, 버전·seed·warmup·가격 basis·시점·validity 필수. 단순 대표→대안/계열 ablation→동일 위험/비용/시간순 OOS, 실제 경제성과 미검증. B 데이터의 독립성이 높은 D4b-2 우선, D4b-1Y 추가 패턴/고급·B3c/M 동급. Claude Pro 결과 해석 가정, 계산/정정 deterministic 로컬.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
