@@ -236,3 +236,17 @@
 | OSS-38 | [gielsss/Post-earnings-announcement-drift](https://github.com/gielsss/Post-earnings-announcement-drift/tree/382a550c7794db4c3f6377ee62b125cbe0990a26) | D2 3파일, BMO/AMC CAR/FF3 + EPS/rev surprise, unknown timing BMO default 및 source 불일치 | 개념/decision log 참고; 권리·코드·실증 미통과 |
 | OSS-39 | [dylan-jeon/earnings-surprise-analysis](https://github.com/dylan-jeon/earnings-surprise-analysis/tree/48777624b929b005ab93ff1ccd4e23dd9bf9afea) | D2 3파일, retrospective Yahoo, date normalization, current index, whole-sample winsorize | 연구 방법 참고, E01 PIT·승격 금지 |
 | OSS-40 | [efesemerci/Earnings-Prediction-Engine](https://github.com/efesemerci/Earnings-Prediction-Engine/tree/223cf556a460db20616e84171731dff313d779ca) | D2 2파일, walk-forward 36m, forecast combination/IC, NaN→0 | 기준선/배합 연구 개념 참고, 권리·실행·결측 검증 필요 |
+
+## R3-B3b/L 가치·위험 (2026-12-27)
+
+[보고서](../empirical-validation/AI_INVESTMENT_OFFICE_VALUATION_QUALITY_R3B3B_v0.1_20261227.md), 6사 공식 사례/8 산술 검사; 인증 0, 외부 코드 실행 0, 경제 실증 0.
+
+| ID | 공급원/구현 | 관측 | 판단 |
+|---|---|---|---|
+| US-PIT-02 | [Sharadar fundamentals](https://sharadar.com/fundamentals), [terms](https://sharadar.com/terms) | D1 ARQ/ARY/ART vs MR, daily two ET updates/claimed 24h Form10; $19–39/mo, personal/AI excerpt/no train ≤30d, termination delete or Retained Copy | 미국 장기 PIT 후보, actual per-field availability/rights/Claude Pro 미확증; raw GitHub/AI 전송 금지 |
+| US-PIT-03 | [Intrinio](https://product.intrinio.com/documentation/web_api/get_fundamental_standardized_financials_v2), [filing](https://docs.intrinio.com/documentation/web_api/get_filing_by_id_v2) | D1 8K disclosed time, filing/update date/signatures, pagination, Q/TTM/YTD | actual value-level vintage, revisions/price/rights/cost/response 검증 필요 |
+| KR official add | [SK hynix KIND](https://kind.krx.co.kr/external/2025/05/15/002125/20250515004980/11013.htm), [현대건설 KIND](https://kind.krx.co.kr/external/2025/05/15/001196/20250515002819/11013.htm), [KB IR](https://m.kbfg.com/IR_new/2025_1/player/vod_kor.html) | D3 자체 산술; CFO/cash/연결/정상화 credit cost 및 CET1 구분 | date-only 및 정정 보존, API 실응답 없음 |
+| OSS-41 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit/tree/98a105e7c7fc27e7cb2f205cdfe39634da008350) MIT | D2 7파일, model/ratio/quality tests & Claude plugin hosted FMP key | 순수 계산·테스트 후보; hosted key 금지, 권리·runtime 검증 |
+| OSS-42 | [StockValuation.io](https://github.com/stockvaluation-io/stockvaluation_io/tree/c506bc1785970fc5a9ad716b04265bde2016362f) Apache-2.0 | D2 10파일, evidence/claims/scenario/provenance validation 및 tests | gate/schema 참고, per-field PIT 미래 source date·Korea/금융 coverage 별도 |
+| OSS-43 | [equity-research-skill](https://github.com/rollingSirius/equity-research-skill/tree/3d94e64ff53b325d866ea4bff69ad81a5adca8f5) MIT | D2 7파일, bank/semiconductor KPI 및 DCF/reverse/MC, output checker tests | 방법/계산 참고, capital/reinvestment·MC/threshold 미검증 |
+| OSS-44 | [Deutsche-bank-equity-valuation](https://github.com/Chanakya-jamalla/Deutsche-bank-equity-valuation/tree/9e2f3dae481329324109c35c1f5046c31f674d34) MIT | D2 5파일, RI terminal growth 추가 곱; 별도 JS D3 128.5714 vs 129.3740 | 실제 코드 채택 금지, RI/DDM 교차 검산·capital bridge 추가 |

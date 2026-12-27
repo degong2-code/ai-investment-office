@@ -170,6 +170,8 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [R3-B3a/C4C 실적 기대·가치평가 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_EARNINGS_EXPECTATION_AUDIT_R3B3A_v0.1_20261227.md)는 prior company guide, analyst consensus timestamped/basis, prior-year naïve, official as-released actual, adjusted/expense-specific earnings, updated forward guide, price action 및 위험을 분리하도록 보완한다. NVDA 11/11 매출 상단 초과와 margin 5/5/1은 같은 회사의 기술 비교이지 보편 예측 타당성 아님. H20 EPS 정의의 반전·TTM split 혼합 3/9처럼 결정적으로 중요한 입력은 AI보다 먼저 결정론적으로 검증. 은행/비은행 L03·L01과 E01/E02, 업종 KPI 및 same-horizon C2 분리 유지. actual pre-vintage/동일 basis/권리 gate 통과 E01 0/6; 공급원/가격/실행/비용·수익성 확정 금지. 다음 가치·기업 위험 연구(B3b/L), 별도 R2-B2/R1-B 승인. Claude Pro 기본 가정 유지. 이 조정은 투자 전략 또는 가중치 확정 아님.
 
+[R3-B3b/L 가치·재무 위험 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_VALUATION_QUALITY_R3B3B_v0.1_20261227.md): 좁은 CFO−현금취득 proxy/회사식 FCF/FCFF·FCFE를 분리, 연결/별도 및 YTD/단독분기, 현금과 단기투자/필수 운영현금·claim의 차이 확인. 비금융은 정상화 NOPAT·운전자본·재투자·신규자본수익률·risk discount/주식단위; 금융은 L03 보통주 book·ROE/잔여이익 및 CET1/RWA·credit cost·환원 제약 별도. 단일 분기 CFO 음수/이익·저 P/B를 단독 판단으로 사용하지 않는다. 6사 고정 기술 감사 및 가상 RI/DDM 교차검산, 실제 수익성·전략 가중치 미확정. FinanceToolkit/StockValuation.io 부분 재사용 검토 및 외부 코드 시험·유료 API/권리/Claude Pro 실측 별도; B3c/M 외부 환경→기업/업종 KPI 연결 연구가 다음 우선.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
