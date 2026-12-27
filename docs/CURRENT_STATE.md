@@ -1,7 +1,9 @@
 # 현재 상태 — 2026-12-27 (KST)
 
 ## 현재 마일스톤
-**R3-B3b/L — [가치평가·재무 위험 감사 v0.1](../research/empirical-validation/AI_INVESTMENT_OFFICE_VALUATION_QUALITY_R3B3B_v0.1_20261227.md).**  B3b/L — 6사 고정 원문(비금융 4·금융 2), CFO/FCF 정의·분기/연결·CET1/위험 검산, 8/8 산술 검사, 4 repo 29파일 고정 SHA·RI 이중 성장 반례, Sharadar/Intrinio 후보; 실제 가격·권리·경제적 실증 미확증. [집계](../research/empirical-validation/R3B3B_VALUATION_DIAGNOSTICS_v0.1.json). 다음 B3c/M 외부 환경·시장/업종 KPI 연결 및 증분 검증 계약; L03 별도 모델과 P0 field vintage 유지, R2-B2/R1-B 별도 승인.
+**R3-DL2 — [투자 대상 선정과 거래 판단 이원화 v0.1](../research/investment-strategies/AI_INVESTMENT_OFFICE_DUAL_DECISION_CONTRACT_R3DL2_v0.1_20261227.md).** 사용자 확정: A(기업·업종·거시 유인)와 B(현재가 적정성, 일목/RSI/지지저항·수급/외국인/기관·선물·심리 proxy, 거래·보유기간/청산)를 명시적으로 분리하고 B를 독립 핵심으로 승격. 전략에 따라 B>A 가능; 보편 가중치 미확정. A-only/B-only/A+B 및 선택 효과 vs 거래 효과 검증 계약, 공통 R 게이트. 기존 B3b/L/DP1a/D4a 기록·미완료 보존. **다음 D4b-1 차트/시점/보유·청산**, B3c/M은 동급 별도 A·B 연결축으로 병행; D4b-2/3 수급·파생, D4c 거래정책. 이번 원칙 개정은 실제 성과·API/전략 검증이 아님.
+
+**R3-B3b/L — [가치평가·재무 위험 감사 v0.1](../research/empirical-validation/AI_INVESTMENT_OFFICE_VALUATION_QUALITY_R3B3B_v0.1_20261227.md).**  B3b/L — 6사 고정 원문(비금융 4·금융 2), CFO/FCF 정의·분기/연결·CET1/위험 검산, 8/8 산술 검사, 4 repo 29파일 고정 SHA·RI 이중 성장 반례, Sharadar/Intrinio 후보; 실제 가격·권리·경제적 실증 미확증. [집계](../research/empirical-validation/R3B3B_VALUATION_DIAGNOSTICS_v0.1.json). 후속 B3c/M 외부 환경·시장/업종 KPI 연결 및 증분 검증 계약은 DL2의 동급 독립 축; L03 별도 모델과 P0 field vintage 유지, R2-B2/R1-B 별도 승인.
 
 **R3-D3B2B3a/C4C — [실적·기대치·가치평가 감사 v0.1](../research/empirical-validation/AI_INVESTMENT_OFFICE_EARNINGS_EXPECTATION_AUDIT_R3B3A_v0.1_20261227.md).** NVIDIA 12 공식 전망/11 matched, 매출 11/11 상단 초과·non-GAAP GM 5/5/1(상/내/하); H20 EPS 정의 반전 -7.95/+9.09%, 6사 발표 전 후보 6/6·E01 적격 0/6, NVDA TTM 혼합 3/9(최대 사례 7.17배), TickerDB 2026 analyst 시작 제한/Eulerpool paid·OHLC.io 시점 구분, GitHub 3 repo 8파일 D1/D2. 경제적 실증/인증·권리·raw 가격 미완료. 다음 B3b/L 산업별 가치·재무 위험 분석, R2-B2/R1-B 별도 승인. [집계](../research/empirical-validation/R3B3A_EARNINGS_DIAGNOSTICS_v0.1.json).
 
@@ -58,14 +60,15 @@
 ## 연구 운영 방식 (2026-12-27)
 사용자 제공 [UDRP-alpha.4 원문](../research/methodology/UDRP-alpha.4.md)과 [AI IV 연구 운영 표준 v0.2](../research/RESEARCH_OPERATING_STANDARD.md)을 각 개별 연구 꼭지의 공통 방법으로 채택하였다. 기존 투자자/AI 프로젝트·공개 소스·부분 구현·데이터/API를 적극 발굴해 검증하며, 최신 정보의 실제 제공 시각·지연·사용권을 검토한다. 방법론 적용 효과와 실제 API 응답은 새로 검증해야 하며 이 변경 자체는 데이터 수집·투자 실증·제품 개발 완료가 아니다.
 
-## 다음 작업 — B3c/M 외부 환경·기업 가치 연결 및 R2-B2 데이터 게이트
+## 다음 작업 — D4b/B 거래 판단과 B3c/M/A 투자 대상 선정 동등 핵심
 
 0. **R3-DL1** 완료(연구용 사전 계약 v0.1): [계약](../research/investment-strategies/AI_INVESTMENT_OFFICE_DECISION_CONTRACT_R3DL1_v0.1_20261227.md)과 [25건 가상 검산](../research/investment-strategies/DL1_SYNTHETIC_CONTRACT_CHECKS_v0.1.json). 가격·실적·위험·기간별 검증 방법을 등록했으며 투자전략/실증은 보류. DP1에서 실제 데이터 범위/권리/분할 세부사항과 미관측 검증 계약을 구체화.
 
-1. **R3-B3c/M 및 B3b/L·C4C 잔여**: B3a 당시 전망 및 6사 사건 정의 감사, B3b 6사 실적/현금·자본 위험 및 구조 기술 감사 완료, E01 적격 0/6. D3A 외부 환경 → 기업 실적/재투자·risks·시장 기대의 연결, 같은 시간대·업종/시장 benchmark 및 중복/interaction 사전 계약 우선. B3b 다년 cash flow, 정상화/필드 최초시간·정정, L03 별도 구체 계약은 잔여. 실제 E01/E03·L 경제적 실증은 해당 원시시세/권리/비용/기대치 게이트 충족 후이며, 72 전체 PIT/국내 최초공개 및 정정·신선도 잔여 유지.
-2. **DP1a/R2-B2** 공식 달력 일부 및 D4a 기술 진단 완료, 실제 raw/권리/비용/실응답/benchmark·XNAS 실제 시각 미확증. [DP1a/D4a](../research/empirical-validation/AI_INVESTMENT_OFFICE_SIGNAL_DATA_SENSITIVITY_R3DP1A_D4A_v0.1_20261227.md)와 DP1의 고정 소표본·read-only 우선 KIS/Toss, Kiwoom/Alpaca 대조, 새 TickerDB EOD/PIT 및 Massive raw 보완 후보, FSC D+1. 신규 인증·권리·비용 별도 승인. source freshness/clock/AI permission 필수.
-3. **R3-D4a 후속**: raw/권리/비용·동일 실행 benchmark gate 통과한 범위의 실제 시장/업종·가격 기준선 이후 시간순 holdout, momentum/volatility 동기간 비교·저변동성 risk gate vs score ablation 및 유동성/차트/수급. 후보 순위/lag 진단을 예측성으로 승격 금지. R3-D5 통합 및 전체 PIT/수용 기준 계속 유지.
-4. R2-B2는 최우선 데이터의 권리·시세 정의·신선도·비용 실측, R1-B는 별도 승인 후 Claude Pro 실측. 차후 범위 확대/수용 기준 정립.
+1. **D4b-1 (B 첫 후속)**: 일목균형표, RSI, 추세/반전·지지저항·가격/거래량·변동성의 실제 공개 구현 및 API·정의·warm-up·시각/누수 감사. 실제 매매 가격 위치·진입/보유 기간/청산 및 단기 고저점 판단을 기준선 대비 연구. 이후 D4b-2 국내 외국인/기관·기타 수급과 장중 잠정/확정·공개시각, D4b-3 선물/OI/옵션·현선물/시간·만기·연속계약; D4c B 매매 정책 및 D5 A+B 증분. 기술 검증과 경제 검증을 구분. B-only 전략에도 해당 P0/R 적용; 모든 A 연구 완료를 선행조건으로 삼지 않음.
+2. **R3-B3c/M (동급 독립 축 A 및 B 연결) 및 B3b/L·C4C 잔여**: B3a 당시 전망 및 6사 사건 정의 감사, B3b 6사 실적/현금·자본 위험 및 구조 기술 감사 완료, E01 적격 0/6. D3A 외부 환경 → 기업 실적/재투자·risks·시장 기대의 연결, 같은 시간대·업종/시장 benchmark 및 중복/interaction 사전 계약 우선. B3b 다년 cash flow, 정상화/필드 최초시간·정정, L03 별도 구체 계약은 잔여. 실제 E01/E03·L 경제적 실증은 해당 원시시세/권리/비용/기대치 게이트 충족 후이며, 72 전체 PIT/국내 최초공개 및 정정·신선도 잔여 유지.
+3. **DP1a/R2-B2** 공식 달력 일부 및 D4a 기술 진단 완료, 실제 raw/권리/비용/실응답/benchmark·XNAS 실제 시각 미확증. [DP1a/D4a](../research/empirical-validation/AI_INVESTMENT_OFFICE_SIGNAL_DATA_SENSITIVITY_R3DP1A_D4A_v0.1_20261227.md)와 DP1의 고정 소표본·read-only 우선 KIS/Toss, Kiwoom/Alpaca 대조, 새 TickerDB EOD/PIT 및 Massive raw 보완 후보, FSC D+1. 신규 인증·권리·비용 별도 승인. source freshness/clock/AI permission 필수.
+4. **R3-D4a 후속**: raw/권리/비용·동일 실행 benchmark gate 통과한 범위의 실제 시장/업종·가격 기준선 이후 시간순 holdout, momentum/volatility 동기간 비교·저변동성 risk gate vs score ablation 및 유동성/차트/수급. 후보 순위/lag 진단을 예측성으로 승격 금지. R3-D5 통합 및 전체 PIT/수용 기준 계속 유지.
+5. R2-B2는 최우선 데이터의 권리·시세 정의·신선도·비용 실측, R1-B는 별도 승인 후 Claude Pro 실측. 차후 범위 확대/수용 기준 정립.
 
 ### 종전 C4C·R2-B2·R1-B 상세 미해결 backlog (삭제하지 않음; 위 순서 우선)
 
