@@ -164,6 +164,8 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [R3-DL1 연구 사전 계약 v0.1](../research/investment-strategies/AI_INVESTMENT_OFFICE_DECISION_CONTRACT_R3DL1_v0.1_20261227.md)은 L(252/60), S(20/5), E(5/1/20), T(1 거래일), P(NAV·현금 및 위험조정)별 테스트 목표와 실제 실행 시점·후보/행동/비중, C0~C3 기준선, 공통 P0 및 정보 품질 민감도·표본외 시험 방향을 제시한다. 수치는 가상 연구 초기 규격이며 사용자 투자정책/배분·최종 성능은 미확정. 6개 기존 기업 및 72 발표일 후보는 기술 검증 코호트, 표본외 수익성 검증용 아님. DP1에서 실제 원시 정규 O/C·시장/업종·달력·기업행위·권리 기준선 및 필요한 필드부터 audit; 검증 가능 부분만 가격 연구에 이용, 권리/실행/비용/PIT 부족한 투자 판단은 보류.
 
+[DP1 핵심 데이터 감사 v0.1](../research/empirical-validation/AI_INVESTMENT_OFFICE_BASELINE_DATA_AUDIT_R3DP1_v0.1_20261227.md) 이후 거래일 일치만으로 시세/실제 시각을 승인하지 않는다. 개장/마감/특별 예외의 versioned 거래소 달력 및 공식 timestamp, raw O/C/adjustment/action/rights를 별도 field gate; market clock과 provider actual availability 분리, 한국에서 미국 동일 날짜 종가 예측 입력 금지. 6개 고정 코호트 실제 후보에서 770/4,449 시가/전일종가 기준 방향 반전은 데이터 정의 검증이며 투자 성과 아님. 4.13.2 한국 수능일 시간 반례 및 2026 정규/시간외 정의 문제를 회귀 검증; KR-05 격리·인증 별도 승인 유지.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan

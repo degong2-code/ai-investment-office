@@ -194,3 +194,16 @@
 | EVAL-01 | [Qlib](https://github.com/microsoft/qlib/tree/8a165037314818e6d6b93dc165841e5582063a74) | D2 8파일, MIT, IC/RankIC·record/LightGBM·train perturbation, CSI300 및 benchmark 정의 차이 | 평가/기록 부분 재사용 우선 후보; 동일 타깃/비용/독립 OOS 그룹 시험·권리 별도 |
 | EVAL-02 | [OpenSourceAP/CrossSection](https://github.com/OpenSourceAP/CrossSection/tree/9f053398c4995651d822e90d81526d0644c6f3e5) | D2 9파일, GPL-2, 달력 lag·SUE/Illiquidity/GP/사건창, fillna 및 warm-up 반례 | 수식/테스트 지식 참조; CRSP/Compustat/권리와 빈티지 조건, 직접 코드 편입 보류 |
 | EVAL-03 | [DebraBeat partial replication](https://github.com/DebraBeat/Empirical-Asset-Pricing-Via-Machine-Learning/tree/5df850c95d7a9d87a096c57bf1db5bf745a4242d) | D2 6파일, 저장 OLS/NN 결과 및 고정비용, shift/label boundary·fold R²·hardcoded summary·라이선스 미발견 | 단순 기준선 반례 및 방법 참고만, 미실행/독립 재현 아님 |
+
+## R3-DP1 핵심 데이터·달력 감사 (2026-12-27)
+[연구 원문](../empirical-validation/AI_INVESTMENT_OFFICE_BASELINE_DATA_AUDIT_R3DP1_v0.1_20261227.md) — 6사/2022~25 5,940 날짜, KOSPI 977 날짜, 가격 라벨 및 시간 민감도. 인증 실응답 0, 원시 O/C/권리/전체 실증 미승격.
+
+| ID | 구현/원천 | 확인 범위 | 판단 |
+|---|---|---|---|
+| CAL-01 | [exchange_calendars 4.13.2](https://github.com/gerrymanoim/exchange_calendars/tree/dbe38b1f6887434bbdd1a7d2df6ff8f1742a048a), [master](https://github.com/gerrymanoim/exchange_calendars/tree/eb6e13dbd430ab3dfc9770d19a419defa99b626f) Apache-2.0 | D2 XKRX CSAT 목록 4.13.2 2020까지, master 2025까지; XNYS 휴장/조기종료 | 공식 날짜별 clock override/현행 버전·venue 검산 후 사용, future schedule 확증 아님 |
+| CAL-02 | [lo2cin4bt static](https://github.com/lo2cin4/lo2cin4bt/tree/0589169b1195118f58709302e6fc0dfb54d9ef2e/rust/lo2cin4bt_core/data/static_calendars) CC BY-NC 4.0 | D2/D3 XKRX/XNYS 파일·manifest·Rust, 날짜 5,940/5,940이지만 2025-11-13 9:00~15:30 vs 브로커 10:00~16:30 | UTC/manifest/coverage 설계 참고, 시간 오류/권리로 데이터 그대로 채택 금지 |
+| DATA-QA-01 | [market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker/tree/0fdd6648e1e62734194721b78ab1ee249554776b) MIT | D2 5파일, 5 weekdays gap default·median/runs 차이, cumulative dividend factor 반례 | 검증 rule partial 후보, 단일 세션/tick·PIT 필수 검사 별도, 미실행 |
+| KR-06 추가 | [FDR KRX cache 5d2db34](https://github.com/FinanceData/fdr_krx_data_cache/tree/5d2db34e08e9296105f98b2887ddb923bc53501a/data/index/year_ks11) | D3 2022~25 KS11 977/977 달력/형식, 2025-04 Countryeconomy close 22/22 | 시장 가격지수 후보, FDR raw rights 및 open 교차 검증 미완료 |
+| KR-IDX-01 | [FSC 지수시세 V3](https://www.data.go.kr/data/15094807/openapi.do) | D1 2020+·3연산·무료 key·D+1 13시·index rename 2024-12-06·endBasDt < 명세·제3자 권리 | 과거 가격/업종 시장 확인 후보; real-time/전일 장전 불가, 인증·rights 미확증 |
+| BENCH-01 | [FRED SP500](https://fred.stlouisfed.org/data/SP500) & [Countryeconomy](https://countryeconomy.com/stock-exchange/usa?dr=2025-04) | D3 2025-04 21/21 종가, 가격지수(배당 제외), 표 캡처 2026-12-23 최근 관측, 재배포 제한 | 설명용 price-index 기준선, 총수익/체결/실시간 대체 금지 |
+| US-05 추가 | [PlainBacktest NVDA](https://github.com/Sixian-Li/plain-backtest/tree/36adf234a7b98e1bb30356350a9274d33e63f835/data) vs [StatMuse](https://www.statmuse.com/money/ask/nvda-stock-price-history-april-2025) | D3 21 일자 O→C 방향 일치, O/C/V exact 0/21 각각; raw price/rights 불명 | 제한적 ratio/산술 진단, 실거래 가격/량으로 사용 금지 |
