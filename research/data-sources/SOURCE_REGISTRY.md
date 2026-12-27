@@ -294,3 +294,22 @@
 | OSS-59 | [regime-detector](https://github.com/vivchar2002-cyber/regime-detector/tree/3f2bb8446bad14656637c1057112a4abdeecfbaf) | D2 7파일 MIT. ADX/BBW/Hurst 2/3 및 진단 인터페이스 참고, tie/insufficient stale/MTF availability·vol vs trend 문제; 전체 채택/실행 보류 |
 | OSS-60 | [epfl-lasa/changepoint-detection](https://github.com/epfl-lasa/changepoint-detection/tree/4cac1ab497e08cd2f87af38f59c36655461b71c3) | D2 univariate online recurrence+MIT license. O(T²), constant hazard r0 상수의 함정, filtered run length 후보/모델 필요; 직접 실행 및 금융 성과 미검증 |
 | OSS-61 | [Sakeeb91/market-regime-detection](https://github.com/Sakeeb91/market-regime-detection/tree/52b2aab9aa088af0f6c8334de9a46dedda43d05b) | D1 README/tree: 계획 위주, 엔진 코드/라이선스 확인 못함, 유보 |
+
+
+## R3-D4b-2A 실제 수급·거래흐름 — 2026-12-27
+[보고서](../empirical-validation/AI_INVESTMENT_OFFICE_FLOW_DATA_R3D4B2A_v0.1_20261227.md), [진단](../empirical-validation/R3D4B2A_FLOW_DIAGNOSTICS_v0.1.json), [독립 산술](../empirical-validation/R3D4B2A_FLOW_DIAGNOSTIC_METHOD_v0.1.mjs). D1/D2/D3 제한, API 인증 실응답 0, raw data 및 권리/경제 성과 미확증. 계층 합·실제/추정·stock/flow·체결/호가/거래소·시각·정정/PIT를 계약에 둔다.
+
+| ID | 소스/원천 | 관찰 및 판단 |
+|---|---|---|
+| LIVE-01 보완 | [KIS 공식 공개 구현](https://github.com/koreainvestment/open-trading-api) — 보고서 pin/파일 참조 | FHPTJ04160001 일별 순매수 J/NX/UN, HHPTJ04160200 장중 추정, FHPTJ04400000 순위 잠정, trade/quote/program WS; H0NXCNT0 sample 62열 호가형 vs Go 46열 test. 실응답에서 field/shape/semantics 확인 전 NXT 체결 격리. |
+| LIVE-06 보완 | [Kiwoom 공식 REST](https://openapi.kiwoom.com/) — 보고서 pin/파일 참조 | ka10059/63/66 투자자·장중·장마감; ka10051 업종 enum 차이; 0B trade, 0C price, 0D quote, 0w program, ka10025. 인증/시각/가집계/권리 대조 필요. |
+| LIVE-02 보완 | [Alpaca](https://docs.alpaca.markets/docs/real-time-stock-pricing-data), [alpaca-py](https://github.com/alpacahq/alpaca-py/tree/7f6f4db0c728533ed5d0efb220030bb1bdae8ac5) | SDK IEX default; SIP/IEX 다른 coverage, latest trade odd-lot 제외, trade/quote/updatedBars 및 feed/condition/정정·권리 gating. 투자자별 분류 아님. |
+| FLOW-01 | [Databento](https://databento.com/docs/schemas-and-data-formats), [SDK](https://github.com/databento/databento-python/tree/ecbe69f5259645d1bc126a330a0049bdecf4533d) | MBP-1/MBP-10/MBO·event time/receive, venue와 entitlement 조건; 비용/권리/가용성/API 미실측, true OFI/depth 조건부. |
+| FLOW-02 | [SEC Form 13F](https://www.sec.gov/divisions/investment/13ffaq), [FINRA short sale volume](https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data) | 보유 공개 지연과 거래량 데이터, short volume ≠ short interest; 외국인/기관 실시간 순매수 대체 불가. |
+| OSS-62 | [pykrx](https://github.com/sharebook-kr/pykrx/tree/edc8a806874b394f7443088f7a6f1d196d546ab2) | D2 schema·D3 3 fixture산술, 78 identity/18 leaf/18 기관7; 집계+세부 중복 제거, current KRX 서비스/권리/시각 미확증. |
+| OSS-63 | [bamjun/kiwoom-rest-api](https://github.com/bamjun/kiwoom-rest-api/tree/b31599093bf5f5598db10f2f81566f681b09f401) | D2 typed wrapper 후보; 공식 enum/response/continuation 및 실응답 교차 시험. |
+| OSS-64 | [kenshin579/korea-investment-stock](https://github.com/kenshin579/korea-investment-stock/tree/e7c8440571907c9a5c45e30c07a617f7d7635960) | D2 Go WS schema/fixture, NXT trade 46 vs quote 65; official sample difference, version/payload 확인 필요. |
+| OSS-65 | [GasparCoquet/order-flow-imbalance](https://github.com/GasparCoquet/order-flow-imbalance/tree/90ebf803b7f4f7b1b5246b339d492185e11c490c) | D2 OFI feature/test, ordered events·book scope 필수; 수익성 전이/실시간 신호 미검증. |
+| OSS-66 | [Nicolas-Formenton/trade-classification-bars](https://github.com/Nicolas-Formenton/trade-classification-bars/tree/abad71088a85b58755c3da5a28bb7247a3657b56) | D2 trade classification 실증 구조 참고; 단순 tick-based proxy를 주체/true aggressor로 승격 금지, 채택 유보. |
+| KR-05 보완 | [chanrran/stock_db](https://github.com/chanrran/stock_db/tree/3de942c0487072f9d876b2baa684bd5f478ca2da) | D2 loader detail→aggregate fallback alias/zero fill·D3 후보 2,193일: leaf identity, foreign alias/close×volume, 격리 및 raw 재배포 금지. |
+| OSS-52/45 보완 | TraderMonty Claude Skills 및 pandas-ta-classic (보고서 pin) | D2 breadth schema, breakout denominator/coverage, OHLCV volume proxies; 별도 D4b-2B/PIT·증분 성과 gate. |

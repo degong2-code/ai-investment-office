@@ -39,7 +39,8 @@
 | R3-D4b-1 (B) | 일목·RSI·가격 위치, 추세/반전, 지지/저항·거래량/변동성·진입/보유기간/청산, 기존 공개 구현/API·시점/누수 | 6사 4,449 기술 검산·8 repo 25파일, 현재/향후 구름 1,249, RSI 초기화/Chikou 누수·하나/Alpaca; 경제적 실증/실응답 미완 |
 | R3-D4b-1X (B) | 범용 기술 지표 지도/기존 library inventory·상관 중복·data hierarchy | 17계열 367 이름/방법, 1,271 raw entries, 13 repo 66파일, 43피처 903쌍 기술 진단. 경제 실증 미완 |
 | R3-D4b-1Y (B) | 추세·국면·모멘텀·위치·변동·리스크 및 고급 패턴/통계 지표의 계열별 감사·대표 baseline 비교·증분 검증 계약 | 1차 6 repo 34파일/29 출력·12 합성 경로·4,449 후보, variant/시점·경계 진단. 패턴/고급·MTF 추가, D4b-2 우선; 경제 실증 해당 gate 후 |
-| R3-D4b-2 (B) | 투자자별 수급·외국인/기관/개인, 거래량/거래대금, 시장 폭·RS·VP/VWAP/호가·체결 흐름 및 심리 proxy·잠정/확정/시점·권리 | **다음 우선**, B3c/M와 동급 및 중요도에 따라 교대 |
+| R3-D4b-2A (B) | 실제 투자자 수급·거래량/대금·호가/체결·OI 전단계/프로그램 및 잠정/확정, 실제/추정/stock-flow·원천 계약 | 1차 완료: 12 repo/74파일, KRX fixture, 격리 2,193일, KIS NXT sample schema 결함 후보; API/권리/성과 미검증 |
+| R3-D4b-2B (B) | 시장 폭·RS·VP/VWAP·가격분포·거래량/거래대금 및 PIT universe/API·심리 proxy 심화 | **다음 우선**, B3c/M와 동급 및 중요도에 따라 교대 |
 | R3-D4b-3 (B) | 선물/현선물·만기/베이시스·OI·옵션 및 해외 시장 동향/시각·권리 | 핵심 후속, 가격/거래 가능 시점 조건 유지 |
 | R3-D4c (B) | 가격 적정성(내재가치 대비/차트 위치 별도), 진입·보유·부분감축·청산/재진입 및 단기 스윙/체결·비용/위험 정책 평가 | B 독립 검증, 각 실제 자료 gate 이후 |
 | R3-D5 | A-only/B-only/A+B, 동일 목표·전략별 독립/증분, 기간별 선택/거래 정책/sleeve·위험/비용 통합 | 예정; 각 독립 축 연구 및 해당 데이터 gate 후 |
@@ -51,6 +52,6 @@
 | V1 | 확정 수용 게이트 통과 및 완성 판정 | 미확정 |
 | M | 유지보수·방법론 업데이트·기능 변경·회귀 테스트 | 이후 |
 
-**우선순위 업데이트:** [DL0](../research/investment-strategies/AI_INVESTMENT_OFFICE_DECISION_LOGIC_R3DL0_v0.1_20261227.md) → DL1 판단 계약을 먼저 설정, DP1 범위/필요도를 역산하며 가격-only 연구는 해당 범위에서 병행. 기존 [DP0](../research/price-drivers/AI_INVESTMENT_OFFICE_DECISION_PRIORITY_R3DP0_v0.1_20261227.md) 적용. DP1→DP1a/D4a 제한적 기술 진단→B3a/C4C(고가치 기업 사건·핵심 원천, 일부 완료)→B3b/L(가치·재무 위험, 기술 감사 일부 완료)→[DL2](../research/investment-strategies/AI_INVESTMENT_OFFICE_DUAL_DECISION_CONTRACT_R3DL2_v0.1_20261227.md)(사용자 확정 A/B 이원화)→D4b-1(시점 기술 감사)→D4b-1X(전체 지표 지도 완료)→D4b-1Y(계열별 심화 1차 완료)→**D4b-2(B 수급/시장폭/거래흐름)** 우선, 1Y 추가/동급 A-B 교대; 이후 D4b-3·D4c 및 동급 B3c/M(A 및 B 외부환경 연결)를 중요도에 따라 교대/연결→D5 A-only/B-only/A+B 통합으로 진행; R2-B2 실제 경제 실증 게이트 병행, 각 업무에 필요한 하드 게이트 후 제한적 실증. 전체 PIT 및 제품 수용 게이트는 그대로이며 순서만 조정한다. R1-B/R2-B2는 핵심 요구와 별도 승인 조건 유지.
+**우선순위 업데이트:** [DL0](../research/investment-strategies/AI_INVESTMENT_OFFICE_DECISION_LOGIC_R3DL0_v0.1_20261227.md) → DL1 판단 계약을 먼저 설정, DP1 범위/필요도를 역산하며 가격-only 연구는 해당 범위에서 병행. 기존 [DP0](../research/price-drivers/AI_INVESTMENT_OFFICE_DECISION_PRIORITY_R3DP0_v0.1_20261227.md) 적용. DP1→DP1a/D4a 제한적 기술 진단→B3a/C4C(고가치 기업 사건·핵심 원천, 일부 완료)→B3b/L(가치·재무 위험, 기술 감사 일부 완료)→[DL2](../research/investment-strategies/AI_INVESTMENT_OFFICE_DUAL_DECISION_CONTRACT_R3DL2_v0.1_20261227.md)(사용자 확정 A/B 이원화)→D4b-1(시점 기술 감사)→D4b-1X(전체 지표 지도 완료)→D4b-1Y(계열별 심화 1차 완료)→D4b-2A(B 실제 수급/거래흐름 1차 완료)→**D4b-2B(B 시장 폭·RS·거래대금·VWAP/VP/PIT)** 우선, 1Y 추가/동급 A-B 교대; 이후 D4b-3·D4c 및 동급 B3c/M(A 및 B 외부환경 연결)를 중요도에 따라 교대/연결→D5 A-only/B-only/A+B 통합으로 진행; R2-B2 실제 경제 실증 게이트 병행, 각 업무에 필요한 하드 게이트 후 제한적 실증. 전체 PIT 및 제품 수용 게이트는 그대로이며 순서만 조정한다. R1-B/R2-B2는 핵심 요구와 별도 승인 조건 유지.
 
 실증에 필요한 데이터의 접근 가능 여부는 R3 연구 중에도 확인한다. R2-B는 최종 데이터 요구 확정/공급원 선정이며, 연구 전 데이터를 고정하는 것을 의미하지 않는다. R1은 병행 조사할 수 있으나 AI 기술이 투자 분석 방법을 대체하지 않는다.

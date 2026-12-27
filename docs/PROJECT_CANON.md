@@ -195,6 +195,10 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [국면·추세·모멘텀·변동성 비교](../research/empirical-validation/AI_INVESTMENT_OFFICE_REGIME_INDICATORS_R3D4B1Y_v0.1_20261227.md): 29 출력/12 가상 경로와 4,449 후보, 서로 다른 방향·추세강도/경로효율·가격위치·모멘텀/가속·변동성/위험·전환/신뢰도 별도. ADX≥25인 1,820 중 ER<.2 532, squeeze variant 405일 차이, gap/fixed return/flat/CHOP>100·tie/MTF·state 반례; 대표/고급 후보의 formula ID, 버전·seed·warmup·가격 basis·시점·validity 필수. 단순 대표→대안/계열 ablation→동일 위험/비용/시간순 OOS, 실제 경제성과 미검증. B 데이터의 독립성이 높은 D4b-2 우선, D4b-1Y 추가 패턴/고급·B3c/M 동급. Claude Pro 결과 해석 가정, 계산/정정 deterministic 로컬.
 
+### 13.7 B 실제 수급·체결·호가와 원천 계약 (R3-D4b-2A)
+
+[실제 수급·체결·호가 데이터 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_FLOW_DATA_R3D4B2A_v0.1_20261227.md): OHLCV volume proxy ≠ 투자자별 순매수 ≠ 증권사 창구/프로그램 ≠ aggressor ≠ quote/order event; stock(잔고)과 flow, 실제/잠정/추정, venue·session/수정 vintage, 순매수 주체 계층(기관합계/세부, 외국인/기타외국인)을 분리. KRX fixture 78/78 수급 identity 및 18/18 leaf closure; 격리 국내 후보 2,193일 foreign alias·거래대금 proxy 오류 및 OBV–외국인 반대 656/2,122. KIS NXT 체결 예제 호가형 62열 오류 가능성, Go fixture 46열, 실제 payload 미확인. KIS/Kiwoom read-only 대조, 미국 Alpaca feed별/Databento 조건부, 미국 실제 투자자별 실시간 동등 정보 미확인. 실제 API 응답·권리·경제 성과 미검증. D4b-2B 시장 폭/RS·거래대금/VWAP/VP PIT 및 공급원 후속; B3c/M 동급, D4b-3·D4c·D5 gate 유지.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
