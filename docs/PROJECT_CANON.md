@@ -1,6 +1,6 @@
 # AI 개인 투자운용실 — 제품 정본 초안 v0.3
 
-기준일: 2026-12-27 (KST)  
+기준일: 2026-12-28 (KST)  
 상태: 설계 연구 중. 사용자 합의 방향과 연구 가설을 구분한다. 이 문서는 구현 착수 허가, 투자 전략 확정, 실거래 허가를 의미하지 않는다.
 
 ## 1. 제품 목적 및 합의된 방향
@@ -211,6 +211,8 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 ### 13.9 B 파생상품·시장 위험·시점 계약 (R3-D4b-3)
 
 [선물·현선물·옵션 연구](../research/empirical-validation/AI_INVESTMENT_OFFICE_DERIVATIVES_R3D4B3_v0.1_20261227.md): raw 계약/continuous/실제 roll과 basis/carry/residual·동시 spot, OI/as-of/거래량/actual participant stock-flow·units, option chain/expiry/PCR volume-vs-OI/IV/Greeks/tenor/VIX/GEX scenario. CFTC 2026-12-16 주2회 보고(월→수, 수→금; holiday schedule), Cboe 2026-12-14 OI same-close 기준 변경(이전 previous close), release/PIT/vintage 분리. CFTC 23행 21 exact·2 consolidated unit rounding 후보, Cboe 3범주 합계 residual·date 미확인, 과거 VIX 공개 예제 13.68582054→13.69, K0 tie 결함 후보, stale basis/roll/OI/GEX 비식별 반례. KIS 주·야간 4 WS schema 213/213, 옵션 chain/IV/Greeks·OI, 해외 미결제추이 등 read-only 후보. Databento raw/Alpaca option quote vs OI metadata/CFTC-CME-Cboe-OCC 원천 보완. **실제 포지션 및 관측 가능한 지표와 GEX/심리 proxy/헤지 추정 분리**, 실제 계정 response·권리·성과 검증 0. A/B 독립·거래정책의 비용차감 확률적 평가 유지. 다음 B3c/M 외부 환경 동급 독립 축 및 D4c/D5, R2-B2 gate.
+
+[R3-B3c/M1 매크로·외부정보/PIT 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_MACRO_PIT_R3B3CM1_v0.1_20261228.md): macro A/B target/horizon/benchmark 분리. H.10/국채/ECOS 통계 vintage와 실제 intraday 시장 가격 구분, 발표 예정·실제 공개·수신·정정·사전 기대치 timestamp 별도. BEA 5/6 최초 관측값 수정, Q3 최초 발표 54일 지연, BOK date-only, 10/10 경계 검산. TE historical calendar는 사전 기대치의 timestamp 미증명(예제 0/3 적격). 국내 통관 조업일수·HS/기업 노출, 통화/헤지, 금리 정책/선물 충격 A/B 연결 별도. FRED/pyfredapi, PIT builder, ECOS/Cluefin, Claude Skill 후보는 독립 timestamp/완결성/권리 gate 후; 14 repo 63 파일. M2 A 노출/비교군과 B D4c 거래정책 공동 우선. 실제 수익성·가중치/인증/권리 미확정.
 
 ## 14. 주요 근거 (공식 원문 중심)
 
