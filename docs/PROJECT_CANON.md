@@ -166,6 +166,8 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [DP1 핵심 데이터 감사 v0.1](../research/empirical-validation/AI_INVESTMENT_OFFICE_BASELINE_DATA_AUDIT_R3DP1_v0.1_20261227.md) 이후 거래일 일치만으로 시세/실제 시각을 승인하지 않는다. 개장/마감/특별 예외의 versioned 거래소 달력 및 공식 timestamp, raw O/C/adjustment/action/rights를 별도 field gate; market clock과 provider actual availability 분리, 한국에서 미국 동일 날짜 종가 예측 입력 금지. 6개 고정 코호트 실제 후보에서 770/4,449 시가/전일종가 기준 방향 반전은 데이터 정의 검증이며 투자 성과 아님. 4.13.2 한국 수능일 시간 반례 및 2026 정규/시간외 정의 문제를 회귀 검증; KR-05 격리·인증 별도 승인 유지.
 
+[DP1a/D4a 기술 진단](../research/empirical-validation/AI_INVESTMENT_OFFICE_SIGNAL_DATA_SENSITIVITY_R3DP1A_D4A_v0.1_20261227.md): 고정 6사 후보 4,449에서 1일 신호의 하루 지연·5/20일·저변동성 결합이 후보 순위에 크게 영향(동률 포함), 예측/전략 우위 아님. 기간별 cutoff/freshness 차등 검증, raw/adjusted/배당/분할·수익률 단위 분리 및 2022~26 수능 예외 근거, top set 동률의 임의 처리 금지. 미국 EOD/PIT TickerDB 개인 조건부 후보를 확인하되 장중 및 한국 장전 부적합·PIT 및 권리 실증 전 사용 확정 금지. Massive의 개인 권리/종료 데이터 삭제 조건처럼 source license와 원장 보존의 충돌을 검토한다. Claude Pro/별도 데이터 구독 구분 및 안전·권리 게이트 유지. 고가치 E/L 공식 자료/기대치 연구 병행.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan

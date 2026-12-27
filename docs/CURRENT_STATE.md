@@ -1,6 +1,8 @@
 # 현재 상태 — 2026-12-27 (KST)
 
 ## 현재 마일스톤
+**R3-DP1a/D4a — [원주가·시간·신호 배합 민감도 v0.1](../research/empirical-validation/AI_INVESTMENT_OFFICE_SIGNAL_DATA_SENSITIVITY_R3DP1A_D4A_v0.1_20261227.md).** 2023/24/26 KRX 원문 및 2022/25 근거, NVDA OCC/당시 보도/공급사 raw 2bar 예시(6/7 close 0.02달러 차이; 독립 raw open 0), 분할 누락 1/5/20 창 모두 부호 반전. 후보 4,449 symbol-day/pair-day 1일 lag 선두 집합 67.58/68.62%, 20일 14.91/14.10%, 20일+lowvol 61.29/70.48%(동률 포함); 대체 산식 6/6. TickerDB raw/PIT EOD·Claude MCP/SDK 후보, Massive 권리/삭제 제약 및 4 repo 19파일 D2. 실제 인증·권리/원주가/benchmark·성과 미승격. 다음 고가치 E/L B3a/C4C 및 승인 후 R2-B2/R1-B; D4a 경제 실증 보류.
+
 **R3-DP1 — [핵심 가격/거래일/비교군 데이터 감사 v0.1](../research/empirical-validation/AI_INVESTMENT_OFFICE_BASELINE_DATA_AUDIT_R3DP1_v0.1_20261227.md).** 2022~25 6사 날짜 5,940/5,940 및 KOSPI 977/977; 기존 후보 4,449 중 O→C와 Cprev→C 반대 770(17.31%)+0/비0 139. XKRX 4.13.2 수능일 시간 오류 확인(2025 공식 2곳), 미국 동일 날짜 종가 한국 이후 706/731, 4월 KOSPI/SP500 표시 22/22·21/21, NVDA O/C 대비 21/21 방향/절대 O/C 0/21. 3 신규 repo 16파일 D1/D2 및 데이터 D3. 원시 정규 O/C 신규 확증 0, 권리/API 인증/실증 미완료; KR-05 격리 유지. 다음 DP1a/R2-B2·D4a 조건형 진단: 최소 실제 원주가/권리/달력/벤치마크 게이트 우선.
 
 직전 **R3-DL1 — [투자 판단·정보 결합·검증 계약 v0.1](../research/investment-strategies/AI_INVESTMENT_OFFICE_DECISION_CONTRACT_R3DL1_v0.1_20261227.md).** L/S/E/T/P 구체적 연구용 기간·타깃·후보 신호/행동/비중·시점/비용/비교군·P0 필드·사전등록 명세, 3 repo 10 원문 D1/D2·가상 검산 25/25. 투자정책/최종 가중치·수익성/실제 운용 미확정. 다음 DP1 최소 가격·시장/업종·달력·기업행위/권리 데이터 계약.
@@ -52,13 +54,13 @@
 ## 연구 운영 방식 (2026-12-27)
 사용자 제공 [UDRP-alpha.4 원문](../research/methodology/UDRP-alpha.4.md)과 [AI IV 연구 운영 표준 v0.2](../research/RESEARCH_OPERATING_STANDARD.md)을 각 개별 연구 꼭지의 공통 방법으로 채택하였다. 기존 투자자/AI 프로젝트·공개 소스·부분 구현·데이터/API를 적극 발굴해 검증하며, 최신 정보의 실제 제공 시각·지연·사용권을 검토한다. 방법론 적용 효과와 실제 API 응답은 새로 검증해야 하며 이 변경 자체는 데이터 수집·투자 실증·제품 개발 완료가 아니다.
 
-## 다음 작업 — DP1a/R2-B2 데이터 게이트 및 D4a 우선
+## 다음 작업 — B3a/C4C 고가치 E/L 및 R2-B2 데이터 게이트
 
 0. **R3-DL1** 완료(연구용 사전 계약 v0.1): [계약](../research/investment-strategies/AI_INVESTMENT_OFFICE_DECISION_CONTRACT_R3DL1_v0.1_20261227.md)과 [25건 가상 검산](../research/investment-strategies/DL1_SYNTHETIC_CONTRACT_CHECKS_v0.1.json). 가격·실적·위험·기간별 검증 방법을 등록했으며 투자전략/실증은 보류. DP1에서 실제 데이터 범위/권리/분할 세부사항과 미관측 검증 계약을 구체화.
 
-1. **R3-DP1a/R2-B2**: [DP1 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_BASELINE_DATA_AUDIT_R3DP1_v0.1_20261227.md)에서 확인한 P0 raw O/C·기업행위·개장/폐장 실제 시간 및 benchmark/권리 미해결을 고가치 소표본부터. exchange_calendars 4.13.2 CSAT 오류를 공식 versioned override로 해결, XNAS 등 실제 시장 달력/시간 확인. KIS/Toss 우선, Kiwoom/Alpaca 대조, FSC 과거용(장전/장중 불가). 실제 인증·권리·비용 별도 승인; 원시 O/C 및 전체 PIT/권리 게이트 유지. 기술 진단만 검증 범위에서 즉시 가능.
-2. **R3-D4a**: 권리/정의/시점 통과한 범위의 가격 및 시장/업종 baseline(미통과 후보는 산술/기술 진단만; 순수익·알파 금지) → 모멘텀·변동성·유동성·기초 기술 signal 증분 검증. 동일 타깃/시간순 분할/label purge·비용/결측·추가/제거와 품질 민감도. 72개 모든 재무 KPI/초 단위 시각 확보를 별도 가격 연구의 전제조건으로 만들지 않는다.
-3. R3-D3B2B3a/C4C: 주요 공시·기대/가이던스·기업 핵심 재무 위험 검증 가능한 부분부터; 공식 날짜만 있으면 다음 거래세션 이후 분석 한정, 당일/장중 반응은 실제 시각 필요. 72 전체 PIT와 원천 재무 상세/최초시각/정정/기업행위·권리 등은 전체 모델에 필요한 미해결 작업으로 유지, 중요도에 따라 수행. R3-D5에 업종/거시/수급·파생·통합 연구.
+1. **R3-D3B2B3a/C4C**: L/E 고가치 공식 PIT real-time/시각·실적·가이던스·기대치 및 주요 기업 위험·가치. 72 전체 자료 중 판단에 필요한 subset의 공식 자료와 당시 기대치/naive 대조·반증부터 연구. 국내 원공시·정정/단위/KPI, TickerDB 과거 기대치/PIT 주장과 SEC/IR 대조 경로. 검증된 범위의 조건형 판단만, raw/권리 등 경제적 label 미통과는 성과 주장 금지.
+2. **DP1a/R2-B2** 공식 달력 일부 및 D4a 기술 진단 완료, 실제 raw/권리/비용/실응답/benchmark·XNAS 실제 시각 미확증. [DP1a/D4a](../research/empirical-validation/AI_INVESTMENT_OFFICE_SIGNAL_DATA_SENSITIVITY_R3DP1A_D4A_v0.1_20261227.md)와 DP1의 고정 소표본·read-only 우선 KIS/Toss, Kiwoom/Alpaca 대조, 새 TickerDB EOD/PIT 및 Massive raw 보완 후보, FSC D+1. 신규 인증·권리·비용 별도 승인. source freshness/clock/AI permission 필수.
+3. **R3-D4a 후속**: raw/권리/비용·동일 실행 benchmark gate 통과한 범위의 실제 시장/업종·가격 기준선 이후 시간순 holdout, momentum/volatility 동기간 비교·저변동성 risk gate vs score ablation 및 유동성/차트/수급. 후보 순위/lag 진단을 예측성으로 승격 금지. R3-D5 통합 및 전체 PIT/수용 기준 계속 유지.
 4. R2-B2는 최우선 데이터의 권리·시세 정의·신선도·비용 실측, R1-B는 별도 승인 후 Claude Pro 실측. 차후 범위 확대/수용 기준 정립.
 
 ### 종전 C4C·R2-B2·R1-B 상세 미해결 backlog (삭제하지 않음; 위 순서 우선)

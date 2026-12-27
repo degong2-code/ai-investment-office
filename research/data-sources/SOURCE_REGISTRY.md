@@ -207,3 +207,18 @@
 | KR-IDX-01 | [FSC 지수시세 V3](https://www.data.go.kr/data/15094807/openapi.do) | D1 2020+·3연산·무료 key·D+1 13시·index rename 2024-12-06·endBasDt < 명세·제3자 권리 | 과거 가격/업종 시장 확인 후보; real-time/전일 장전 불가, 인증·rights 미확증 |
 | BENCH-01 | [FRED SP500](https://fred.stlouisfed.org/data/SP500) & [Countryeconomy](https://countryeconomy.com/stock-exchange/usa?dr=2025-04) | D3 2025-04 21/21 종가, 가격지수(배당 제외), 표 캡처 2026-12-23 최근 관측, 재배포 제한 | 설명용 price-index 기준선, 총수익/체결/실시간 대체 금지 |
 | US-05 추가 | [PlainBacktest NVDA](https://github.com/Sixian-Li/plain-backtest/tree/36adf234a7b98e1bb30356350a9274d33e63f835/data) vs [StatMuse](https://www.statmuse.com/money/ask/nvda-stock-price-history-april-2025) | D3 21 일자 O→C 방향 일치, O/C/V exact 0/21 각각; raw price/rights 불명 | 제한적 ratio/산술 진단, 실거래 가격/량으로 사용 금지 |
+
+
+## R3-DP1a/D4a price-action·시점 및 신호 배합 진단 (2026-12-27)
+[원문](../empirical-validation/AI_INVESTMENT_OFFICE_SIGNAL_DATA_SENSITIVITY_R3DP1A_D4A_v0.1_20261227.md) — 4 repo 19파일, 후보 데이터 4,449 및 독립 대체 산술 6/6, 실제 인증 0/경제 성과 미확증.
+
+| ID | 원천/구현 | 관측 및 한계 | 판단 |
+|---|---|---|---|
+| CAL-01 추가 | [KRX 2024 KIND](https://kind.krx.co.kr/external/2024/10/31/000086/20241031000185/99303.htm), [KRX 2026 KIND](https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm), 2023 사본/2022 보도·브로커 | D1 2023/24/26 official hours, 2022/25 근거, 2026 after 17–20 | versioned override 후보, 실제 venue/시간·수신 검증 유지 |
+| ACTION-US-01 | [OCC NVDA memo](https://infomemo.theocc.com/infomemos?number=54623#page=1), [TickerDB raw sample](https://tickerdb.com/blog/split-adjusted-vs-unadjusted-prices-backtest) | D1 10:1 ex-date, 2 raw bar vendor example vs 당시 보도 close 0.02 차이·2 raw open 독립 0; D3 후보 교란 | 기업행위 P0, raw trade vs total-return 분리. 실제 feed/원주가/권리 미확증 |
+| US-EOD-01 | [TickerDB](https://tickerdb.com/docs/ohlcv), [status](https://tickerdb.com/docs/status), [PIT](https://tickerdb.com/docs/data-quality), [MCP](https://tickerdb.com/docs/mcp), [terms](https://tickerdb.com/terms) | D1 3 adjustment, max1000, cursor & null, history tier, daily snapshot cutoff D+1 04 UTC/final 통상 13:30 KST; 개인 분석/AI 조건부, public raw 금지, Pro quota 문서 충돌; 인증 0 | 미국 EOD/PIT 보조 우선 비교, 장중/한국 장전 금지. 데이터/API 비용·권리·source/vintage/실응답 별도 |
+| US-RAW-01 | [Massive flat files](https://massive.com/docs/flat-files/stocks/overview?assetClass=stocks&license=personal&name=stocks_basic), [terms](https://massive.com/legal/market-data-terms-of-service) | D1 raw flat files, individual personal conditional; provider/AI restrictions & rights termination cache 삭제 정책, free 과거 2y 색인 | raw 독립 대조 조건부, local retention 및 권리 확인 전 다운로드/AI 전송·계약 금지 |
+| OSS-34 | [zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded/tree/34c3ed763d682a1fde6b9ba9ffa1ff9958b73ff3) Apache-2.0 | D2 4파일 dividend factors/payout/previous session test | action 원장/시점 test 참고, 설치/실행 0 |
+| OSS-35 | [yfinance](https://github.com/ranaroussi/yfinance/tree/76a51077463d0d493fd11c6dfb5790d26c01f5c3) Apache-2.0 | D1/D2 4파일 auto_adjust=False split-adjusted, repair 미래 calibration/flag exception | 원주가 대체 금지; 별도 revision provenance와 as-of gate |
+| OSS-36 | [stock-indicators-python](https://github.com/facioquo/stock-indicators-python/tree/bb03c97d130f775a969d506cb40a7a3081b04931) Apache-2.0 | D2 5파일 ROC·stdev(price level, not return)·C# delegate·warmup tests | 지표 규격/테스트 참고, volatility return SD 별도; 실행 0 |
+| OSS-37 | [tickerdb-python](https://github.com/tickerdb/tickerdb-python/tree/b7d635d8e47bc3429c3b9c9bd21681c238ac4468) MIT | D2 6파일 adjustment, paginated iterator, retry & rate/credits, mocked vs live tests, env key | local read-only SDK/transport 후보, repeat cursor/rights/cutoff/cost guard 별도; 인증 0 |
