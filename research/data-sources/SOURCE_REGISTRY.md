@@ -185,3 +185,12 @@
 | OSS-31 | [OpenDartReader](https://github.com/FinanceData/OpenDartReader/tree/7cae2d86ad05e34d4f6cc82d90a5651723288c8c) | D2 6파일 MIT, viewer single/multi/ZIP fixture, list status/timeout/first-file 한계 | 원문 resolver·fixture 보조 후보, 공식 API 우선 |
 | OSS-32 | [VolumeQuant](https://github.com/VolumeQuant/quant_py-main/tree/81b4247f0e401e3f619e30439be8b1f96b640c59) | D2 실제 잠정실적 백테스트 3파일; latest-only ticker+period, raw numeric/단위 분리 미발견; 트리 조회 실패·license 미확증 | 반례 및 테스트 아이디어만, 직접 복제 금지 |
 | OSS-33 | [OpenProxy MCP](https://github.com/MarcoYou/open-proxy-mcp/tree/ff55a47c352e0c201c4a1d8968e3e89195963b96) | D1 3파일 LICENSE PolyForm Noncommercial, 잠정실적/직전 주간 컨센서스 등 문서, runtime 소스/실응답 미확인 | 동형 제품 요구사항 참고, 채택/권리 미확정 |
+
+## R3-DP0 신규 연구 평가 구현 (2026-12-27)
+[연구 원문](../price-drivers/AI_INVESTMENT_OFFICE_DECISION_PRIORITY_R3DP0_v0.1_20261227.md) — P0~P3 중요도별 데이터·정확도 요구 및 기준선 증분 검증. 서비스 인증/시장 데이터 권리 미확증, 원자료 미적재.
+
+| ID | 구현 | 확인 범위 | 판단 |
+|---|---|---|---|
+| EVAL-01 | [Qlib](https://github.com/microsoft/qlib/tree/8a165037314818e6d6b93dc165841e5582063a74) | D2 8파일, MIT, IC/RankIC·record/LightGBM·train perturbation, CSI300 및 benchmark 정의 차이 | 평가/기록 부분 재사용 우선 후보; 동일 타깃/비용/독립 OOS 그룹 시험·권리 별도 |
+| EVAL-02 | [OpenSourceAP/CrossSection](https://github.com/OpenSourceAP/CrossSection/tree/9f053398c4995651d822e90d81526d0644c6f3e5) | D2 9파일, GPL-2, 달력 lag·SUE/Illiquidity/GP/사건창, fillna 및 warm-up 반례 | 수식/테스트 지식 참조; CRSP/Compustat/권리와 빈티지 조건, 직접 코드 편입 보류 |
+| EVAL-03 | [DebraBeat partial replication](https://github.com/DebraBeat/Empirical-Asset-Pricing-Via-Machine-Learning/tree/5df850c95d7a9d87a096c57bf1db5bf745a4242d) | D2 6파일, 저장 OLS/NN 결과 및 고정비용, shift/label boundary·fold R²·hardcoded summary·라이선스 미발견 | 단순 기준선 반례 및 방법 참고만, 미실행/독립 재현 아님 |
