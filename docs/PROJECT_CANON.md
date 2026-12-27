@@ -208,6 +208,10 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [시장 폭/RS/VWAP/VP 연구](../research/empirical-validation/AI_INVESTMENT_OFFICE_BREADTH_RS_PROFILE_R3D4B2B_v0.1_20261227.md): count breadth, volume/value breadth, RS absolute/relative/time-rank/cross-rank, index weights, VWAP actual/proxy, VP full vs vendor partial, PIT universe/coverage/anchor/session/time; 500/500 공개 집계 arithmetic, count-volume sign 11/60 반대(격리), N100 2026 membership replay 12 changes; FinanceToolkit future gap mask, LEAN close bin/typical price 및 동일 OHLCV+VWAP에도 POC 다름, dopawire backfill 생존/현시점 분류, PBO tie/nonfinite. KIS/Kiwoom/Hana market breadth 우선 후보/미국 feed와 PIT vendor 별도. **확률적 정책**: 승률과 비용 차감 기대수익·손익비·하방·불확실성·시간순 OOS 및 no-action 독립 비교, §1.2; 권리/API/경제 성과 미검증. 다음 D4b-3 및 동급 B3c/M, D4c/D5.
 
+### 13.9 B 파생상품·시장 위험·시점 계약 (R3-D4b-3)
+
+[선물·현선물·옵션 연구](../research/empirical-validation/AI_INVESTMENT_OFFICE_DERIVATIVES_R3D4B3_v0.1_20261227.md): raw 계약/continuous/실제 roll과 basis/carry/residual·동시 spot, OI/as-of/거래량/actual participant stock-flow·units, option chain/expiry/PCR volume-vs-OI/IV/Greeks/tenor/VIX/GEX scenario. CFTC 2026-12-16 주2회 보고(월→수, 수→금; holiday schedule), Cboe 2026-12-14 OI same-close 기준 변경(이전 previous close), release/PIT/vintage 분리. CFTC 23행 21 exact·2 consolidated unit rounding 후보, Cboe 3범주 합계 residual·date 미확인, 과거 VIX 공개 예제 13.68582054→13.69, K0 tie 결함 후보, stale basis/roll/OI/GEX 비식별 반례. KIS 주·야간 4 WS schema 213/213, 옵션 chain/IV/Greeks·OI, 해외 미결제추이 등 read-only 후보. Databento raw/Alpaca option quote vs OI metadata/CFTC-CME-Cboe-OCC 원천 보완. **실제 포지션 및 관측 가능한 지표와 GEX/심리 proxy/헤지 추정 분리**, 실제 계정 response·권리·성과 검증 0. A/B 독립·거래정책의 비용차감 확률적 평가 유지. 다음 B3c/M 외부 환경 동급 독립 축 및 D4c/D5, R2-B2 gate.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan

@@ -1,0 +1,862 @@
+{
+  "basisDate": "2026-12-27 KST",
+  "scope": "technical diagnostics, no economic or API validation",
+  "method": "UDRP-alpha.4 pinned protocol; independent JS arithmetic",
+  "counts": {
+    "webSearch": 31,
+    "webOpen": 4,
+    "webFind": 5,
+    "githubRepositorySearch": 5,
+    "githubCodeSearch": 6,
+    "branchCalls": 10,
+    "treeReads": 7,
+    "kisDirectoryReads": 3,
+    "repoFilesAttempted": 67,
+    "repoFilesRead": 66,
+    "repoDistinct": 9,
+    "authenticatedResponses": 0,
+    "thirdPartyExecution": 0
+  },
+  "cftcObservation": {
+    "asOf": "2026-12-21",
+    "source": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+    "scope": "23 distinct rows extracted from four targeted report search excerpts (one additional find targeted release notice), not whole report",
+    "groupOrder": [
+      "dealer",
+      "assetManager",
+      "leveragedFunds",
+      "otherReportable",
+      "nonreportable"
+    ],
+    "sourceDataStored": false
+  },
+  "cboeObservation": {
+    "asOf": null,
+    "source": "https://www.cboe.com/markets/us/options/market-statistics/daily",
+    "scope": "displayed aggregate snapshot; date not established, three nonexhaustive subgroups; residual not assigned",
+    "sourceDataStored": false
+  },
+  "vixObservation": {
+    "sample": "Cboe white paper 2019 example (ASX mirror p9)",
+    "source": "https://www2.asx.com.au/content/dam/asx/investors/investment-options/vix/cboe-vix-white-paper.pdf",
+    "expectedRounded": 13.69,
+    "repoSampleCommit": "5fc448b75016334b3cc41b978ce09626cc2ffec2",
+    "sourceDataStored": false
+  },
+  "cftc": {
+    "n": 23,
+    "exact": 21,
+    "nonzero": [
+      {
+        "code": "13874+",
+        "oi": 1887380,
+        "Lerr": 1,
+        "Serr": 1,
+        "net": 0,
+        "netGroups": [
+          -634822,
+          901921,
+          -374616,
+          -1315,
+          108832
+        ]
+      },
+      {
+        "code": "20974+",
+        "oi": 269390,
+        "Lerr": -1,
+        "Serr": 1,
+        "net": -2,
+        "netGroups": [
+          -66839,
+          74413,
+          -13777,
+          -4183,
+          10384
+        ]
+      }
+    ],
+    "netZero": 22,
+    "selected": [
+      {
+        "code": "13874A",
+        "oi": 1873642,
+        "Lerr": 0,
+        "Serr": 0,
+        "net": 0,
+        "netGroups": [
+          -632582,
+          899685,
+          -376183,
+          -1233,
+          110313
+        ]
+      },
+      {
+        "code": "13874U",
+        "oi": 137381,
+        "Lerr": 0,
+        "Serr": 0,
+        "net": 0,
+        "netGroups": [
+          -22398,
+          22360,
+          15668,
+          -818,
+          -14812
+        ]
+      },
+      {
+        "code": "13874+",
+        "oi": 1887380,
+        "Lerr": 1,
+        "Serr": 1,
+        "net": 0,
+        "netGroups": [
+          -634822,
+          901921,
+          -374616,
+          -1315,
+          108832
+        ]
+      },
+      {
+        "code": "209742",
+        "oi": 259330,
+        "Lerr": 0,
+        "Serr": 0,
+        "net": 0,
+        "netGroups": [
+          -67363,
+          72801,
+          -9957,
+          -4141,
+          8660
+        ]
+      },
+      {
+        "code": "209747",
+        "oi": 100600,
+        "Lerr": 0,
+        "Serr": 0,
+        "net": 0,
+        "netGroups": [
+          5249,
+          16117,
+          -38195,
+          -415,
+          17244
+        ]
+      },
+      {
+        "code": "20974+",
+        "oi": 269390,
+        "Lerr": -1,
+        "Serr": 1,
+        "net": -2,
+        "netGroups": [
+          -66839,
+          74413,
+          -13777,
+          -4183,
+          10384
+        ]
+      }
+    ],
+    "contractAggregation": [
+      {
+        "f": "13874A",
+        "m": "13874U",
+        "c": "13874+",
+        "expected": 1887380.1,
+        "reported": 1887380,
+        "residual": -0.1000000000003638
+      },
+      {
+        "f": "209742",
+        "m": "209747",
+        "c": "20974+",
+        "expected": 269390,
+        "reported": 269390,
+        "residual": 0
+      }
+    ]
+  },
+  "pcr": {
+    "ratios": [
+      {
+        "name": "total",
+        "volume": 0.6108726901056665,
+        "oi": 0.7297947531425244
+      },
+      {
+        "name": "index",
+        "volume": 0.7447654812152413,
+        "oi": 0.9972999371716149
+      },
+      {
+        "name": "ETP",
+        "volume": 0.5807697957138208,
+        "oi": 1.008591003522672
+      },
+      {
+        "name": "equity",
+        "volume": 0.4447017069266823,
+        "oi": 0.6181425678871146
+      }
+    ],
+    "residuals": {
+      "calls": 8220,
+      "puts": 8679,
+      "callOI": 171685,
+      "putOI": 114138
+    },
+    "zeroDenominator": null
+  },
+  "vix": {
+    "near": {
+      "rows": 185,
+      "selected": 146,
+      "F": 1962.8999562222948,
+      "K0": 1960,
+      "T": 0.06834855403348554,
+      "minutes": 35924,
+      "rate": 0.000305,
+      "variance": 0.018462923922302196
+    },
+    "next": {
+      "rows": 128,
+      "selected": 122,
+      "F": 1962.400060588363,
+      "K0": 1960,
+      "T": 0.08826864535768646,
+      "minutes": 46394,
+      "rate": 0.000286,
+      "variance": 0.018821007683628224
+    },
+    "value": 13.68582053794788,
+    "forwardTie": {
+      "F": 100,
+      "strikes": [
+        90,
+        100,
+        110
+      ],
+      "strict": 90,
+      "inclusive": 100
+    }
+  },
+  "synthetic": {
+    "fairF": 100.75281954445339,
+    "staleBasis": 2,
+    "synchronousBasis": 0,
+    "rawRollReturn": 0.050000000000000044,
+    "constantContractReturn": 0,
+    "OIIdentifiability": [
+      {
+        "bothOpen": 40,
+        "bothClose": 40,
+        "transfer": 20,
+        "volume": 100,
+        "deltaOI": 0
+      },
+      {
+        "bothOpen": 0,
+        "bothClose": 0,
+        "transfer": 100,
+        "volume": 100,
+        "deltaOI": 0
+      }
+    ],
+    "GEX": {
+      "gamma": 0.02,
+      "oi": 1000,
+      "mult": 100,
+      "spot": 100,
+      "scenarioLong": 200000,
+      "scenarioShort": -200000
+    },
+    "iv": {
+      "call": 4.215617329768222,
+      "put": 8.420537633684859,
+      "parityResidual": 0,
+      "solved": 0.3000000000000004,
+      "bidIV": 0.2799999999999996,
+      "askIV": 0.3200000000000017,
+      "invalidNegative": null,
+      "invalidAboveBound": null
+    }
+  },
+  "kisWsSchema": [
+    {
+      "function": "index_futures_realtime_conclusion",
+      "tr": "H0IFCNT0",
+      "count": 50,
+      "mapped": 50,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "function": "index_option_realtime_conclusion",
+      "tr": "H0IOCNT0",
+      "count": 58,
+      "mapped": 58,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "function": "krx_ngt_futures_ccnl",
+      "tr": "H0MFCNT0",
+      "count": 49,
+      "mapped": 49,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "function": "krx_ngt_option_ccnl",
+      "tr": "H0EUCNT0",
+      "count": 56,
+      "mapped": 56,
+      "missing": [],
+      "extra": []
+    }
+  ],
+  "repoFileAudit": [
+    {
+      "repo": "meixler/vix",
+      "ref": "5fc448b75016334b3cc41b978ce09626cc2ffec2",
+      "path": "README.md",
+      "sha": "48c415f73edc718c26b84e8494503f5eda65d772",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "meixler/vix",
+      "ref": "5fc448b75016334b3cc41b978ce09626cc2ffec2",
+      "path": "LICENSE",
+      "sha": null,
+      "status": "failed",
+      "error": "NOT_FOUND"
+    },
+    {
+      "repo": "meixler/vix",
+      "ref": "5fc448b75016334b3cc41b978ce09626cc2ffec2",
+      "path": "vix.py",
+      "sha": "74494cedc395b7bcb5b9c58344b234fc6f332621",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "meixler/vix",
+      "ref": "5fc448b75016334b3cc41b978ce09626cc2ffec2",
+      "path": "vixnearterm.dat",
+      "sha": "da39a44b3897f855544f96ccc0d4887eb725cbba",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "meixler/vix",
+      "ref": "5fc448b75016334b3cc41b978ce09626cc2ffec2",
+      "path": "vixnextterm.dat",
+      "sha": "017d3913ebee27c64a9e9b73c443eddbd27a3e06",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "vollib/py_vollib",
+      "ref": "11f2058f709328339e3906d99cb04ff41af97776",
+      "path": "README.md",
+      "sha": "971cbd0769209d7e2d27c18a734046761e278978",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "vollib/py_vollib",
+      "ref": "11f2058f709328339e3906d99cb04ff41af97776",
+      "path": "LICENSE",
+      "sha": "3b35a7467737592d7b27e7a597fdfe84e0afa5b6",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "vollib/py_vollib",
+      "ref": "11f2058f709328339e3906d99cb04ff41af97776",
+      "path": "vollib/black/implied_volatility.py",
+      "sha": "57faa8e796f6163a03f8eebce8538ee5effd5417",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "vollib/py_vollib",
+      "ref": "11f2058f709328339e3906d99cb04ff41af97776",
+      "path": "vollib/black_scholes_merton/implied_volatility.py",
+      "sha": "5ade5ce2ae3c7f1143f86584bcf6ddadeacd06d0",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "vollib/py_vollib",
+      "ref": "11f2058f709328339e3906d99cb04ff41af97776",
+      "path": "vollib/black_scholes_merton/greeks/analytical.py",
+      "sha": "5ef8cd26ab747fe449f1bb925f8b23ef5351a47d",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "vollib/py_vollib",
+      "ref": "11f2058f709328339e3906d99cb04ff41af97776",
+      "path": "tests/test_strike_domain.py",
+      "sha": "a79c668a1b51adba3a951364e306509ed815c1c4",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "vollib/py_vollib",
+      "ref": "11f2058f709328339e3906d99cb04ff41af97776",
+      "path": "tests/test_black_scholes_merton_greeks.py",
+      "sha": "e5b251b303d326b1b7bd216ed566b8a203f2f968",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "NDelventhal/cot_reports",
+      "ref": "3a96210386e4523f4dccd90407b7e06f812e9a01",
+      "path": "README.md",
+      "sha": "a484560f7da46599c7833857cc9a2c6d8e01f585",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "NDelventhal/cot_reports",
+      "ref": "3a96210386e4523f4dccd90407b7e06f812e9a01",
+      "path": "LICENSE",
+      "sha": "9d121f96045235aed6ac3daf8fecbd7668a480a2",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "NDelventhal/cot_reports",
+      "ref": "3a96210386e4523f4dccd90407b7e06f812e9a01",
+      "path": "cot_reports/cot_reports.py",
+      "sha": "27f65b7adb4d4d688661a9d0d73756af539d34fb",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "gammagrid/gammagrid",
+      "ref": "8b7fedbc0986d8feea43f607207b2568599e349f",
+      "path": "README.md",
+      "sha": "869bf7349905ff974bebe8494b3e4a916c5a1b8e",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "gammagrid/gammagrid",
+      "ref": "8b7fedbc0986d8feea43f607207b2568599e349f",
+      "path": "LICENSE",
+      "sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "gammagrid/gammagrid",
+      "ref": "8b7fedbc0986d8feea43f607207b2568599e349f",
+      "path": "app/metrics_core.py",
+      "sha": "5fe984be7b561070cdd91162dcb47b40d5c0d0a2",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "gammagrid/gammagrid",
+      "ref": "8b7fedbc0986d8feea43f607207b2568599e349f",
+      "path": "app/metrics.py",
+      "sha": "362584c31f74b189e9c1305c34fe12db25b631a5",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "gammagrid/gammagrid",
+      "ref": "8b7fedbc0986d8feea43f607207b2568599e349f",
+      "path": "app/providers/yahoo.py",
+      "sha": "523417c4c0049ebdd0cca1739de74ab5bddbeb07",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "gammagrid/gammagrid",
+      "ref": "8b7fedbc0986d8feea43f607207b2568599e349f",
+      "path": "app/collector.py",
+      "sha": "9a91c78cefb84c190950c38b8544ae145da4a321",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "gammagrid/gammagrid",
+      "ref": "8b7fedbc0986d8feea43f607207b2568599e349f",
+      "path": "app/freshness.py",
+      "sha": "cb0a218337944387d3e022d6ee35cde848ae035d",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "gammagrid/gammagrid",
+      "ref": "8b7fedbc0986d8feea43f607207b2568599e349f",
+      "path": "tests/unit_tests.py",
+      "sha": "0689889feaf2806a130bc870ae3ae9390c90a7c7",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "joshuakarat/options-pricing-dashboard",
+      "ref": "b00754822cc1342bad5dac76fe1fe756d3c50f0a",
+      "path": "README.md",
+      "sha": "f84cb4eb60e129fedeacb25acddd69965f17bffb",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "joshuakarat/options-pricing-dashboard",
+      "ref": "b00754822cc1342bad5dac76fe1fe756d3c50f0a",
+      "path": "LICENSE",
+      "sha": "34fa5c3ce384c8988f8748b067d6776d01a3e5b3",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "joshuakarat/options-pricing-dashboard",
+      "ref": "b00754822cc1342bad5dac76fe1fe756d3c50f0a",
+      "path": "market_data.py",
+      "sha": "43a616d4a8ba2e8b7ff7d01c012aff75f8e24bc9",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "joshuakarat/options-pricing-dashboard",
+      "ref": "b00754822cc1342bad5dac76fe1fe756d3c50f0a",
+      "path": "pricing_engine.py",
+      "sha": "fd543ff62075cd9b26e6b4a7c92222c5bed126de",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "joshuakarat/options-pricing-dashboard",
+      "ref": "b00754822cc1342bad5dac76fe1fe756d3c50f0a",
+      "path": "tests/test_pricing_engine.py",
+      "sha": "c6d0d4b8d39602ee94e4fe0c9ae716e473c703ad",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Algorithm.CSharp/ContinuousFutureRegressionAlgorithm.cs",
+      "sha": "9b8c4662ca43f48482978c0b14aa327e9d183623",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Algorithm.CSharp/ContinuousFutureRolloverBaseRegressionAlgorithm.cs",
+      "sha": "1be17bbfe080ba83100e495f76697379a0b7d869",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Algorithm.CSharp/ContinuousBackMonthRawFutureRegressionAlgorithm.cs",
+      "sha": "d48f9a0bb87ebfc583a4d4ac61ebab1a78dba96b",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Algorithm.Framework/Selection/OpenInterestFutureUniverseSelectionModel.cs",
+      "sha": "644d0907edbe43ebfe01ae527cab7bfb9560d7b8",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Common/Data/Market/OpenInterest.cs",
+      "sha": "c136e2585837df16113c0097f90e247a1d83073e",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "databento/databento-python",
+      "ref": "ecbe69f5259645d1bc126a330a0049bdecf4533d",
+      "path": "databento/common/symbology.py",
+      "sha": "d1c3a902d0072b8d6c8f1acbb8d11a8b81afaa47",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "databento/databento-python",
+      "ref": "ecbe69f5259645d1bc126a330a0049bdecf4533d",
+      "path": "databento/historical/api/timeseries.py",
+      "sha": "8d4f1ff7bcd0a8d9cb6d2cd4e8eec5b3f0a8be28",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "databento/databento-python",
+      "ref": "ecbe69f5259645d1bc126a330a0049bdecf4533d",
+      "path": "tests/test_common_symbology.py",
+      "sha": "8aa8313b4e7267438da374ad185bc2102421da11",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "alpacahq/alpaca-py",
+      "ref": "7f6f4db0c728533ed5d0efb220030bb1bdae8ac5",
+      "path": "alpaca/data/historical/option.py",
+      "sha": "740cb93c23891d013c0faeccbf89523eb84cc99a",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "alpacahq/alpaca-py",
+      "ref": "7f6f4db0c728533ed5d0efb220030bb1bdae8ac5",
+      "path": "alpaca/data/models/snapshots.py",
+      "sha": "3f1ef66468aa5f88880956448ba272954cdb9eb1",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "alpacahq/alpaca-py",
+      "ref": "7f6f4db0c728533ed5d0efb220030bb1bdae8ac5",
+      "path": "alpaca/data/requests.py",
+      "sha": "de0d16377ea731689605f71327befdf06853385a",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "alpacahq/alpaca-py",
+      "ref": "7f6f4db0c728533ed5d0efb220030bb1bdae8ac5",
+      "path": "alpaca/trading/models.py",
+      "sha": "2af93cb102604b220e89953d99c15515a2d29551",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "alpacahq/alpaca-py",
+      "ref": "7f6f4db0c728533ed5d0efb220030bb1bdae8ac5",
+      "path": "alpaca/trading/requests.py",
+      "sha": "a056977d679efcd515592866b0f21b0d66163ed0",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "alpacahq/alpaca-py",
+      "ref": "7f6f4db0c728533ed5d0efb220030bb1bdae8ac5",
+      "path": "alpaca/data/live/option.py",
+      "sha": "81b502e4e30a7bd38ddb10bf352a95df372e1d2d",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/display_board_callput/display_board_callput.py",
+      "sha": "0c834fed4d53f1eab568091b9e26e4d22a49f4bb",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/display_board_callput/chk_display_board_callput.py",
+      "sha": "f393a22d79d0cd3754f7fe2d5053cd129190a69e",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/display_board_futures/display_board_futures.py",
+      "sha": "2cba9d5ade4362f324903b172af7c1ba9c87bf65",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/display_board_futures/chk_display_board_futures.py",
+      "sha": "921003d15e7b49ad39b3dc6d989d741a2fdc3781",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/display_board_option_list/display_board_option_list.py",
+      "sha": "a4068c21fb10ad2595f5e4ef16be35c539dace6a",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/display_board_option_list/chk_display_board_option_list.py",
+      "sha": "48ece2e756ee36017c8aacde0256c887d78afb61",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/inquire_price/inquire_price.py",
+      "sha": "54644713217dfb573126be4c4ae64ac80ba4b147",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/inquire_price/chk_inquire_price.py",
+      "sha": "ac7bb784137e25a4276936e26fc58c9c31551491",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/inquire_daily_fuopchartprice/inquire_daily_fuopchartprice.py",
+      "sha": "b063924eb67dcf1e97f2a900fd2d4f4d3e75abda",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/inquire_daily_fuopchartprice/chk_inquire_daily_fuopchartprice.py",
+      "sha": "9bfccc6176600b62a33a81267631a43747910034",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/inquire_time_fuopchartprice/inquire_time_fuopchartprice.py",
+      "sha": "062d8d8409c02afbb6d3b5a2285414785971cdfe",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/inquire_time_fuopchartprice/chk_inquire_time_fuopchartprice.py",
+      "sha": "4f828a563e7a6e88e1d46e647e4050893465781b",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/index_futures_realtime_conclusion/index_futures_realtime_conclusion.py",
+      "sha": "5c57688dea88e536f03b46443cda0636eb464448",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/index_futures_realtime_conclusion/chk_index_futures_realtime_conclusion.py",
+      "sha": "a3622a3c99841a7dc981718a082e789aacd158e0",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/index_option_realtime_conclusion/index_option_realtime_conclusion.py",
+      "sha": "86f01096062d9c8e1d5251091d5c140416d51c28",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/index_option_realtime_conclusion/chk_index_option_realtime_conclusion.py",
+      "sha": "f97966dad0fa6f9d8ac5cb6e22b0cb8cd2726f17",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/krx_ngt_futures_ccnl/krx_ngt_futures_ccnl.py",
+      "sha": "7f26dd37aa02f7626edf9ba6a2fd4a60ae95e216",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/krx_ngt_futures_ccnl/chk_krx_ngt_futures_ccnl.py",
+      "sha": "daf4ce791a3f60e744cded203f502802c4a514c2",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/krx_ngt_option_ccnl/krx_ngt_option_ccnl.py",
+      "sha": "778b34c5e01fb9f38adcaaf162a17b347c0fe5cc",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_futureoption/krx_ngt_option_ccnl/chk_krx_ngt_option_ccnl.py",
+      "sha": "096e75ea670b73e8fe23fdaed26ee6a8dfd0e723",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_stock/inquire_investor_daily_by_market/inquire_investor_daily_by_market.py",
+      "sha": "32cf00ff8ddbc9e7e6ae53bfa1c597ad39df46f6",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_stock/inquire_investor_daily_by_market/chk_inquire_investor_daily_by_market.py",
+      "sha": "ae45e8b9c93fbdcebdbb0be70757e7877cd4b0c0",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_stock/inquire_investor_time_by_market/inquire_investor_time_by_market.py",
+      "sha": "a894eed5597ca7a4923749cc9ed0d3d45626c47f",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/overseas_futureoption/investor_unpd_trend/investor_unpd_trend.py",
+      "sha": "76bb3d313dfcaa4bd5c3130e089bbea39c71971d",
+      "status": "read",
+      "error": null
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/overseas_futureoption/investor_unpd_trend/chk_investor_unpd_trend.py",
+      "sha": "311aff48611553adca13ad59eb2c7f5d780302a6",
+      "status": "read",
+      "error": null
+    }
+  ]
+}

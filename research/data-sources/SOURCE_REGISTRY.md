@@ -334,3 +334,26 @@
 | OSS-70 | [deanfi-data](https://github.com/DeanFinancials/deanfi-data/tree/f7c91835a817b28c53c918e1bdda8f6f4700e8a2) | D3 public aggregate arithmetic 500/60 count-volume differences, rights/PIT/original unknown. Quarantine; schema reference |
 | OSS-71 | [order-flow](https://github.com/kasyap1234/order-flow/tree/2776a7fc128daf559acbfb0e0de0d95912aa9e5b) | D2 dynamic rounded bins/tick direction; license inaccessible, no source reuse until verified. |
 | OSS-72 | [skill-backtest-overfit](https://github.com/quantskills/skill-backtest-overfit/tree/c6c01622193d85340e156bd6fc5c16f1808f8a01) | D2 GPL3 code; DSR/PBO/PSR concepts, all trial log, OOS tie/nonfinite, synthetic fallback, orthogonal holdout. Reference only; no code copy; no real performance. |
+
+
+## R3-D4b-3 파생상품/옵션 원천 보완 (2026-12-27)
+
+[상세 근거·진단](../empirical-validation/AI_INVESTMENT_OFFICE_DERIVATIVES_R3D4B3_v0.1_20261227.md). 인증/실제 시간/권리/API/경제 성과 미확증.
+
+| ID | 공급원·공개 구현 | 관측 및 조건 |
+|---|---|---|
+| LIVE-01 보완 | [KIS 공식 국내 파생 TR](https://github.com/koreainvestment/open-trading-api/tree/f098dc73cd418042d74f3c09c8dc6b80ee50f6a0/examples_llm/domestic_futureoption) | D2 board FHPIF05030100/05030200, expiry FHPIO056104C0, FHMIF10000000, 일/분 030201/030202, 4 WS 213/213 key set; OI asof, 실제 participant flow separate. HHDDB95030000 해외 미결제추이 수량/증감/기준일/CTS, 원천/정의 미확증. |
+| LIVE-02 보완 | [Alpaca chain](https://docs.alpaca.markets/us/reference/optionchain), [SDK](https://github.com/alpacahq/alpaca-py/tree/7f6f4db0c728533ed5d0efb220030bb1bdae8ac5) | D1/D2 OPRA vs indicative; quote/trade/IV/Greeks snapshot와 OptionContract open_interest_date/expiry/style/mult/deliverables 별도, pagination/권리/quote alignment. |
+| LIVE-11 보완 | [하나 국내 선물옵션 일봉](https://developers.hanaw.com/apis/domestic-derivatives/quotes/get-candle-daily) | D1 daily read-only 후보, 실제 옵션 체인/Greeks/주체/세션/권리 검증 필요. |
+| FLOW-01 보완 | [Databento statistics](https://databento.com/docs/schemas/statistics), [symbology](https://databento.com/docs/conventions/symbology?lang=python) | D1/D2 ts_ref/event/receive, mapping interval, 전일 rank, OI publication lag, futures/options datasets 및 권리 별도. |
+| DERIV-01 보완 | [Cboe daily](https://www.cboe.com/markets/us/options/market-statistics/daily), [OCC OI](https://www.theocc.com/market-data/market-data-reports/other-market-data-info/batch-processing/daily-open-interest), [VIX methodology](https://cdn.cboe.com/resources/indices/governance/Volatility_Index_Methodology_Cboe_Volatility_Index.pdf) | D1/D3 12/14 OI basis change; volume/OI PCR 분리, 3 subgroup discrepancy/date unknown, 격리. VIX 2019 sample 13.69, actual current value/rights 미검증. |
+| DERIV-02 | [CFTC release 9336-26](https://www.cftc.gov/PressRoom/PressReleases/9336-26), [PRE TFF](https://publicreporting.cftc.gov/stories/s/TFF-Futures/98ig-3k9y/), [TFF static](https://www.cftc.gov/dea/futures/financial_lf.htm) | D1/D3 12/16부터 주2회·holiday schedule; asof 12/21 23행 21 exact/2 consolidated residue, multiplier normalization; 공개 시점·vintage·포지션과 flow 분리. 선정/실시간 아님. |
+| DERIV-03 | [CME volume/OI](https://www.cmegroup.com/market-data/volume-open-interest.html), [continuous](https://www.cmegroup.com/market-data/cme-group-continuous-price-series.html) | D1 preliminary/final, raw/continuous and roll mapping, front vs active; source/rights/settlement timestamps. |
+| DERIV-04 | [KRX 파생 통계](https://data.krx.co.kr/contents/MDC/EASY/main/MDCEASY011.jsp), [옵션 명세](https://open.krx.co.kr/contents/OPN/01/01040202/OPN01040202.jsp) | D1 spread/contract units, night trade-date rule, expiry/multiplier. 실제 API/외국인·기관 선물옵션 분류 접근 미확증. |
+| DERIV-05 | [Cboe DataShop](https://datashop.cboe.com/option-quote-intervals) | D1 historical interval options/optional IV+Greeks, coverage/rights/purchase/latency unverified. |
+| OSS-73 | [meixler/vix](https://github.com/meixler/vix/tree/5fc448b75016334b3cc41b978ce09626cc2ffec2) | D2/D3 past VIX fixture 313 strikes, 13.69; exact-F K0 strict defect, README MIT/actual LICENSE 404, code reuse hold. |
+| OSS-74 | [vollib](https://github.com/vollib/py_vollib/tree/11f2058f709328339e3906d99cb04ff41af97776) | D2 MIT Black/BSM IV inverse/bounds+Greeks, fixture/test candidate; actual model/units dependency/market benchmark. |
+| OSS-75 | [cot_reports](https://github.com/NDelventhal/cot_reports/tree/3a96210386e4523f4dccd90407b7e06f812e9a01) | D2 MIT historical API archive parser; legacy weekly doc now stale, release/vintage and duplicate guard. |
+| OSS-76 | [Gammagrid](https://github.com/gammagrid/gammagrid/tree/8b7fedbc0986d8feea43f607207b2568599e349f) | D2 AGPLv3 core/collector/freshness/PCR/GEX shape; call+/put− assumption, actual dealer sign unknown. Definitions only; no code copy. |
+| OSS-77 | [options-pricing-dashboard](https://github.com/joshuakarat/options-pricing-dashboard/tree/b00754822cc1342bad5dac76fe1fe756d3c50f0a) | D2 MIT model/test, yfinance fallback/data rights/actual timestamps unsuitable without validation. |
+| OSS-53 보완 | [LEAN](https://github.com/QuantConnect/Lean/tree/b8e3449b351389bdec58cd12b4c8995c02cef98e) | D2 continuous raw mapping, rollover event, open-interest selection; execution raw vs analysis normalized; PIT mapping required. |
