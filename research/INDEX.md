@@ -51,11 +51,13 @@
 
 | 2026-12-27 | [AI_INVESTMENT_OFFICE_DECISION_LOGIC_R3DL0_v0.1_20261227.md](investment-strategies/AI_INVESTMENT_OFFICE_DECISION_LOGIC_R3DL0_v0.1_20261227.md) | DL0 — 판단 논리/정보 결합 범위, 학술 결합의 상이한 결과·3 repo 23파일 감사/가상 산술 및 8/8 조건 테스트. 전략·가중치·실증 미확정 |
 
+| 2026-12-27 | [AI_INVESTMENT_OFFICE_DECISION_CONTRACT_R3DL1_v0.1_20261227.md](investment-strategies/AI_INVESTMENT_OFFICE_DECISION_CONTRACT_R3DL1_v0.1_20261227.md) | DL1 — L/S/E/T/P 상세 연구 사전 계약, 진입/청산/비중 검토·9개 시범 신호·거래 가능 타깃 및 P0 필드/비용/OOS 비교. 3 repo 10 원문, [가상 검산 25/25](investment-strategies/DL1_SYNTHETIC_CONTRACT_CHECKS_v0.1.json), 전략/실증/API 미확증 |
+
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
 ## 이관 검증
 - [MIGRATION_MANIFEST.md](MIGRATION_MANIFEST.md): 로컬 원본/공개본 SHA-256 및 이관 범위. 원문 미확인 상태에서 요약으로 재구성하지 않았다. D3A 공개본에서는 원시 관측값만 공개하지 않으며 자료 URL, 기간, 산식, 제한, 결과를 보존한다.
-- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R3-DL1 판단 논리 사전 계약 → R3-DP1 최소 검증 가격/시장 기준선 → R3-D4a 가격 신호 증분 → B3a/C4C 고가치 기업 사건·원천부터 연구. R1-B(Claude Pro, 승인 필요)·R2-B2(API 권리/실응답/뉴스/컨센서스) 병행. 전체 PIT 게이트 및 R3-D4 수급/파생, R3-D5 통합은 유지.
+- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R3-DP1 최소 검증 정규 O/C·시장/업종/달력/기업행위/권리 기준선 (DL1 사전 계약 기반) → R3-D4a 가격 신호 증분 → B3a/C4C 고가치 기업 사건·원천부터 연구. R1-B(Claude Pro, 승인 필요)·R2-B2(API 권리/실응답/뉴스/컨센서스) 병행. 전체 PIT 게이트 및 R3-D4 수급/파생, R3-D5 통합은 유지.
 
 ## 회차 추가 형식
 회차 ID·기준일·상위 목적/자료·검증 수준·새 사실/근거·결정 변화·실패·미해결 및 다음 단계. 검증에 필요한 실제 소스/버전/입력·알려진 제약을 기록. 색인과 현재 상태를 함께 업데이트한다.
