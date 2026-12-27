@@ -33,6 +33,8 @@ R3-D3B2B2C3 — KB 12/12 SEC 6-K 60/60 공식 원문 수치 일치, 15/15 빈티
 
 - R1-A v0.1 (병행): [Claude Pro 운용 심층 연구](../research/ai-operation/AI_INVESTMENT_OFFICE_CLAUDE_PRO_OPERATION_R1A_v0.1_20261227.md). 공식 구독 SDK/`claude -p` 한도, bare 모드 및 API key 우선 청구 위험, usage credits off · auth status · 격리 env/권한 및 quota typed event 파서 확인. GitHub 11 repo 검색/10 repo 고정 원문 67파일·8 issue 원문, LangAlpha/InvestSkill/TradingAgents/PRISM 등 부분 재사용 후보. 금융 데이터 수집·계산과 Claude 분석 분리, 유료 AI API 제외 기본 가정. 실제 Pro/증권 API 인증·실행 0. R1-B 가상 read-only/구독 실측은 별도 승인, R2-B2/C4 게이트 유지.
 
+- R1-A2 v0.1 (병행): [데이터 파이프라인 재사용·Claude Pro 연결 심층 감사](../research/ai-operation/AI_INVESTMENT_OFFICE_DATA_PIPELINE_REUSE_R1A2_v0.1_20261227.md). PRISM/LangAlpha 고정 2 repo 60파일·7 issue, 공급원/시세 정의/뉴스·수급·DART·PIT 경로 및 결측·정정·주문 격리 반례. FMP 공식 Claude MCP·요금·AI 사용정책 직접 확인: 개인 분석 조건부 후보, 무허가 AI 평가/개발·독립 DB/외부 제공 금지. 시세 조정 4개 가상 산술 검증(패키지 실행 아님), 실제 인증/실응답 0. C4/R2-B2에 재사용 후보·권리 제한 반영; R1-B 평가에는 가상 또는 별도 승인 데이터만.
+
 원문 위치와 증거 한계는 [연구 색인](../research/INDEX.md). 이관 이전 회차 문서는 해당 작성 당시 상태를 보존한다. 최신 진행 상태는 이 문서가 우선한다.
 
 ## 연구 운영 방식 (2026-12-27)
@@ -41,6 +43,8 @@ R3-D3B2B2C3 — KB 12/12 SEC 6-K 60/60 공식 원문 수치 일치, 15/15 빈티
 ## 다음 작업 (R1-B, R3-D3B2B2C4 및 R2-B2 병행)
 
 72/72 발표일 후보 및 4,449/4,449 가격 날짜 후보를 바탕으로 다음 순서: ① KR-05 종가 0/9 일치 원인/거래소·세션·수정 정의 검증 및 2023~25 사건창 가격 재대조(격리, 원시/권리 게이트 유지), KIS/Toss/Kiwoom/Alpaca 공식 읽기 전용 응답 시험은 별도 승인 이후, ② 현대건설 12분기 공식 원문 및 KB 국내 최초 공개·정정 chain, 나머지 48개 원문 KPI 및 72 전체 PIT/SEC API/SGML, ③ 권리 실제 ex-session/2022 재무 warm-up 및 2026 관찰 구간, ④ 외부 시장/업종·거시 시계열, ⑤ 실제 장중/장전/공시·뉴스 최신성 및 정의 검증. 최신 거래일 표시로 실제 시세/거래량 정확성·권리 확정 금지. 일자만 일치해도 distinct underlying venue/session 필요. MCP 동적 코드실행/주문 도구 제거 및 pagination 검사 전 연동 금지. FSC D+1/무인증 공개 MCP 가격의 최신성 제약 유지. 사용권·비용·키 별도 확인. 전체 PIT/가격/권리 게이트 전에 실증 승격 금지.
+
+R1-A2 후속: PRISM DART correction/body/pagination gate와 LangAlpha lineage/시계열/partial batch 계약을 참고하되 전체 설치·주문/토큰 기능 제외. C4 국내 종가 0/9 원인 검증과 현대건설 공식 원문 우선. FMP는 R2-B2 개인용 직접 조회/Claude 연결 조건부 비교 후보만; 독립 학습·평가·검증 DB에는 무허가 사용하지 않는다.
 
 R1-B: Claude Pro는 기본 설계 가정, 최종 운영 채택은 G07 검증 후. 별도 승인 후 공식 CLI/SDK에서 실제 로그인/Pro 및 usage credits off 확인, 격리 환경·가상 snapshot read-only 소표본, model/도구/schema/5h·weekly·비용·실패 검증 및 독립 비교. 승인 전 사용자 계정·키·과금/설치 접근 금지. 실제 quota unknown/rejected 또는 데이터 stale/rights_blocked이면 AI 분석 보류, 독립 수집/계산은 계속 가능하도록 설계.
 

@@ -41,6 +41,8 @@
 
 | 2026-12-27 | [AI_INVESTMENT_OFFICE_CLAUDE_PRO_OPERATION_R1A_v0.1_20261227.md](ai-operation/AI_INVESTMENT_OFFICE_CLAUDE_PRO_OPERATION_R1A_v0.1_20261227.md) | R1-A — Claude Pro SDK/CLI 구독·bare와 API key 비용 반례·권한/한도 정책, 11 GitHub repo 질의·10 repo 67소스/8 issue, 기존 금융 워크스페이스·스킬·수집기 재사용 판단; 실제 로그인·호출 0, R1-B 승인 필요 |
 
+| 2026-12-27 | [AI_INVESTMENT_OFFICE_DATA_PIPELINE_REUSE_R1A2_v0.1_20261227.md](ai-operation/AI_INVESTMENT_OFFICE_DATA_PIPELINE_REUSE_R1A2_v0.1_20261227.md) | R1-A2 — PRISM/LangAlpha 고정 2 repo 60파일·7 issue, KIS 시세/뉴스/수급/DART·PIT 및 source lineage/correction/권한 반례; FMP 공식 Claude MCP·조건부 AI 권리·요금, 가상 산술 4건·인증 0 |
+
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
 ## 이관 검증

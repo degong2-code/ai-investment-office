@@ -147,3 +147,15 @@
 | OSS-25 | [agentii investment intelligence](https://github.com/agentii-ai/agentii-investment-intelligence/tree/456589bea46f49b0d1c7337bbed36e52e4a7113e) | Apache-2.0, read adapter·skipped vs failed·stale degraded, version pins/earnings; MCP package/key 및 공식 별도 권리 필요 | 계약/스킬 참고, API 비용/권리·실응답 미확인 |
 | OSS-26 | [TradingAgents 최신](https://github.com/TauricResearch/TradingAgents/tree/d25ed9596a620534371509bad36966af32d732e0) | Apache-2.0, 현재 TS router/context/evidence/skills; Anthropic API key, 기사별 증거·과거 가치평가 issue #1779/#1374(버전 다름) | compute/근거/route 설계, Pro 어댑터 그대로 아님 |
 | OSS-27 | [PRISM-INSIGHT](https://github.com/dragon1086/prism-insight/tree/9c610bcb7458c67317ed6d5073fe8df2ae3e54b9) | AGPL-3.0, KIS source retry, source chain, MCP as_of/observed_at/status, missing≠0; 자동매매 및 프록시 경로 포함 | **KIS 데이터 adapter 추가 감사 우선**, 코드 권리/공급원·시각·실제 조회 미확인, 전체 도입/자동주문·proxy 금지 |
+
+
+## R1-A2 데이터 파이프라인 소스 및 Claude MCP 공급원 심층 감사 (2026-12-27)
+[원문](../ai-operation/AI_INVESTMENT_OFFICE_DATA_PIPELINE_REUSE_R1A2_v0.1_20261227.md) — 고정 2 repo 60파일, 7 issue 원문, 가상 산술 4건. 실제 API 인증/응답/설치·주문 0.
+
+| ID | 공급원/공개 구현 | 관측 및 한계 | 판단 |
+|---|---|---|---|
+| OSS-27 추가 | [PRISM-INSIGHT](https://github.com/dragon1086/prism-insight/tree/9c610bcb7458c67317ed6d5073fe8df2ae3e54b9) | D2 26파일, KIS 국내 J/가격창 상한, 뉴스 제목·수급·DART 정정/body/pagination gate, 미국 split-adjusted 정의 및 가상 산술 반례; AGPL-3.0 | DART/수집·실패 계약 비교 우선, 라이선스·실응답·뉴스권리/원주가 미확증, 전체 도입 금지 |
+| OSS-22 추가 | [LangAlpha](https://github.com/ginlix-ai/LangAlpha/tree/43734df417c9f2d16a47bc0d1cc83fa80caa8424) | D2 34파일, market protocol·source routing/lineage·partial·WS/REST·시각/캐시; 점 없는 한국 티커 오분류, 공개 issue #1063 #1130; Apache-2.0 | 데이터/실패 계약 참고, 국내 coverage·권리·주문 tool default-deny 입증 전 미채택 |
+| LIVE-10 | [Financial Modeling Prep](https://financialmodelingprep.com/) | D1 공식 Claude MCP·가격·AI 정책; Basic EOD/250일일 호출, 상위 tier 조건; 구독 별도, 개인 AI 사용 조건부, 무허가 시스템 eval/development·독립 DB·재제공 제약 | 개인적 직접 조회 비교 후보, 평가/연구 DB·AI 시스템 개발에는 별도 권리 없이는 투입 금지. 인증/요금 결제/coverage 미확증 |
+| NEWS-06 | [PRISM 뉴스 수집 소스](https://github.com/dragon1086/prism-insight/tree/9c610bcb7458c67317ed6d5073fe8df2ae3e54b9) | D2 KIS 국내/해외 제목 feed, 4-page/종목·SQLite 같은 serial 정정/동초 cursor 경계 문제 | 원문/정정·수신시각·권리 미확증; 모니터링 후보만 |
+| KR-12 | [PRISM DART 공시 수집 소스](https://github.com/dragon1086/prism-insight/tree/9c610bcb7458c67317ed6d5073fe8df2ae3e54b9) | D2 public filing catalog/정정·날짜-only·본문 coverage 차단 및 테스트 의도, 실제 DART 조회 0 | C4 공식 최초공개·정정 chain 교차 검증의 비교 구현, 미확인 실제 값 유보 |
