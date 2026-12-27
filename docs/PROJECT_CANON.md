@@ -23,6 +23,11 @@
 
 두 분석에 같은 정보가 필요한 경우라도 판단 역할·목표기간·실제 가용 시간·검증 대상 및 결과를 다르게 등록하며 중복 점수화하지 않는다. 내재 가치 추정 가정은 A의 연구 자산이고 현재 거래가격 적정성 비교는 B; 가격 기반 후보 선별은 별도 선언된 검증 변형으로 가능. 거시/이벤트도 구조적 A와 거래 반응 B를 구분. A→B의 투자후보 경로와 B 자체 기술·수급 setup에서 후보를 찾는 경로를 전략별로 연구한다. 양의 장기 가치/품질 판단을 모든 단기 전략의 필수 조건으로 강제하지 않는다. 장기 thesis와 단기 매매 신호를 서로 대체하지 않는다. 공통 R(위험·현금·실행·데이터/권리·안전) hard gate를 양쪽에 적용하고 통합은 전략별 horizon·비용·대안 및 sleeve 위험을 반영한다. 세부 사전 계약 [R3-DL2](../research/investment-strategies/AI_INVESTMENT_OFFICE_DUAL_DECISION_CONTRACT_R3DL2_v0.1_20261227.md), 수치/가중치/실제 효과 미확정.
 
+### 1.2 확률적 의사결정 및 손실·이익 목표 (2026-12-27 사용자 방향 확정)
+
+사용자: 항상 옳은 투자전략을 연구하기는 어렵고 손실 최소화·이익 극대화와 높은 승률을 목표로 한다. 전략은 확률적·조건부 우위의 후보이며 미래의 확실성 또는 보편적 최적을 보장하지 않는다. 승률은 핵심 KPI이되, 평균 이익·손실(손익비), 비용 차감 순기대수익, 손실분포/최대낙폭·극단손실, 거래빈도·자본노출·보유기간 및 수익기회, 불확실성을 함께 평가한다. 손실 제한과 기대 이익의 균형은 공통 R hard gate 아래 전략별 Pareto/위험제약 하 비교로 설계하고 보편적 최대 승률·고정 임계값·가중치를 강제하지 않는다. 대기/no-action도 대안. 수치 위험허용·목표·최종 가중치는 사용자 미정으로 연구 후 합의. 과거 승률은 미래 확률 아님; 결과 레이블·시간 horizon·비용·손익비·closed/open 상태를 사전 고정하고 matched A-only/B-only/A+B, 시간순 OOS/forward, calibration/uncertainty, trial log/overfit, actual execution에 의해 평가한다. [연구/검산](../research/empirical-validation/AI_INVESTMENT_OFFICE_BREADTH_RS_PROFILE_R3D4B2B_v0.1_20261227.md).
+
+
 ## 2. 연구·개발·운영 환경의 구분
 
 현재 ChatGPT 채팅은 독립적 설계 연구 환경이다. Claude Pro를 실제 운용 AI의 우선 후보로 두되, 아직 직접 작동·품질·사용량을 검증하지 않았으므로 최종 확정하지 않는다. ChatGPT Plus/Codex는 대체 운영 후보이며, 둘을 상시 구독할 필요는 없다.
@@ -198,6 +203,10 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 ### 13.7 B 실제 수급·체결·호가와 원천 계약 (R3-D4b-2A)
 
 [실제 수급·체결·호가 데이터 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_FLOW_DATA_R3D4B2A_v0.1_20261227.md): OHLCV volume proxy ≠ 투자자별 순매수 ≠ 증권사 창구/프로그램 ≠ aggressor ≠ quote/order event; stock(잔고)과 flow, 실제/잠정/추정, venue·session/수정 vintage, 순매수 주체 계층(기관합계/세부, 외국인/기타외국인)을 분리. KRX fixture 78/78 수급 identity 및 18/18 leaf closure; 격리 국내 후보 2,193일 foreign alias·거래대금 proxy 오류 및 OBV–외국인 반대 656/2,122. KIS NXT 체결 예제 호가형 62열 오류 가능성, Go fixture 46열, 실제 payload 미확인. KIS/Kiwoom read-only 대조, 미국 Alpaca feed별/Databento 조건부, 미국 실제 투자자별 실시간 동등 정보 미확인. 실제 API 응답·권리·경제 성과 미검증. D4b-2B 시장 폭/RS·거래대금/VWAP/VP PIT 및 공급원 후속; B3c/M 동급, D4b-3·D4c·D5 gate 유지.
+
+### 13.8 B 시장 폭·상대강도·가격분포와 목표함수 (R3-D4b-2B)
+
+[시장 폭/RS/VWAP/VP 연구](../research/empirical-validation/AI_INVESTMENT_OFFICE_BREADTH_RS_PROFILE_R3D4B2B_v0.1_20261227.md): count breadth, volume/value breadth, RS absolute/relative/time-rank/cross-rank, index weights, VWAP actual/proxy, VP full vs vendor partial, PIT universe/coverage/anchor/session/time; 500/500 공개 집계 arithmetic, count-volume sign 11/60 반대(격리), N100 2026 membership replay 12 changes; FinanceToolkit future gap mask, LEAN close bin/typical price 및 동일 OHLCV+VWAP에도 POC 다름, dopawire backfill 생존/현시점 분류, PBO tie/nonfinite. KIS/Kiwoom/Hana market breadth 우선 후보/미국 feed와 PIT vendor 별도. **확률적 정책**: 승률과 비용 차감 기대수익·손익비·하방·불확실성·시간순 OOS 및 no-action 독립 비교, §1.2; 권리/API/경제 성과 미검증. 다음 D4b-3 및 동급 B3c/M, D4c/D5.
 
 ## 14. 주요 근거 (공식 원문 중심)
 

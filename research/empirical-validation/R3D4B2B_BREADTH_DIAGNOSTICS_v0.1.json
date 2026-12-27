@@ -1,0 +1,711 @@
+{
+  "schema": "r3d4b2b_breadth_objective_diagnostics_v0.1",
+  "date": "2026-12-27 KST",
+  "purpose": "technical audit; no market strategy returns, authentication or rights verified",
+  "search": {
+    "webQueries": 16,
+    "githubRepositoryQueries": 5,
+    "githubCodeQueries": 10,
+    "githubBranchReadsExternal": 4,
+    "externalRecursiveTreeReads": 4,
+    "externalFilesAttempted": 56,
+    "externalFilesSuccessfullyRead": 52,
+    "byRepository": {
+      "JerBouma/FinanceToolkit": 3,
+      "QuantConnect/Lean": 6,
+      "tradermonty/claude-trading-skills": 5,
+      "kasyap1234/order-flow": 3,
+      "Kiwoom-Securities/Kiwoom-REST-API": 3,
+      "jmccarrell/n100tickers": 7,
+      "dopawire/us-relative-strength": 8,
+      "quantskills/skill-backtest-overfit": 8,
+      "DeanFinancials/deanfi-data": 6,
+      "koreainvestment/open-trading-api": 3
+    },
+    "mainRefsMatchedPinnedTree": true
+  },
+  "aggregateSource": {
+    "reportType": "aggregate_candidate_arithmetic_not_market_validation",
+    "sourceSnapshot": {
+      "ad_blob": "189e0c3af6ae57435c3e5eb148a589ba4295686c",
+      "volume_blob": "e153b9200dd9f9f625384c318a1f6db788e4fe01",
+      "daily_blob": "b542e5bc15c7cc57677b44481f64a68e1bc1c28f",
+      "generated": {
+        "ad": "2026-12-26T10:47:15.593664+00:00",
+        "vol": "2026-12-26T10:47:33.754886+00:00",
+        "daily": "2026-12-26T10:47:14.654406+00:00"
+      }
+    },
+    "breadth": {
+      "n": 500,
+      "range": [
+        "2024-12-27",
+        "2026-12-24"
+      ],
+      "netIdentity": 500,
+      "cumulativeIdentity": 500,
+      "advDeclLessThanUniverse": 477,
+      "advDeclCountRange": [
+        492,
+        503
+      ],
+      "lastCountMatch": true
+    },
+    "volume": {
+      "n": 60,
+      "matched": 60,
+      "opposedSigns": 11,
+      "ratioIdentity": 60,
+      "ratioN": 60,
+      "pctIdentity": 60,
+      "pctN": 60,
+      "volumeInequality": 60,
+      "excludedOnDays": 1,
+      "splitSumStrict": 37,
+      "lastMatchesSnapshot": true,
+      "observedGenerationDifferenceSeconds": 18.161,
+      "webVsPinnedSnapshotAdvancingVolumeDelta": 5
+    }
+  },
+  "aggregateIndependentMethod": {
+    "ad": {
+      "n": 500,
+      "range": [
+        "2024-12-27",
+        "2026-12-24"
+      ],
+      "netIdentity": 500,
+      "cumulativeIdentity": 500,
+      "advDeclLessThanReportedUniverse": 477,
+      "advDeclRange": [
+        492,
+        503
+      ],
+      "latestCountMatch": true
+    },
+    "volume": {
+      "n": 60,
+      "matched": 60,
+      "oppositeCountVolumeSigns": 11,
+      "ratioN": 60,
+      "ratioPass": 60,
+      "pctN": 60,
+      "pctPass": 60,
+      "nonNegativeResidual": 60,
+      "positiveResidual": 37,
+      "exclusionDays": 1,
+      "latestMatch": true
+    }
+  },
+  "synthetic": {
+    "tradeProfile": [
+      {
+        "ohlcv": [
+          100,
+          110,
+          90,
+          100,
+          100
+        ],
+        "vwap": 90.4,
+        "turnover": 9040,
+        "ohlc4": 100,
+        "hlc3": 100,
+        "closeBinnedPOC": 100,
+        "POCs": [
+          90
+        ]
+      },
+      {
+        "ohlcv": [
+          100,
+          110,
+          90,
+          100,
+          100
+        ],
+        "vwap": 109.6,
+        "turnover": 10960,
+        "ohlc4": 100,
+        "hlc3": 100,
+        "closeBinnedPOC": 100,
+        "POCs": [
+          110
+        ]
+      },
+      {
+        "ohlcv": [
+          100,
+          110,
+          90,
+          100,
+          100
+        ],
+        "vwap": 100,
+        "turnover": 10000,
+        "ohlc4": 100,
+        "hlc3": 100,
+        "closeBinnedPOC": 100,
+        "POCs": [
+          90,
+          110
+        ]
+      },
+      {
+        "ohlcv": [
+          100,
+          110,
+          90,
+          100,
+          100
+        ],
+        "vwap": 100,
+        "turnover": 10000,
+        "ohlc4": 100,
+        "hlc3": 100,
+        "closeBinnedPOC": 100,
+        "POCs": [
+          100
+        ]
+      }
+    ],
+    "globalGapMask": {
+      "targetIndex": 42,
+      "prefixRANA": 1000,
+      "fullRANA": null,
+      "prefixMcClellan": 36.50472334682854,
+      "fullMcClellan": null
+    },
+    "relativeStrength": {
+      "assetReturn": -0.05,
+      "benchmarkReturn": -0.1,
+      "relativeRatioReturn": 0.05555555555555558,
+      "excessArithmetic": 0.05
+    },
+    "equalWeight": {
+      "fixedInitialShares": 100,
+      "rebalanceDaily": 112.5
+    },
+    "winRate": [
+      {
+        "win": 0.9,
+        "meanWin": 1,
+        "meanLoss": 12,
+        "cost": 0.1,
+        "gross": -0.2999999999999997,
+        "net": -0.3999999999999997,
+        "breakEven": 0.9307692307692308
+      },
+      {
+        "win": 0.6,
+        "meanWin": 2,
+        "meanLoss": 1,
+        "cost": 0.1,
+        "gross": 0.7999999999999999,
+        "net": 0.7,
+        "breakEven": 0.3666666666666667
+      },
+      {
+        "win": 0.7,
+        "meanWin": 0.4,
+        "meanLoss": 1,
+        "cost": 0.1,
+        "gross": -0.020000000000000073,
+        "net": -0.12000000000000008,
+        "breakEven": 0.7857142857142858
+      }
+    ],
+    "wilson95": {
+      "nineOfTen": [
+        0.595849973204771,
+        0.9821237869049263
+      ],
+      "ninetyOf100": [
+        0.825634338495089,
+        0.9447708629393241
+      ],
+      "sixtyOf100": [
+        0.5020025867910644,
+        0.6905987135675388
+      ]
+    },
+    "coverageExample": {
+      "expected": 100,
+      "observed": 60,
+      "advance": 40,
+      "conditionalAdvance": 0.6666666666666666,
+      "expectedUniverseAdvanceLowerBound": 0.4,
+      "upperBound": 0.8
+    }
+  },
+  "extra": {
+    "membership": {
+      "startCount": 101,
+      "changes": 12,
+      "adds": 17,
+      "removes": 17,
+      "dupAdd": 0,
+      "badRemove": 0,
+      "endCount": 101,
+      "minCount": 101,
+      "maxCount": 103
+    },
+    "pboTie": {
+      "n": 10,
+      "inclusiveRank": 10,
+      "w": 0.9090909090909091,
+      "logit": 2.3025850929940455,
+      "uninformative": true
+    }
+  },
+  "sourceInventory": [
+    {
+      "repo": "JerBouma/FinanceToolkit",
+      "ref": "98a105e7c7fc27e7cb2f205cdfe39634da008350",
+      "path": "financetoolkit/technicals/breadth/breadth_model.py",
+      "blob": "4850b3fa7c00ac56b56f5e1631679085ac93e197",
+      "read": true,
+      "url": "https://github.com/JerBouma/FinanceToolkit/blob/98a105e7c7fc27e7cb2f205cdfe39634da008350/financetoolkit/technicals/breadth/breadth_model.py"
+    },
+    {
+      "repo": "JerBouma/FinanceToolkit",
+      "ref": "98a105e7c7fc27e7cb2f205cdfe39634da008350",
+      "path": "financetoolkit/technicals/breadth/breadth_controller.py",
+      "blob": "ee76ca46609e0dbf1bb50d9e06e1b4773666bbd7",
+      "read": true,
+      "url": "https://github.com/JerBouma/FinanceToolkit/blob/98a105e7c7fc27e7cb2f205cdfe39634da008350/financetoolkit/technicals/breadth/breadth_controller.py"
+    },
+    {
+      "repo": "JerBouma/FinanceToolkit",
+      "ref": "98a105e7c7fc27e7cb2f205cdfe39634da008350",
+      "path": "tests/technical/test_market_measures.py",
+      "blob": "aa8dbe69a90c50eb7c3fa88013fe400fbb6bd503",
+      "read": true,
+      "url": "https://github.com/JerBouma/FinanceToolkit/blob/98a105e7c7fc27e7cb2f205cdfe39634da008350/tests/technical/test_market_measures.py"
+    },
+    {
+      "repo": "JerBouma/FinanceToolkit",
+      "ref": "98a105e7c7fc27e7cb2f205cdfe39634da008350",
+      "path": "LICENSE",
+      "blob": null,
+      "read": false,
+      "url": null
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Indicators/IntradayVwap.cs",
+      "blob": "c20667899f421242e44641ac02b59ef2b8a8989f",
+      "read": true,
+      "url": "https://github.com/QuantConnect/Lean/blob/b8e3449b351389bdec58cd12b4c8995c02cef98e/Indicators/IntradayVwap.cs"
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Indicators/VolumeWeightedAveragePriceIndicator.cs",
+      "blob": "c94ddcccf317db54a5454e43403f8579e23503d1",
+      "read": true,
+      "url": "https://github.com/QuantConnect/Lean/blob/b8e3449b351389bdec58cd12b4c8995c02cef98e/Indicators/VolumeWeightedAveragePriceIndicator.cs"
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Indicators/VolumeProfile.cs",
+      "blob": "bbc1817a7481ddc4590e3d253fe6124202e093c1",
+      "read": true,
+      "url": "https://github.com/QuantConnect/Lean/blob/b8e3449b351389bdec58cd12b4c8995c02cef98e/Indicators/VolumeProfile.cs"
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Indicators/MarketProfile.cs",
+      "blob": "a43ee94eb351721bb12b956ec0cdc208accd25b7",
+      "read": true,
+      "url": "https://github.com/QuantConnect/Lean/blob/b8e3449b351389bdec58cd12b4c8995c02cef98e/Indicators/MarketProfile.cs"
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Tests/Indicators/IntradayVwapTests.cs",
+      "blob": "0717243c9973940f24fe813b4a33b98e63a6ebdd",
+      "read": true,
+      "url": "https://github.com/QuantConnect/Lean/blob/b8e3449b351389bdec58cd12b4c8995c02cef98e/Tests/Indicators/IntradayVwapTests.cs"
+    },
+    {
+      "repo": "QuantConnect/Lean",
+      "ref": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+      "path": "Tests/Indicators/VolumeProfileTests.cs",
+      "blob": "729dabf3034c469cb2fb18f524a808b0d8cea0e8",
+      "read": true,
+      "url": "https://github.com/QuantConnect/Lean/blob/b8e3449b351389bdec58cd12b4c8995c02cef98e/Tests/Indicators/VolumeProfileTests.cs"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "ref": "5e852317f0279f147a1d463060fb38710b1b8a7b",
+      "path": "skills/market-breadth-analyzer/scripts/market_breadth_analyzer.py",
+      "blob": "8050b996249c1626b60447bbe40c8eee9b3a253d",
+      "read": true,
+      "url": "https://github.com/tradermonty/claude-trading-skills/blob/5e852317f0279f147a1d463060fb38710b1b8a7b/skills/market-breadth-analyzer/scripts/market_breadth_analyzer.py"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "ref": "5e852317f0279f147a1d463060fb38710b1b8a7b",
+      "path": "skills/market-breadth-analyzer/references/breadth_analysis_methodology.md",
+      "blob": "86c85e54433185b2303f98557ec32549d97757ad",
+      "read": true,
+      "url": "https://github.com/tradermonty/claude-trading-skills/blob/5e852317f0279f147a1d463060fb38710b1b8a7b/skills/market-breadth-analyzer/references/breadth_analysis_methodology.md"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "ref": "5e852317f0279f147a1d463060fb38710b1b8a7b",
+      "path": "skills/market-breadth-analyzer/SKILL.md",
+      "blob": "2a1b295b973ff6ad9050e6f1a139a1640407841e",
+      "read": true,
+      "url": "https://github.com/tradermonty/claude-trading-skills/blob/5e852317f0279f147a1d463060fb38710b1b8a7b/skills/market-breadth-analyzer/SKILL.md"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "ref": "5e852317f0279f147a1d463060fb38710b1b8a7b",
+      "path": "skills/breadth-chart-analyst/scripts/fetch_breadth_csv.py",
+      "blob": "0bf667945ff11b45709bdaa719149261c3429b3a",
+      "read": true,
+      "url": "https://github.com/tradermonty/claude-trading-skills/blob/5e852317f0279f147a1d463060fb38710b1b8a7b/skills/breadth-chart-analyst/scripts/fetch_breadth_csv.py"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "ref": "5e852317f0279f147a1d463060fb38710b1b8a7b",
+      "path": "skills/market-top-detector/scripts/breadth_csv_client.py",
+      "blob": "dbdb2086c925a2c6e535b7e06a7b4825f8fc4d9f",
+      "read": true,
+      "url": "https://github.com/tradermonty/claude-trading-skills/blob/5e852317f0279f147a1d463060fb38710b1b8a7b/skills/market-top-detector/scripts/breadth_csv_client.py"
+    },
+    {
+      "repo": "kasyap1234/order-flow",
+      "ref": "2776a7fc128daf559acbfb0e0de0d95912aa9e5b",
+      "path": "orderflow/order_flow_engine.py",
+      "blob": "3bf86b2b4a69fad48c64056a9c320a9e47db9458",
+      "read": true,
+      "url": "https://github.com/kasyap1234/order-flow/blob/2776a7fc128daf559acbfb0e0de0d95912aa9e5b/orderflow/order_flow_engine.py"
+    },
+    {
+      "repo": "kasyap1234/order-flow",
+      "ref": "2776a7fc128daf559acbfb0e0de0d95912aa9e5b",
+      "path": "strategy/trading_strategy.py",
+      "blob": "346da237a6ffa9cfe2af60b42034581e4d273fb3",
+      "read": true,
+      "url": "https://github.com/kasyap1234/order-flow/blob/2776a7fc128daf559acbfb0e0de0d95912aa9e5b/strategy/trading_strategy.py"
+    },
+    {
+      "repo": "kasyap1234/order-flow",
+      "ref": "2776a7fc128daf559acbfb0e0de0d95912aa9e5b",
+      "path": "config/config.yaml",
+      "blob": "e1828c2d2dbb7b66d2146f86736da00d820bd3f6",
+      "read": true,
+      "url": "https://github.com/kasyap1234/order-flow/blob/2776a7fc128daf559acbfb0e0de0d95912aa9e5b/config/config.yaml"
+    },
+    {
+      "repo": "kasyap1234/order-flow",
+      "ref": "2776a7fc128daf559acbfb0e0de0d95912aa9e5b",
+      "path": "LICENSE",
+      "blob": null,
+      "read": false,
+      "url": null
+    },
+    {
+      "repo": "Kiwoom-Securities/Kiwoom-REST-API",
+      "ref": "9234fda16a6631588e210a608cabf66186dc40ef",
+      "path": "examples/국내주식/종목정보/get_domestic_volume_profile_cluster.py",
+      "blob": "29dbe991ad018a3a8fbe65f8b052100b1ca2edf4",
+      "read": true,
+      "url": "https://github.com/Kiwoom-Securities/Kiwoom-REST-API/blob/9234fda16a6631588e210a608cabf66186dc40ef/examples/%EA%B5%AD%EB%82%B4%EC%A3%BC%EC%8B%9D/%EC%A2%85%EB%AA%A9%EC%A0%95%EB%B3%B4/get_domestic_volume_profile_cluster.py"
+    },
+    {
+      "repo": "Kiwoom-Securities/Kiwoom-REST-API",
+      "ref": "9234fda16a6631588e210a608cabf66186dc40ef",
+      "path": "examples/국내주식/업종/get_domestic_sector_investor_net_buy.py",
+      "blob": "339eb721a8e788d8fc3f980111d09569efb8e166",
+      "read": true,
+      "url": "https://github.com/Kiwoom-Securities/Kiwoom-REST-API/blob/9234fda16a6631588e210a608cabf66186dc40ef/examples/%EA%B5%AD%EB%82%B4%EC%A3%BC%EC%8B%9D/%EC%97%85%EC%A2%85/get_domestic_sector_investor_net_buy.py"
+    },
+    {
+      "repo": "jmccarrell/n100tickers",
+      "ref": "e8eb37cb588733606e236d4e3045dfa04daef10d",
+      "path": "README.md",
+      "blob": "a5748a7b544308015027f22ac1d4f0b270d7ee8d",
+      "read": true,
+      "url": "https://github.com/jmccarrell/n100tickers/blob/e8eb37cb588733606e236d4e3045dfa04daef10d/README.md"
+    },
+    {
+      "repo": "jmccarrell/n100tickers",
+      "ref": "e8eb37cb588733606e236d4e3045dfa04daef10d",
+      "path": "pyproject.toml",
+      "blob": "adacc7e6272f82c8101a43a954867a8a9deaa370",
+      "read": true,
+      "url": "https://github.com/jmccarrell/n100tickers/blob/e8eb37cb588733606e236d4e3045dfa04daef10d/pyproject.toml"
+    },
+    {
+      "repo": "jmccarrell/n100tickers",
+      "ref": "e8eb37cb588733606e236d4e3045dfa04daef10d",
+      "path": "LICENSE",
+      "blob": "9a319014fc829ef24614b7b49ff84c7ea75f8d35",
+      "read": true,
+      "url": "https://github.com/jmccarrell/n100tickers/blob/e8eb37cb588733606e236d4e3045dfa04daef10d/LICENSE"
+    },
+    {
+      "repo": "dopawire/us-relative-strength",
+      "ref": "b189ce2d239011d8dc847eadf48e26f48e2a2851",
+      "path": "README.md",
+      "blob": "78bcddf1a83e093dbfd601733eea9ea4afb67786",
+      "read": true,
+      "url": "https://github.com/dopawire/us-relative-strength/blob/b189ce2d239011d8dc847eadf48e26f48e2a2851/README.md"
+    },
+    {
+      "repo": "dopawire/us-relative-strength",
+      "ref": "b189ce2d239011d8dc847eadf48e26f48e2a2851",
+      "path": "LICENSE",
+      "blob": "d9b0b0e0e561c13fcb11cdee77100adb79f76b21",
+      "read": true,
+      "url": "https://github.com/dopawire/us-relative-strength/blob/b189ce2d239011d8dc847eadf48e26f48e2a2851/LICENSE"
+    },
+    {
+      "repo": "quantskills/skill-backtest-overfit",
+      "ref": "c6c01622193d85340e156bd6fc5c16f1808f8a01",
+      "path": "README.md",
+      "blob": "b2370dcb747ef220977c7daa11a06146d49af4eb",
+      "read": true,
+      "url": "https://github.com/quantskills/skill-backtest-overfit/blob/c6c01622193d85340e156bd6fc5c16f1808f8a01/README.md"
+    },
+    {
+      "repo": "quantskills/skill-backtest-overfit",
+      "ref": "c6c01622193d85340e156bd6fc5c16f1808f8a01",
+      "path": "SKILL.md",
+      "blob": "440c7bcc6e66277058e780766598bf175f404e9d",
+      "read": true,
+      "url": "https://github.com/quantskills/skill-backtest-overfit/blob/c6c01622193d85340e156bd6fc5c16f1808f8a01/SKILL.md"
+    },
+    {
+      "repo": "quantskills/skill-backtest-overfit",
+      "ref": "c6c01622193d85340e156bd6fc5c16f1808f8a01",
+      "path": "LICENSE",
+      "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "read": true,
+      "url": "https://github.com/quantskills/skill-backtest-overfit/blob/c6c01622193d85340e156bd6fc5c16f1808f8a01/LICENSE"
+    },
+    {
+      "repo": "DeanFinancials/deanfi-data",
+      "ref": "f7c91835a817b28c53c918e1bdda8f6f4700e8a2",
+      "path": "advance-decline/daily_breadth.json",
+      "blob": "b542e5bc15c7cc57677b44481f64a68e1bc1c28f",
+      "read": true,
+      "url": "https://github.com/DeanFinancials/deanfi-data/blob/f7c91835a817b28c53c918e1bdda8f6f4700e8a2/advance-decline/daily_breadth.json"
+    },
+    {
+      "repo": "DeanFinancials/deanfi-data",
+      "ref": "f7c91835a817b28c53c918e1bdda8f6f4700e8a2",
+      "path": "README.md",
+      "blob": "5412427871aeec086c42dfc13b684770d2c9a5e8",
+      "read": true,
+      "url": "https://github.com/DeanFinancials/deanfi-data/blob/f7c91835a817b28c53c918e1bdda8f6f4700e8a2/README.md"
+    },
+    {
+      "repo": "DeanFinancials/deanfi-data",
+      "ref": "f7c91835a817b28c53c918e1bdda8f6f4700e8a2",
+      "path": "LICENSE",
+      "blob": "8055a21b264e712e37ad9c4be76d9d66ba986e90",
+      "read": true,
+      "url": "https://github.com/DeanFinancials/deanfi-data/blob/f7c91835a817b28c53c918e1bdda8f6f4700e8a2/LICENSE"
+    },
+    {
+      "repo": "jmccarrell/n100tickers",
+      "ref": "e8eb37cb588733606e236d4e3045dfa04daef10d",
+      "path": "src/nasdaq_100_ticker_history/n100tickers.py",
+      "blob": "2ae0a9a37acaecf4559b24a3db0c3d16c0153b96",
+      "read": true,
+      "url": "https://github.com/jmccarrell/n100tickers/blob/e8eb37cb588733606e236d4e3045dfa04daef10d/src/nasdaq_100_ticker_history/n100tickers.py"
+    },
+    {
+      "repo": "jmccarrell/n100tickers",
+      "ref": "e8eb37cb588733606e236d4e3045dfa04daef10d",
+      "path": "src/nasdaq_100_ticker_history/changes.py",
+      "blob": "79f3bf8eb7ba11fc319fa59ce10e8f485ad8dd85",
+      "read": true,
+      "url": "https://github.com/jmccarrell/n100tickers/blob/e8eb37cb588733606e236d4e3045dfa04daef10d/src/nasdaq_100_ticker_history/changes.py"
+    },
+    {
+      "repo": "jmccarrell/n100tickers",
+      "ref": "e8eb37cb588733606e236d4e3045dfa04daef10d",
+      "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2026.yaml",
+      "blob": "6b99c6c57b6f64e53dd283cc9d82e68935d0554e",
+      "read": true,
+      "url": "https://github.com/jmccarrell/n100tickers/blob/e8eb37cb588733606e236d4e3045dfa04daef10d/src/nasdaq_100_ticker_history/n100-ticker-changes-2026.yaml"
+    },
+    {
+      "repo": "jmccarrell/n100tickers",
+      "ref": "e8eb37cb588733606e236d4e3045dfa04daef10d",
+      "path": "tests/test_changes.py",
+      "blob": "28333aa0a3ddbe7764e43bbb0b0186f3b636c8c6",
+      "read": true,
+      "url": "https://github.com/jmccarrell/n100tickers/blob/e8eb37cb588733606e236d4e3045dfa04daef10d/tests/test_changes.py"
+    },
+    {
+      "repo": "dopawire/us-relative-strength",
+      "ref": "b189ce2d239011d8dc847eadf48e26f48e2a2851",
+      "path": "rs_engine/breadth.py",
+      "blob": "4645af49bee6225a22b17ac98cbed31abd747b61",
+      "read": true,
+      "url": "https://github.com/dopawire/us-relative-strength/blob/b189ce2d239011d8dc847eadf48e26f48e2a2851/rs_engine/breadth.py"
+    },
+    {
+      "repo": "dopawire/us-relative-strength",
+      "ref": "b189ce2d239011d8dc847eadf48e26f48e2a2851",
+      "path": "rs_engine/maths.py",
+      "blob": "c4dd86ffcbf2ddcb7e1cb575ceb8438da51cb967",
+      "read": true,
+      "url": "https://github.com/dopawire/us-relative-strength/blob/b189ce2d239011d8dc847eadf48e26f48e2a2851/rs_engine/maths.py"
+    },
+    {
+      "repo": "dopawire/us-relative-strength",
+      "ref": "b189ce2d239011d8dc847eadf48e26f48e2a2851",
+      "path": "backfill_picks.py",
+      "blob": "607a8b42803f2640d61a2c70470c01e466a00bc1",
+      "read": true,
+      "url": "https://github.com/dopawire/us-relative-strength/blob/b189ce2d239011d8dc847eadf48e26f48e2a2851/backfill_picks.py"
+    },
+    {
+      "repo": "dopawire/us-relative-strength",
+      "ref": "b189ce2d239011d8dc847eadf48e26f48e2a2851",
+      "path": "rs_engine/track.py",
+      "blob": "77617983b754dfa079b87a77376cdd45614326d5",
+      "read": true,
+      "url": "https://github.com/dopawire/us-relative-strength/blob/b189ce2d239011d8dc847eadf48e26f48e2a2851/rs_engine/track.py"
+    },
+    {
+      "repo": "dopawire/us-relative-strength",
+      "ref": "b189ce2d239011d8dc847eadf48e26f48e2a2851",
+      "path": "rs_engine/decide.py",
+      "blob": "e1c6829f7b09a930bdbe27fdf493d2a9976d27e3",
+      "read": true,
+      "url": "https://github.com/dopawire/us-relative-strength/blob/b189ce2d239011d8dc847eadf48e26f48e2a2851/rs_engine/decide.py"
+    },
+    {
+      "repo": "dopawire/us-relative-strength",
+      "ref": "b189ce2d239011d8dc847eadf48e26f48e2a2851",
+      "path": "tests/test_metrics.py",
+      "blob": "2b77dab0fcf705b8974b6a22223abbd72eac9be6",
+      "read": true,
+      "url": "https://github.com/dopawire/us-relative-strength/blob/b189ce2d239011d8dc847eadf48e26f48e2a2851/tests/test_metrics.py"
+    },
+    {
+      "repo": "quantskills/skill-backtest-overfit",
+      "ref": "c6c01622193d85340e156bd6fc5c16f1808f8a01",
+      "path": "scripts/deflated_sharpe.py",
+      "blob": "98de3c89ed2094f3a92ff9af891bcf4d65577872",
+      "read": true,
+      "url": "https://github.com/quantskills/skill-backtest-overfit/blob/c6c01622193d85340e156bd6fc5c16f1808f8a01/scripts/deflated_sharpe.py"
+    },
+    {
+      "repo": "quantskills/skill-backtest-overfit",
+      "ref": "c6c01622193d85340e156bd6fc5c16f1808f8a01",
+      "path": "scripts/pbo_cscv.py",
+      "blob": "8c9b104b0e67c8d2cdbc67fc16edc423a42a8741",
+      "read": true,
+      "url": "https://github.com/quantskills/skill-backtest-overfit/blob/c6c01622193d85340e156bd6fc5c16f1808f8a01/scripts/pbo_cscv.py"
+    },
+    {
+      "repo": "quantskills/skill-backtest-overfit",
+      "ref": "c6c01622193d85340e156bd6fc5c16f1808f8a01",
+      "path": "scripts/purged_kfold.py",
+      "blob": "133aa9e95774648e8fd83fd9bb4d695b6411e324",
+      "read": true,
+      "url": "https://github.com/quantskills/skill-backtest-overfit/blob/c6c01622193d85340e156bd6fc5c16f1808f8a01/scripts/purged_kfold.py"
+    },
+    {
+      "repo": "quantskills/skill-backtest-overfit",
+      "ref": "c6c01622193d85340e156bd6fc5c16f1808f8a01",
+      "path": "scripts/data_source.py",
+      "blob": "e905f983e8a35d24fba902447f2ebab415a1548f",
+      "read": true,
+      "url": "https://github.com/quantskills/skill-backtest-overfit/blob/c6c01622193d85340e156bd6fc5c16f1808f8a01/scripts/data_source.py"
+    },
+    {
+      "repo": "quantskills/skill-backtest-overfit",
+      "ref": "c6c01622193d85340e156bd6fc5c16f1808f8a01",
+      "path": "scripts/overfit_report.py",
+      "blob": "fb938f4eedb20576fe4d2e70c51f0f934cc3b7fa",
+      "read": true,
+      "url": "https://github.com/quantskills/skill-backtest-overfit/blob/c6c01622193d85340e156bd6fc5c16f1808f8a01/scripts/overfit_report.py"
+    },
+    {
+      "repo": "DeanFinancials/deanfi-data",
+      "ref": "f7c91835a817b28c53c918e1bdda8f6f4700e8a2",
+      "path": "advance-decline/ad_line_historical.json",
+      "blob": "189e0c3af6ae57435c3e5eb148a589ba4295686c",
+      "read": true,
+      "url": "https://github.com/DeanFinancials/deanfi-data/blob/f7c91835a817b28c53c918e1bdda8f6f4700e8a2/advance-decline/ad_line_historical.json"
+    },
+    {
+      "repo": "DeanFinancials/deanfi-data",
+      "ref": "f7c91835a817b28c53c918e1bdda8f6f4700e8a2",
+      "path": "advance-decline/volume_metrics_historical.json",
+      "blob": "e153b9200dd9f9f625384c318a1f6db788e4fe01",
+      "read": true,
+      "url": "https://github.com/DeanFinancials/deanfi-data/blob/f7c91835a817b28c53c918e1bdda8f6f4700e8a2/advance-decline/volume_metrics_historical.json"
+    },
+    {
+      "repo": "DeanFinancials/deanfi-data",
+      "ref": "f7c91835a817b28c53c918e1bdda8f6f4700e8a2",
+      "path": "data_freshness.json",
+      "blob": "21aea09165041b2475d442af300283322c2720be",
+      "read": true,
+      "url": "https://github.com/DeanFinancials/deanfi-data/blob/f7c91835a817b28c53c918e1bdda8f6f4700e8a2/data_freshness.json"
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_stock/inquire_index_price/inquire_index_price.py",
+      "blob": "8301317180bf88a062b37b6d7b5c18323e3b90e5",
+      "read": true,
+      "url": "https://github.com/koreainvestment/open-trading-api/blob/f098dc73cd418042d74f3c09c8dc6b80ee50f6a0/examples_llm/domestic_stock/inquire_index_price/inquire_index_price.py"
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_stock/inquire_index_price/chk_inquire_index_price.py",
+      "blob": "7966c02d430d657a4d3bb323dd69378ddf3c1ad1",
+      "read": true,
+      "url": "https://github.com/koreainvestment/open-trading-api/blob/f098dc73cd418042d74f3c09c8dc6b80ee50f6a0/examples_llm/domestic_stock/inquire_index_price/chk_inquire_index_price.py"
+    },
+    {
+      "repo": "koreainvestment/open-trading-api",
+      "ref": "f098dc73cd418042d74f3c09c8dc6b80ee50f6a0",
+      "path": "examples_llm/domestic_stock/inquire_index_category_price/inquire_index_category_price.py",
+      "blob": "41c2355c942b0cf31d33b1d0c8d9541f7d92775e",
+      "read": true,
+      "url": "https://github.com/koreainvestment/open-trading-api/blob/f098dc73cd418042d74f3c09c8dc6b80ee50f6a0/examples_llm/domestic_stock/inquire_index_category_price/inquire_index_category_price.py"
+    },
+    {
+      "repo": "Kiwoom-Securities/Kiwoom-REST-API",
+      "ref": "9234fda16a6631588e210a608cabf66186dc40ef",
+      "path": "examples/국내주식/업종/get_domestic_sector_price.py",
+      "blob": "bf8efe30b078baa8bb1eaca0111de6337ae60f5e",
+      "read": true,
+      "url": "https://github.com/Kiwoom-Securities/Kiwoom-REST-API/blob/9234fda16a6631588e210a608cabf66186dc40ef/examples/%EA%B5%AD%EB%82%B4%EC%A3%BC%EC%8B%9D/%EC%97%85%EC%A2%85/get_domestic_sector_price.py"
+    },
+    {
+      "repo": "JerBouma/FinanceToolkit",
+      "ref": "98a105e7c7fc27e7cb2f205cdfe39634da008350",
+      "path": "financetoolkit/technicals/seasonality_model.py",
+      "blob": null,
+      "read": false,
+      "url": null
+    },
+    {
+      "repo": "JerBouma/FinanceToolkit",
+      "ref": "98a105e7c7fc27e7cb2f205cdfe39634da008350",
+      "path": "LICENSE.md",
+      "blob": null,
+      "read": false,
+      "url": null
+    }
+  ]
+}
