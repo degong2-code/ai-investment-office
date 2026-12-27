@@ -267,3 +267,21 @@
 | OSS-50 | [facioquo/stock-indicators-dotnet](https://github.com/facioquo/stock-indicators-dotnet/tree/c97364b82190d337f417e4a0d4b2ed7363bcc6dc) | D2 2 files, 시리즈/stream 참고, Chikou chart-only, 라이선스 미조회 |
 | OSS-51 | [ntalegeofrey/Implementing-the-Ichimoku-trading-strategy-with-Python](https://github.com/ntalegeofrey/Implementing-the-Ichimoku-trading-strategy-with-Python/tree/74f4621a29169a0724df6e3656c414895e97e1b8) | D2 1 files, 예제 반례, 원래 산식·체결 부적격, license 미확인 |
 | OSS-52 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills/tree/225337af3d8e93b9b093999e91f5a480f6e86d96) | D2 4 files, MIT: Claude chart skill/weekly cutoff/gap validator/revision; arbitrary probability 미채택 FMP key/권리 검증 별도 |
+
+## R3-D4b-1X 기술지표 전체 지도 (2026-12-27)
+[보고서](../empirical-validation/AI_INVESTMENT_OFFICE_INDICATOR_UNIVERSE_R3D4B1X_v0.1_20261227.md), [전체 인벤토리](../empirical-validation/R3D4B1X_INDICATOR_CATALOG_v0.1.json). 개수는 목록의 원천별 레코드, 경제 증분 아님.
+
+| ID | 공급원·구현 | 판단 |
+|---|---|---|
+| TECH-API-01 보완 | [Twelve Data](https://twelvedata.com/docs/technical-indicators), [Alpha Vantage MCP](https://mcp.alphavantage.co/), [FMP stable](https://site.financialmodelingprep.com/developer/docs) | D1 category & indicators endpoints, cross-check only, entitlement/가격basis/rights/latency actual unknown |
+| LIVE-01 보완 | [KIS](https://github.com/koreainvestment/open-trading-api/tree/f098dc73cd418042d74f3c09c8dc6b80ee50f6a0) | D2 7개 코드: KRX/NXT/통합 호가·체결 J/NX/UN, investor J/NX, 외국계 가집계 vs 외인·기관 추정; 실제 공개/정정/권리 미검증 |
+| LIVE-02 보완 | [Alpaca FAQ](https://docs.alpaca.markets/us/docs/market-data-faq) | D1 free IEX single vs SIP, historical 15m delayed 조건, quotes/trades but L2 visibility unknown; raw rights/feed access verify |
+| DERIV-01 | [Cboe daily stats](https://www.cboe.com/markets/us/options/market-statistics/daily), [VIX history](https://www.cboe.com/tradable_products/vix/vix_historical_data) | D1 effective 2026-12-14 OI same-day close vs prior date previous close; publication lag/rights separate. Put/Call equity/index/total distinctions and vol terms |
+| OSS-45/46 보완 | pandas-ta-classic/TA-Lib | 245 top-level+60 submodules; 259 docs incl math/candles; lookahead & MACD-V/Fractal/CPR audit main release conditional |
+| OSS-53 | [LEAN](https://github.com/QuantConnect/Lean/tree/b8e3449b351389bdec58cd12b4c8995c02cef98e) Apache-2.0 | D2 VP close-binning, tick vs bar VWAP, RVOL clock, breadth/IV/zigzag; price/flow proxy caution |
+| OSS-54 | [talipp](https://github.com/nardew/talipp/tree/f65d5460d61e32ea3e3ae265d3b8fc4c664b06b5) MIT | D2 catalogue 57, add/update/remove/purge; streaming parity/correction test |
+| OSS-55 | [Tulip](https://github.com/TulipCharts/tulipindicators/tree/be18abb13e075ba866898dcc7cb52399603302a6) LGPL3 | 104 C registrations; 36 math/simple; comparison only pending license/runtime |
+| OSS-56 | [Finta](https://github.com/peerchemist/finta/tree/af01fa594995de78f5ada5c336e61cd87c46b151) LGPL3 | 92 uppercase source methods, permission/runtime/accuracy separate |
+| OSS-57 | [technicalindicators JS](https://github.com/anandanand84/technicalindicators/tree/7740f17cf681a2b1ace3009f5f396c14cbadf1f1) MIT | Export 121 class/function entries; browser/node candidate, no direct trade |
+| OSS-58 | [vectorbt](https://github.com/polakowo/vectorbt/tree/44f994f5a5a897a9fff6a9ae3b625a0c9ef91aea) Apache2+Commons Clause | Factory/research framework only conditional, commercial use restriction |
+| OSS-52 보완 | [TraderMonty Claude Skills](https://github.com/tradermonty/claude-trading-skills/tree/225337af3d8e93b9b093999e91f5a480f6e86d96) | breadth/RS/top/exit 9 SKILL/source files. FMP key/rights, heuristic weights, missing reweight/estimated history not calibrated; reusable coverage/provenance/position state |

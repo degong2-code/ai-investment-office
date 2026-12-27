@@ -187,6 +187,10 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [기술 분석·시점 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_TECHNICAL_TIMING_R3D4B1_v0.1_20261227.md): B 시세/완료봉/수정여부/권리·실행 시각/정정 필수. 표시용 일목 구름·Chikou와 계산시점 분리, RSI seed/variant/flat/warmup 고정, prior-only breakout 및 pivot 확인 지연·prefix stability 필수. 추세/가격 위치/모멘텀/수급/변동·위험 분리하고 RSI/일목 중복 가중 금지. 실제 거래 가능 가격·체결 순서/비용/시간순 OOS 필요. 차트 AI 확률 미검증, 로컬 계산 결과 기반 Claude Pro 해석 기본 가정. 4,449 후보 기술 진단은 수익성 증거 아님. 하나 분봉/Alpaca V2/WS 대조 및 R2-B2 실제 API/권리 gate 유지. 다음 D4b-2 및 동급 B3c/M.
 
+### 13.5 B 광범위 지표 탐색·계열별 판단 (R3-D4b-1X)
+
+[범용 기술적 분석 지표 지도](../research/empirical-validation/AI_INVESTMENT_OFFICE_INDICATOR_UNIVERSE_R3D4B1X_v0.1_20261227.md): RSI·일목은 예시이며 전체 기술적 분석·거래정보 17개 계열, 소스별 registry는 계속 확장. 지표명 개수·인기도·상관·기술 검산과 실제 증분 성과를 구분. 가격·추세·강도·국면·위치·변동/리스크/청산 기술과 거래량·가격분포·미시구조·시장 폭·상대강도·수급·파생이라는 서로 다른 데이터 계열을 전략별 요구에 연결. 실제 bar proxy와 거래 tick/quote/투자자 실제 정보/공개 시점 분리. 계열 중에서 대표·대안·고급을 비교하고 A/B 독립 평가, no indiscriminate voting; 높은 공통 P0 정확도·권리·거래시점/위험 게이트. D4b-1Y 및 D4b-2 수급·거래흐름/시장폭, B3c/M 동급 A/B 연구, D4b-3 파생·D4c·D5. 각 경제적 효과/가중치 검증 전 확정 금지.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
