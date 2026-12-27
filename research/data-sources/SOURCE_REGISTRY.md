@@ -134,3 +134,16 @@
 | NEWS-05 | [KIS 해외 뉴스 제목](https://github.com/koreainvestment/open-trading-api/blob/f098dc73cd418042d74f3c09c8dc6b80ee50f6a0/examples_llm/overseas_stock/brknews_title/brknews_title.py) | D2 FHKST01011801 제목/조건/max100; empty dataframe 오류/없음 혼동, 실제 coverage/최초 수신 미검증 | 뉴스 보조 후보, 원문/PIT·정정·권리 별도 |
 | EST-01 재판정 | [FnSpace 공식 정책](https://help-fnspace.fnguide.com/ko/articles/FnSpace-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%B4%EC%9A%A9-%EC%9A%94%EA%B8%88-%EB%B0%8F-%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-%EC%A0%95%EC%B1%85-%EC%95%88%EB%82%B4-1a2bb37e) | D1 정책 직접 월 7/35/98만원+VAT, 50/250/800k coins, DB 구축·제3자 제공 제한. D0/D1 색인 Daily hist/23시 갱신, 직접 세부 접근 실패 | PIT 일별 vintage 후보지만 별도 권리 계약 없이는 DB/외부 AI 원문 처리 차단. 구매 미확정 |
 | EST-02 | [Finnhub API](https://finnhub.io/docs/api) | D1 색인 earnings actual/estimate·historical surprise, non-GAAP/추정 정의 및 무료 일정 과거 1개월; pre-release daily vintage 권리 미확증 | 미국 기대치 비교 후보, 백테스트 입력 유보 |
+
+
+## R1-A Claude Pro 운용 및 기존 투자 시스템의 데이터 연결 감사 (2026-12-27)
+[원문](../ai-operation/AI_INVESTMENT_OFFICE_CLAUDE_PRO_OPERATION_R1A_v0.1_20261227.md) — 10 repo 67파일 D1/D2, 실제 인증/실행 0. 신규 데이터권리/주문 승인 없음.
+
+| ID | 공개 구현 | 관측과 한계 | 판단 |
+|---|---|---|---|
+| OSS-22 | [LangAlpha](https://github.com/ginlix-ai/LangAlpha/tree/43734df417c9f2d16a47bc0d1cc83fa80caa8424) | Apache-2.0, MCP data envelope/source/fallback, scheduler·Claude token custody; host dependencies/권리·주문 기능, issue #61 과거 빈 결과 | envelope/스케줄·local compute 구조 연구, 전체 채택 및 토큰 관리 도입 금지 |
+| OSS-23 | [InvestSkill](https://github.com/yennanliu/InvestSkill/tree/4d61af4ae5545a8fae8a78642c4f1a56ea3a20ec) | MIT, earnings-preview/claim check/validator/eval CLI+별도 유료 API; 기억 기반 가격 fallback 및 임의 score | skill/eval 계약 참고, 데이터 보류 및 독립 실증 우선 |
+| OSS-24 | [claude-equity-research](https://github.com/quant-sentiment-ai/claude-equity-research/tree/79543f4670087041fa4a2480f9805f377c0e3c41) | MIT, WebSearch/WebFetch 보고 방법; canonical feed/PIT 부족 | 절차 참고, 검색 시세 단독 사용 금지 |
+| OSS-25 | [agentii investment intelligence](https://github.com/agentii-ai/agentii-investment-intelligence/tree/456589bea46f49b0d1c7337bbed36e52e4a7113e) | Apache-2.0, read adapter·skipped vs failed·stale degraded, version pins/earnings; MCP package/key 및 공식 별도 권리 필요 | 계약/스킬 참고, API 비용/권리·실응답 미확인 |
+| OSS-26 | [TradingAgents 최신](https://github.com/TauricResearch/TradingAgents/tree/d25ed9596a620534371509bad36966af32d732e0) | Apache-2.0, 현재 TS router/context/evidence/skills; Anthropic API key, 기사별 증거·과거 가치평가 issue #1779/#1374(버전 다름) | compute/근거/route 설계, Pro 어댑터 그대로 아님 |
+| OSS-27 | [PRISM-INSIGHT](https://github.com/dragon1086/prism-insight/tree/9c610bcb7458c67317ed6d5073fe8df2ae3e54b9) | AGPL-3.0, KIS source retry, source chain, MCP as_of/observed_at/status, missing≠0; 자동매매 및 프록시 경로 포함 | **KIS 데이터 adapter 추가 감사 우선**, 코드 권리/공급원·시각·실제 조회 미확인, 전체 도입/자동주문·proxy 금지 |

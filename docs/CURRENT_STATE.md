@@ -31,14 +31,18 @@ R3-D3B2B2C3 — KB 12/12 SEC 6-K 60/60 공식 원문 수치 일치, 15/15 빈티
 
 - R2-B1 v0.1 (병행): [실시간 API·기존 구현·권리 심층 감사](../research/data-sources/AI_INVESTMENT_OFFICE_API_PROVIDER_DEEP_RESEARCH_R2B1_v0.1_20261227.md). Toss 공식 OpenAPI 1.2.32 (200 batch/원주가 옵션/시장·섹터·수급) 직접 확인, KIS 미국 feed/권리 설명 충돌·auth refresh 및 MCP 동적 실행 위험, 미병합 PR 4건; GitHub 19 질의/고정 10개 저장소 73 파일 D2 감사(테스트 미실행), krsec/fork/kis-agent/paperflow/읽기 전용 MCP·Toss skill 등 부분 재사용 후보. FnSpace 공식 고객지원 가격 및 DB/제3자 제공 제한 직접 확인, PIT 추정값/권리 미완료. KIS와 Toss 동급 우선 read-only 시험, Kiwoom/Alpaca 대조·Kakao 보조; 인증 실응답 0/채택 미확정.
 
+- R1-A v0.1 (병행): [Claude Pro 운용 심층 연구](../research/ai-operation/AI_INVESTMENT_OFFICE_CLAUDE_PRO_OPERATION_R1A_v0.1_20261227.md). 공식 구독 SDK/`claude -p` 한도, bare 모드 및 API key 우선 청구 위험, usage credits off · auth status · 격리 env/권한 및 quota typed event 파서 확인. GitHub 11 repo 검색/10 repo 고정 원문 67파일·8 issue 원문, LangAlpha/InvestSkill/TradingAgents/PRISM 등 부분 재사용 후보. 금융 데이터 수집·계산과 Claude 분석 분리, 유료 AI API 제외 기본 가정. 실제 Pro/증권 API 인증·실행 0. R1-B 가상 read-only/구독 실측은 별도 승인, R2-B2/C4 게이트 유지.
+
 원문 위치와 증거 한계는 [연구 색인](../research/INDEX.md). 이관 이전 회차 문서는 해당 작성 당시 상태를 보존한다. 최신 진행 상태는 이 문서가 우선한다.
 
 ## 연구 운영 방식 (2026-12-27)
 사용자 제공 [UDRP-alpha.4 원문](../research/methodology/UDRP-alpha.4.md)과 [AI IV 연구 운영 표준 v0.1](../research/RESEARCH_OPERATING_STANDARD.md)을 각 개별 연구 꼭지의 공통 방법으로 채택하였다. 기존 투자자/AI 프로젝트·공개 소스·부분 구현·데이터/API를 적극 발굴해 검증하며, 최신 정보의 실제 제공 시각·지연·사용권을 검토한다. 방법론 적용 효과와 실제 API 응답은 새로 검증해야 하며 이 변경 자체는 데이터 수집·투자 실증·제품 개발 완료가 아니다.
 
-## 다음 작업 (R3-D3B2B2C4 및 R2-B2 병행)
+## 다음 작업 (R1-B, R3-D3B2B2C4 및 R2-B2 병행)
 
 72/72 발표일 후보 및 4,449/4,449 가격 날짜 후보를 바탕으로 다음 순서: ① KR-05 종가 0/9 일치 원인/거래소·세션·수정 정의 검증 및 2023~25 사건창 가격 재대조(격리, 원시/권리 게이트 유지), KIS/Toss/Kiwoom/Alpaca 공식 읽기 전용 응답 시험은 별도 승인 이후, ② 현대건설 12분기 공식 원문 및 KB 국내 최초 공개·정정 chain, 나머지 48개 원문 KPI 및 72 전체 PIT/SEC API/SGML, ③ 권리 실제 ex-session/2022 재무 warm-up 및 2026 관찰 구간, ④ 외부 시장/업종·거시 시계열, ⑤ 실제 장중/장전/공시·뉴스 최신성 및 정의 검증. 최신 거래일 표시로 실제 시세/거래량 정확성·권리 확정 금지. 일자만 일치해도 distinct underlying venue/session 필요. MCP 동적 코드실행/주문 도구 제거 및 pagination 검사 전 연동 금지. FSC D+1/무인증 공개 MCP 가격의 최신성 제약 유지. 사용권·비용·키 별도 확인. 전체 PIT/가격/권리 게이트 전에 실증 승격 금지.
+
+R1-B: Claude Pro는 기본 설계 가정, 최종 운영 채택은 G07 검증 후. 별도 승인 후 공식 CLI/SDK에서 실제 로그인/Pro 및 usage credits off 확인, 격리 환경·가상 snapshot read-only 소표본, model/도구/schema/5h·weekly·비용·실패 검증 및 독립 비교. 승인 전 사용자 계정·키·과금/설치 접근 금지. 실제 quota unknown/rejected 또는 데이터 stale/rights_blocked이면 AI 분석 보류, 독립 수집/계산은 계속 가능하도록 설계.
 
 R2-B2: Toss/KIS 우선 read-only 후보, Kiwoom/Alpaca 대조, Kakao 스크리닝 보조. 계정별 TR/feed/세션/권리(비표시·개인 보관·외부 AI·재배포), 현행 quota/요금 및 공식 TLS 확인; 인증 시험은 별도 승인 이후 6종목 12/22~24 및 열린 장에서 원주가/세션/거래량·최신성, 100/200/500 요청 계획, 실제 뉴스·공시 이벤트 검증. Toss 약관 전문 확인, FnSpace DB·제3자 제한 때문에 별도 허락 없으면 PIT 원자료 보관/AI 전송 금지; 컨센서스 pre-release vintage와 국내외 대체 자료 경로 추가 연구. R2-B 최종 선정 보류.
 

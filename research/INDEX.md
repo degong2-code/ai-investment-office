@@ -39,11 +39,13 @@
 
 | 2026-12-27 | [AI_INVESTMENT_OFFICE_API_PROVIDER_DEEP_RESEARCH_R2B1_v0.1_20261227.md](data-sources/AI_INVESTMENT_OFFICE_API_PROVIDER_DEEP_RESEARCH_R2B1_v0.1_20261227.md) | R2-B1 — Toss REST 1.2.32 200 batch/원주가/수급·WS, KIS feed 모순/4 미병합 PR/fork, GitHub 19 검색·10 repo 73파일 D2, FnSpace 권리·가격 확인; 인증 실응답 0/최종 선정 유보 |
 
+| 2026-12-27 | [AI_INVESTMENT_OFFICE_CLAUDE_PRO_OPERATION_R1A_v0.1_20261227.md](ai-operation/AI_INVESTMENT_OFFICE_CLAUDE_PRO_OPERATION_R1A_v0.1_20261227.md) | R1-A — Claude Pro SDK/CLI 구독·bare와 API key 비용 반례·권한/한도 정책, 11 GitHub repo 질의·10 repo 67소스/8 issue, 기존 금융 워크스페이스·스킬·수집기 재사용 판단; 실제 로그인·호출 0, R1-B 승인 필요 |
+
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
 ## 이관 검증
 - [MIGRATION_MANIFEST.md](MIGRATION_MANIFEST.md): 로컬 원본/공개본 SHA-256 및 이관 범위. 원문 미확인 상태에서 요약으로 재구성하지 않았다. D3A 공개본에서는 원시 관측값만 공개하지 않으며 자료 URL, 기간, 산식, 제한, 결과를 보존한다.
-- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R2-B2(API 실제 권리/실응답 및 뉴스/컨센서스, C4 병행)·R3-D3B2B2C4(원시가격 교차 검증 반례 해결, 시점/기업행위·품질 게이트). R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
+- 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 R1-B(Claude Pro 가상 read-only/실사용량 시험, 승인 필요)·R2-B2(API 실제 권리/실응답 및 뉴스/컨센서스, C4 병행)·R3-D3B2B2C4(원시가격 교차 검증 반례 해결, 시점/기업행위·품질 게이트). R3-D4 기술/수급·파생시장 신호의 예측력, R3-D5 통합 및 후속 전략·데이터 요구 수립으로 이어진다.
 
 ## 회차 추가 형식
 회차 ID·기준일·상위 목적/자료·검증 수준·새 사실/근거·결정 변화·실패·미해결 및 다음 단계. 검증에 필요한 실제 소스/버전/입력·알려진 제약을 기록. 색인과 현재 상태를 함께 업데이트한다.
