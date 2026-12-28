@@ -478,3 +478,7 @@ KIS period FID_ORG_ADJ_PRC=0 수정 설명; daily endpoint/legacy 상충 → end
 
 ## R3-D4S3 거래량/가격 구조 실제 증분 (2026-12-28)
 [보고서](../empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXECUTION_R3D4S3_v0.1_20261228.md) / [집계](../empirical-validation/R3D4S3_PRICE_VOLUME_OBSERVATIONS_v0.1.json). HIST-01 24/24 pinned blobs·76,800 valid rows D3, old adjusted survivor sample; 신규 raw/PIT 권리/API 없음. Gervais 및 Lee/Swaminathan 논문 D1 volume/turnover·기간 차이. VSA-Advanced 1838d8e7498be8058bdb797e54ff41c2c4c31758 MIT Pine 현봉 SMA D2, Guido664/Wyckoff-VSA-Screener e331e7341e3cc6ef00f8107fd56995a032e0d238 D2 synthetic fallback 혼입 금지, rvat-scanner d5057cd9992158a311bf7a447e3c8b4cee808af7 D2 actual intraday volume comparison 및 부호/시간 반례, 승인·권리 별도. 외부 코드 미실행. S3 168 자체 실제 역사 replay; 한국/신규 기간/호가/수급 별도 후속.
+
+
+## R3-D4S5A 국내 수급 신규 최근 자료 (2026-12-28)
+KR-FLOW-01: [K-Export Stars 고정 소스](https://github.com/james-brand/korea-market-data/tree/c06b5d6e921cc5dc8e09c46bba14a528dd145d6b) D3 100 CSV/254,664 rows, 파생 데이터 CC BY 4.0 James Ju DOI 10.5281/zenodo.21833374, KIS/KRX 원천 권리 별도; 내부 as-of와 폴더 53 불일치, 90 실제 date/10 누락/3 충돌·5일 광범위 필드 결측, latest 2026-12-24·~02 KST 주장, 수정 빈티지·발표시각 미검증. **연구 진단용/시세 운영 공급원 금지**, 실시간·당일 시가·실거래량 없음. [보고서](../empirical-validation/AI_INVESTMENT_OFFICE_KR_FLOW_TIMING_R3D4S5A_v0.1_20261228.md). OSS 국내 sugeupan pin 2c1393cda0ed4815755710cce32e40e87254e38f D2 5파일, 구현 아이디어 및 누출 반례, LICENSE 미발견; alphafolio_data/whaletracker/kiwoom-daily-gainers D1/트리 추가 심화 후보. 기존 KIS/공식 FSC/주 보완 공급원 게이트 유지.
