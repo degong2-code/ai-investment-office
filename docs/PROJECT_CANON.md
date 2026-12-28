@@ -216,6 +216,8 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [M1a 최초·수정 발표 사건 계약](../research/empirical-validation/AI_INVESTMENT_OFFICE_RELEASE_REVISION_EVENTS_R3B3CM1A_v0.1_20261228.md) — **사용자 확정 P0**: 최초/수정 발표를 동일 관측기간의 여러 독립 신규 공개 사건으로 보존한다. A는 그 당시 가용 빈티지로 전망/위험을 갱신, B는 각각의 실제 발표 시각·사전 기대 대비 충격/수정분과 시장 반응을 별도 평가한다. 사후 최종값 덮어쓰기 및 향후 수정치의 예측 입력 금지. 한 발표 묶음의 당월 최초치와 과거 기간 수정치는 별도 component, 동일 가격 반응은 중복 집계 금지. 기대 수정치 미확인 때 revision surprise NA (raw revision은 분리). M2/D4c/D5 필수 검증. 시장 반응/거래성과 미검증.
 
+[R3-B3c/M2 기업별 매크로 노출 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_ISSUER_MACRO_EXPOSURE_R3B3CM2_v0.1_20261228.md): A 구조/기업별 시변 노출·관리자 disclosure/scenario와 B 시장 가격 beta/실제 거래 알파를 분리. 6사 2026Q3 공식 원문: 삼성 잠정/상세(영업익 표시 동일, 부문·환율 정보 신규, B 보도 가격 차이/충돌), DX/DS·내부거래 매출 합 +16.2tn, 현대차 실적/연간 가이던스 방향 차이, KB NIM 재가격 및 전사/은행/대손, Exxon bridge 1m/0 residual, Delta spot vs realized +13pp 차이, JPM ±100/200bp EAR 시변/비선형. SEC original filing/axis vs companyfacts, 2024 BOK IO 공개 2026-09-21, BEA/HS concordance; I/O prior/transposed price solve. 10 repo 45파일, 52 web; 실제 API/가격/경제 성과·가중치 미확정. D4c-1 B 정책 우선 및 M2b 노출/시장 반응 실증 동급 후속. M1a 이벤트 분리 필수.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan

@@ -1,0 +1,1096 @@
+{
+  "schema": "r3b3cm2_exposure_audit_v0.1",
+  "date": "2026-12-28 KST",
+  "status": "partial official public facts / arithmetic / code inspection; economic effects unverified",
+  "startHead": "ccf9c466f30b48ffb07ff05ee2ee288a6f6eec43",
+  "officialInputs": {
+    "samsung": {
+      "pre": {
+        "date": "2026-10-08",
+        "revenue": 195,
+        "operatingProfit": 107.4
+      },
+      "detail": {
+        "date": "2026-10-29",
+        "revenue": 195.3,
+        "operatingProfit": 107.4,
+        "fxCompanyEstimateQoq": -10,
+        "quarterProfitChange": 17.9,
+        "segments": [
+          [
+            "DS",
+            147.1,
+            106.5
+          ],
+          [
+            "DX",
+            52.1,
+            -0.8
+          ],
+          [
+            "Harman",
+            4.3,
+            0.6
+          ],
+          [
+            "Display",
+            8,
+            1.1
+          ]
+        ]
+      }
+    },
+    "hyundai": {
+      "prev": {
+        "revenue": 46721,
+        "operatingProfit": 2537,
+        "netProfit": 2548,
+        "wholesale": 1038353
+      },
+      "cur": {
+        "revenue": 45110,
+        "operatingProfit": 2677,
+        "netProfit": 1932,
+        "wholesale": 920710,
+        "korea": 131468,
+        "other": 789242,
+        "hev": 167414
+      },
+      "guidance": {
+        "prevVolume": 4160000,
+        "newVolume": 4000000,
+        "prevMargin": [
+          6.3,
+          7.3
+        ],
+        "newMargin": [
+          5.5,
+          6.5
+        ],
+        "prevInvestment": 17.8,
+        "newInvestment": 16
+      }
+    },
+    "kb": {
+      "nimGroup": 1.92,
+      "nimBank": 1.72,
+      "nimChangeBp": -2,
+      "quarterCreditCostBp": 43,
+      "ytdCreditCostBp": 40,
+      "ytdCreditCostChangeBp": -6,
+      "quarterProfitKRWbn": 1907.5,
+      "ytdProfitKRWbn": 5792.1,
+      "loanEndKRWtn": 391,
+      "cet1": 13.8
+    },
+    "exxon": {
+      "upstream": {
+        "prev": 5679,
+        "cur": 7088,
+        "drivers": [
+          [
+            "price",
+            3680
+          ],
+          [
+            "advantagedVolume",
+            -90
+          ],
+          [
+            "baseVolume",
+            -200
+          ],
+          [
+            "middleEastVolume",
+            -860
+          ],
+          [
+            "cost",
+            210
+          ],
+          [
+            "expense",
+            -590
+          ],
+          [
+            "other",
+            -470
+          ],
+          [
+            "timing",
+            -720
+          ],
+          [
+            "identified",
+            448
+          ]
+        ]
+      },
+      "energy": {
+        "prev": 1840,
+        "cur": 7169,
+        "drivers": [
+          [
+            "margin",
+            7660
+          ],
+          [
+            "advantagedVolume",
+            250
+          ],
+          [
+            "baseVolume",
+            -510
+          ],
+          [
+            "middleEastVolume",
+            -130
+          ],
+          [
+            "cost",
+            180
+          ],
+          [
+            "expense",
+            -150
+          ],
+          [
+            "other",
+            20
+          ],
+          [
+            "timing",
+            -1980
+          ],
+          [
+            "identified",
+            -11
+          ]
+        ]
+      }
+    },
+    "delta": {
+      "prev": {
+        "fuelExpense": 2570,
+        "gallons": 1138,
+        "price": 2.26,
+        "operatingRevenue": 16673,
+        "operatingExpense": 14989,
+        "operatingIncome": 1684
+      },
+      "cur": {
+        "fuelExpense": 4351,
+        "gallons": 1146,
+        "price": 3.8,
+        "operatingRevenue": 20186,
+        "operatingExpense": 18732,
+        "operatingIncome": 1454
+      }
+    },
+    "jpm": {
+      "scenarioAt": "2026-09-30",
+      "prevScenarioAt": "2025-12-31",
+      "prev": {
+        "up100": 2.1,
+        "down100": -2.4,
+        "up200": 3.7,
+        "down200": -6,
+        "longUp": 1.4,
+        "shortDown": -1,
+        "shortUp": 0.7,
+        "longDown": -1.4
+      },
+      "cur": {
+        "up100": 1.4,
+        "down100": -2.2,
+        "up200": 2.4,
+        "down200": -4.4,
+        "longUp": 1.3,
+        "shortDown": -0.8,
+        "shortUp": 0.1,
+        "longDown": -1.4
+      },
+      "reportedNii": 27.1,
+      "exMarketsNii": 24.7
+    },
+    "bokIO": {
+      "referenceYear": 2024,
+      "releaseDate": "2026-09-21",
+      "priorReferenceYear": 2023,
+      "priorRelease": "2025-09-24"
+    },
+    "eiaJetFuel": {
+      "series": "EER_EPJK_PF4_RGC_DPG",
+      "unit": "USD/gallon",
+      "printedReleaseDate": "2026-12-23",
+      "nextReleaseDate": "2026-12-30",
+      "q3_2025": [
+        2.244,
+        2.024,
+        2.089
+      ],
+      "q3_2026": [
+        3.403,
+        3.724,
+        4.388
+      ],
+      "nov2026": 3.799,
+      "dec2026": null
+    }
+  },
+  "arithmetic": {
+    "samsung": {
+      "preliminaryToDetailedRevenueChange": 0.3,
+      "roundedOperatingProfitChange": 0,
+      "segmentRevenueSum": 211.5,
+      "consolidationResidual": -16.2,
+      "segmentOperatingProfitSum": 107.4,
+      "dsPctConsolidatedOp": 99.16201117,
+      "dsPctConsolidatedRevenue_NOT_sales_mix": 75.32002048,
+      "events": [
+        {
+          "date": "2026-10-08",
+          "stage": "preliminary",
+          "rev": null,
+          "profit": null,
+          "detailKnown": false
+        },
+        {
+          "date": "2026-10-29",
+          "stage": "detailed",
+          "rev": 0.3,
+          "profit": 0,
+          "detailKnown": true
+        }
+      ]
+    },
+    "hyundai": {
+      "revenueYoYPct": -3.44812825,
+      "opYoYPct": 5.51832873,
+      "netYoYPct": -24.17582418,
+      "wholesaleYoYPct": -11.32976936,
+      "wholesaleClosure": true,
+      "hevSharePct": 18.18314127,
+      "marginPrevPct": 5.43010638,
+      "marginCurPct": 5.93438262,
+      "targetVolumeChangePct": -3.84615385,
+      "targetMarginMidChangePp": -0.8,
+      "automotiveInvestmentPlanChangePct": -10.11235955
+    },
+    "kb": {
+      "priorGroupNimDerived": 1.94,
+      "priorBankNimDerived": 1.74,
+      "priorYtdCreditCostBpDerived": 46
+    },
+    "exxon": {
+      "upstream": {
+        "change": 1409,
+        "sum": 1408,
+        "residual": 1,
+        "keyDriverPctOfChange": 261.17814053
+      },
+      "energy": {
+        "change": 5329,
+        "sum": 5329,
+        "residual": 0,
+        "keyDriverPctOfChange": 143.7417902
+      }
+    },
+    "delta": {
+      "fuelExpenseChange": 1781,
+      "priceEffect": 1752.52,
+      "quantityEffect": 18.08,
+      "interaction": 12.32,
+      "reconstructedChange": 1782.92,
+      "roundingResidual": -1.92,
+      "opIdentityBoth": [
+        true,
+        true
+      ],
+      "opChange": -230,
+      "priceSensitivityIfVolumeFixedUsdMPer10C": 114.6
+    },
+    "jpm": {
+      "up100ChangePct": -33.33333333,
+      "up200LinearResidual": -0.4,
+      "up100PlusDown100": -0.8,
+      "plus100CurveComponentResidual": 0,
+      "minus100ComponentResidual": 0,
+      "reportedMinusExMarketsNii": 2.4
+    },
+    "syntheticIO": {
+      "A": [
+        [
+          0.1,
+          0.3
+        ],
+        [
+          0.2,
+          0.1
+        ]
+      ],
+      "L": [
+        [
+          1.2,
+          0.4
+        ],
+        [
+          0.26666667,
+          1.2
+        ]
+      ],
+      "demand": [
+        0,
+        100
+      ],
+      "output": [
+        40,
+        120
+      ],
+      "demandResidual": [
+        0,
+        0
+      ],
+      "costShock": [
+        0.1,
+        0
+      ],
+      "priceModel": [
+        0.12,
+        0.04
+      ],
+      "incorrectNonTransposed": [
+        0.12,
+        0.02666667
+      ],
+      "priceResidual": [
+        0,
+        0
+      ],
+      "releasePIT": [
+        {
+          "t": "2026-09-20",
+          "eligible2024": false
+        },
+        {
+          "t": "2026-09-21",
+          "eligible2024": false,
+          "dateOnlyPolicy": "safe next local midnight"
+        },
+        {
+          "t": "2026-09-22",
+          "eligible2024": true
+        }
+      ]
+    },
+    "eiaProxyComparison": {
+      "monthlyUnweightedMean2025": 2.119,
+      "monthlyUnweightedMean2026": 3.83833333,
+      "spotYoYPct": 81.138902,
+      "dalReportedRealizedPriceYoYPct": 68.14159292,
+      "differencePp": 12.99730908,
+      "decemberMonthlyPresent": false
+    }
+  },
+  "mediaDerived": {
+    "stageComparison": "two separate 2026 Q3 Samsung announcement sessions",
+    "reportedRelativePercentagePointProxy": [
+      0.2,
+      -2.89
+    ],
+    "alternativeBenchmarkFirst": -0.07,
+    "differencePp": -3.09,
+    "warning": "third-party newspaper reported daily differences, not raw prices or tradable results; initial benchmark conflict; references in report, no raw vendor inputs stored"
+  },
+  "webQueries": [
+    "site:news.samsung.com global Samsung Electronics 2025 fourth quarter results exchange rate operating profit currency 2025 2026",
+    "site:hyundai.com worldwide 2025 annual results exchange rate revenue operating profit volume sales 2025 Hyundai 2026",
+    "site:kbfg.com 2025 annual earnings release NIM interest income credit cost 2025 KB Financial group",
+    "site:corporate.exxonmobil.com 2025 full year earnings upstream prices volumes earnings oil 2026",
+    "site:ir.delta.com 2025 full year financial results fuel expense gallons price 2026 Delta Air Lines",
+    "site:jpmorganchase.com 2025 annual report net interest income interest rate sensitivity 2025 JPMorgan",
+    "site:bea.gov industry input output data API input output tables supply use industry commodity requirements",
+    "site:bok.or.kr 2020 산업연관표 2023 연장표 산업별 수입유발계수 한국은행 2025 2026 ECOS",
+    "site:census.gov international trade API NAICS HS imports exports data monthly Census",
+    "site:customs.go.kr 수출입 무역통계 API HS 품목 국가 2026 관세청",
+    "site:github.com financial exposure segment macroeconomic industry factor input output shock equity factor regression open source",
+    "site:github.com input output analysis pymrio industry supply chain import exposure trade elasticity python",
+    "site:samsung.com 2026 third quarter results Samsung Electronics exchange rate DS earnings October 2026",
+    "site:hyundai.com 2026 third quarter business results Hyundai operating profit tariffs exchange rates",
+    "site:kbfg.com 2026 third quarter earnings release KB NIM credit costs",
+    "site:corporate.exxonmobil.com 2026 third quarter results upstream realizations production",
+    "site:ir.delta.com 2026 september quarter financial results fuel gallons fuel price",
+    "site:jpmorganchase.com 2026 third quarter results net interest income outlook",
+    "site:sec.gov JPMorgan 2025 annual report interest rate risk net interest income EVE basis points",
+    "site:samsung.com 2025 annual report foreign exchange risk 10 percent assets liabilities sensitivity Samsung",
+    "site:hyundai.com 2025 business report 5% exchange rate sensitivity Hyundai foreign currency financial assets liabilities",
+    "site:bea.gov industry API GDPbyIndustry InputOutput tableID API guide",
+    "site:bok.or.kr 2023년 산업연관표 연장표 공표 2025 9월 24일",
+    "site:github.com hs naics concordance industry trade classification crosswalk",
+    "ExxonMobil announces third quarter 2026 results November 2026 upstream production crude realizations corporate.exxonmobil.com",
+    "JPMorgan Chase third quarter 2026 financial results October 2026 net interest income release investor relations",
+    "site:bok.or.kr \"2024년 산업연관표\" 연장표 작성 결과 2026",
+    "site:sec.gov \"2026\" \"JPMorgan Chase\" \"third quarter\" \"net interest income\" 10-Q October 2026",
+    "site:sec.gov \"2025\" \"earnings-at-risk\" \"JPMorgan Chase\" \"100 basis\" net interest income",
+    "site:sec.gov segment reporting xbrl companyfacts API facts entire filing segment dimensions not supported",
+    "site:bea.gov input output tables 2025 2024 supply use tables 2026 release time 2024 annual",
+    "site:census.gov foreign trade concordance HS NAICS import commodity mapping official",
+    "site:news.samsung.com 2026 third quarter earnings guidance preliminary samsung 195.3 107.4 October 2026",
+    "site:kbfg.com 2026 3분기 실적발표 3507 1.92 5633 KB 금융",
+    "site:sec.gov edgar application programming interfaces company facts entire filing entity wide non-custom taxonomy",
+    "site:eia.gov jet fuel spot price API US Gulf Coast kerosene jet fuel petroleum prices weekly daily",
+    "site:fdic.gov bankfind suite API financial reporting data net interest margin FDIC quarterly call report",
+    "2026년 10월 8일 삼성전자 잠정실적 발표 주가 코스피 2026 10월 8일",
+    "2026년 10월 29일 삼성전자 실적 발표 주가 코스피 2026 10월 29일",
+    "site:news.samsung.com/global \"October 29, 2026\" Samsung Electronics earnings",
+    "site:sec.gov \"companyfacts\" \"entire filing\" XBRL API data.sec.gov",
+    "site:eia.gov/dnav/pet/pet_pri_spt_s1_d.htm kerosene jet fuel US Gulf Coast spot",
+    "site:frbsf.org US Monetary Policy Event Study Database stock prices S&P 500 event windows 2026",
+    "2026년 10월 8일 코스피 마감 삼성전자 2.42% 하락 2026 10월 8일 종가 연합뉴스",
+    "site:sec.gov/search-filings/edgar-application-programming-interfaces \"entire filing\"",
+    "site:eia.gov \"U.S. Gulf Coast Kerosene-Type Jet Fuel Spot Price\" price daily",
+    "2026년 10월 29일 코스피 마감 1.24% 삼성전자 4.13% 2026 10월 29일",
+    "site:ir.gsifn.io 삼성전자 2026-10-29 2026-10-08 삼성전자 종가",
+    "site:sec.gov/search-filings/edgar-application-programming-interfaces XBRL facts apply entire filing entity",
+    "site:eia.gov/dnav/pet/hist \"Kerosene-Type Jet Fuel Spot Price\" daily",
+    "site:eia.gov/opendata petroleum spot prices API v2 series daily EER_EPJK_PF4_RGC_DPG",
+    "site:data.go.kr 관세청 품목별 국가별 수출입실적 API HS"
+  ],
+  "webFindTopics": [
+    [
+      "turn841443697search0",
+      "환율"
+    ],
+    [
+      "turn841443697search1",
+      "Operating Profit"
+    ],
+    [
+      "turn841443697search1",
+      "guidance"
+    ],
+    [
+      "turn841443697search2",
+      "net interest margin"
+    ],
+    [
+      "turn841443697search3",
+      "Fuel gallons"
+    ],
+    [
+      "turn778044830search1",
+      "Price – Increased earnings"
+    ],
+    [
+      "turn778044830search3",
+      "Net interest income"
+    ],
+    [
+      "turn778044830search4",
+      "interest rate risk"
+    ],
+    [
+      "turn841443697search7",
+      "5% increase"
+    ],
+    [
+      "KB Korean PR",
+      "순이자이익/doubtful unit; 대손충당금"
+    ],
+    [
+      "KB 6-K",
+      "Net income no match"
+    ],
+    [
+      "Samsung Yonhap events",
+      "8일/4.13%/0.7%/삼성전자"
+    ]
+  ],
+  "openQueries": [
+    {
+      "ref_id": "turn841443697search0",
+      "lineno": 88
+    },
+    {
+      "ref_id": "turn181437403view7",
+      "lineno": 3531
+    },
+    {
+      "ref_id": "turn181437403view5",
+      "lineno": 1268
+    },
+    {
+      "ref_id": "turn181437403view5",
+      "lineno": 1426
+    },
+    {
+      "ref_id": "turn181437403view6",
+      "lineno": 104
+    },
+    {
+      "ref_id": "turn841443697search2",
+      "lineno": 98
+    },
+    {
+      "ref_id": "turn841443697search3",
+      "lineno": 154
+    }
+  ],
+  "counts": {
+    "webQueries": 52,
+    "find": 16,
+    "open": 7,
+    "githubRepoSearch": 22,
+    "githubCodeSearch": 10,
+    "githubCodeSearchErrors": 4,
+    "externalHeads": 10,
+    "externalFileRequests": 58,
+    "externalFilesSuccessful": 45,
+    "externalFilesFailed": 13
+  },
+  "githubRepoQueries": [
+    "input output analysis pymrio",
+    "economic input output leontief python",
+    "industry commodity supply chain exposure finance",
+    "financial segment xbrl geographic revenue",
+    "sector macro factor exposure regression equity",
+    "stock factor model risk exposure rolling macroeconomic",
+    "economic event study abnormal returns financial python",
+    "industry mapping naics hs concordance",
+    "event study high frequency macro announcements",
+    "corporate segment exposure financial statement Claude skill",
+    "pymrio",
+    "leontief",
+    "sector rotation",
+    "eventstudy",
+    "event study stock",
+    "xbrl segment",
+    "hs concordance",
+    "factor risk model",
+    "macro factors",
+    "pyfixest",
+    "linearmodels",
+    "edgartools"
+  ],
+  "githubCodeQueries": [
+    [
+      "IndEcol/pymrio",
+      "calc_L"
+    ],
+    [
+      "open-risk/leontief",
+      "inverse"
+    ],
+    [
+      "harvard-growth-lab/hscode-mapping",
+      "concordance"
+    ],
+    [
+      "LemaireJean-Baptiste/eventstudy",
+      "market_model"
+    ],
+    [
+      "0xfdf/toraniko",
+      "factor_returns"
+    ],
+    [
+      "dgunning/edgartools",
+      "segments"
+    ],
+    [
+      "py-econometrics/pyfixest",
+      "vcov"
+    ],
+    [
+      "bashtage/linearmodels",
+      "PanelOLS"
+    ],
+    [
+      "cyanheads/secedgar-mcp-server",
+      "segment"
+    ],
+    [
+      "inferentica/business-kpi-extractor",
+      "segment"
+    ]
+  ],
+  "pins": [
+    {
+      "repo": "IndEcol/pymrio",
+      "branch": "master",
+      "sha": "0c491bbd66ad0e9fc7bffeecb190e245ac172243",
+      "err": false
+    },
+    {
+      "repo": "open-risk/leontief",
+      "branch": "main",
+      "sha": "71f62d0dd88aaa0240777f9cd8deead4c81f1a20",
+      "err": false
+    },
+    {
+      "repo": "harvard-growth-lab/hscode-mapping",
+      "branch": "main",
+      "sha": "cdbb054dee91bca70da632a6bb7b2064ea2b516a",
+      "err": false
+    },
+    {
+      "repo": "LemaireJean-Baptiste/eventstudy",
+      "branch": "master",
+      "sha": "f2537304b6e3f8eff369bc493ab5a80fd19aac0f",
+      "err": false
+    },
+    {
+      "repo": "0xfdf/toraniko",
+      "branch": "main",
+      "sha": "253ce7044ef33eb718e671e9f918a88ba5fa3350",
+      "err": false
+    },
+    {
+      "repo": "dgunning/edgartools",
+      "branch": "main",
+      "sha": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "err": false
+    },
+    {
+      "repo": "py-econometrics/pyfixest",
+      "branch": "master",
+      "sha": "a140616a9f5603eb055d8e629fa5a839c498faeb",
+      "err": false
+    },
+    {
+      "repo": "bashtage/linearmodels",
+      "branch": "main",
+      "sha": "fce0e34a202d76ad61269b407d9c8507be2d8b58",
+      "err": false
+    },
+    {
+      "repo": "cyanheads/secedgar-mcp-server",
+      "branch": "main",
+      "sha": "9b6369bbafec0b1579bfd89499fc1e1c7ae52c14",
+      "err": false
+    },
+    {
+      "repo": "inferentica/business-kpi-extractor",
+      "branch": "main",
+      "sha": "5cb53d8fd98229b26a61f83810eb32a71127aef5",
+      "err": false
+    }
+  ],
+  "files": [
+    {
+      "repo": "IndEcol/pymrio",
+      "path": "README.rst",
+      "commit": "0c491bbd66ad0e9fc7bffeecb190e245ac172243",
+      "sha": "0a613c6ed659bce6fa0664b3056b7a2e4dc56a92",
+      "success": true
+    },
+    {
+      "repo": "IndEcol/pymrio",
+      "path": "README.md",
+      "commit": "0c491bbd66ad0e9fc7bffeecb190e245ac172243",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "IndEcol/pymrio",
+      "path": "LICENSE",
+      "commit": "0c491bbd66ad0e9fc7bffeecb190e245ac172243",
+      "sha": "7e150ba4721d6e2b0646d10c5cbae0154a3b7ec4",
+      "success": true
+    },
+    {
+      "repo": "IndEcol/pymrio",
+      "path": "pymrio/tools/iomath.py",
+      "commit": "0c491bbd66ad0e9fc7bffeecb190e245ac172243",
+      "sha": "5cb5a0fa06927c2c4be5001a83dbec8deb58b8c4",
+      "success": true
+    },
+    {
+      "repo": "IndEcol/pymrio",
+      "path": "tests/test_math.py",
+      "commit": "0c491bbd66ad0e9fc7bffeecb190e245ac172243",
+      "sha": "1a02d9097ccf33892dbf66e6332b1202e956e4b1",
+      "success": true
+    },
+    {
+      "repo": "IndEcol/pymrio",
+      "path": "pymrio/tests/test_math.py",
+      "commit": "0c491bbd66ad0e9fc7bffeecb190e245ac172243",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "open-risk/leontief",
+      "path": "README.md",
+      "commit": "71f62d0dd88aaa0240777f9cd8deead4c81f1a20",
+      "sha": "28b4cde4566d944b853c77820a4a91b83e0821d6",
+      "success": true
+    },
+    {
+      "repo": "open-risk/leontief",
+      "path": "LICENSE",
+      "commit": "71f62d0dd88aaa0240777f9cd8deead4c81f1a20",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "success": true
+    },
+    {
+      "repo": "open-risk/leontief",
+      "path": "core/io_system.h",
+      "commit": "71f62d0dd88aaa0240777f9cd8deead4c81f1a20",
+      "sha": "e20e1b62b27ac8c1f05f35c7e965b021056251a4",
+      "success": true
+    },
+    {
+      "repo": "open-risk/leontief",
+      "path": "core/calc_io.cpp",
+      "commit": "71f62d0dd88aaa0240777f9cd8deead4c81f1a20",
+      "sha": "953df916f428ceef14bb2f55d87f0dee11e4aa3d",
+      "success": true
+    },
+    {
+      "repo": "open-risk/leontief",
+      "path": "examples/course/step4.cpp",
+      "commit": "71f62d0dd88aaa0240777f9cd8deead4c81f1a20",
+      "sha": "a1377257d2457e3f4dd1cf9840ae89df90dacf2a",
+      "success": true
+    },
+    {
+      "repo": "harvard-growth-lab/hscode-mapping",
+      "path": "README.md",
+      "commit": "cdbb054dee91bca70da632a6bb7b2064ea2b516a",
+      "sha": "33b8b64a8496d0b47b7c557e783f95327168eec7",
+      "success": true
+    },
+    {
+      "repo": "harvard-growth-lab/hscode-mapping",
+      "path": "LICENSE",
+      "commit": "cdbb054dee91bca70da632a6bb7b2064ea2b516a",
+      "sha": "385325dc95bff677f82d6b5dd31f5185adc3908f",
+      "success": true
+    },
+    {
+      "repo": "harvard-growth-lab/hscode-mapping",
+      "path": "pyproject.toml",
+      "commit": "cdbb054dee91bca70da632a6bb7b2064ea2b516a",
+      "sha": "7d7a380390840fd27ef0a03a07f33cbb13ac55fb",
+      "success": true
+    },
+    {
+      "repo": "harvard-growth-lab/hscode-mapping",
+      "path": "setup.py",
+      "commit": "cdbb054dee91bca70da632a6bb7b2064ea2b516a",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "LemaireJean-Baptiste/eventstudy",
+      "path": "README.md",
+      "commit": "f2537304b6e3f8eff369bc493ab5a80fd19aac0f",
+      "sha": "251ef52ed6f17ada5f89d9bd7c6ff5f11f60f271",
+      "success": true
+    },
+    {
+      "repo": "LemaireJean-Baptiste/eventstudy",
+      "path": "LICENSE",
+      "commit": "f2537304b6e3f8eff369bc493ab5a80fd19aac0f",
+      "sha": "e72bfddabc15be5718a7cc061ac10e47741d8219",
+      "success": true
+    },
+    {
+      "repo": "LemaireJean-Baptiste/eventstudy",
+      "path": "eventstudy/eventstudy.py",
+      "commit": "f2537304b6e3f8eff369bc493ab5a80fd19aac0f",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "LemaireJean-Baptiste/eventstudy",
+      "path": "eventstudy/estimation.py",
+      "commit": "f2537304b6e3f8eff369bc493ab5a80fd19aac0f",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "LemaireJean-Baptiste/eventstudy",
+      "path": "eventstudy/__init__.py",
+      "commit": "f2537304b6e3f8eff369bc493ab5a80fd19aac0f",
+      "sha": "94df9d8ee8f3ee841a2b1de74c6d086327f0e27d",
+      "success": true
+    },
+    {
+      "repo": "0xfdf/toraniko",
+      "path": "README.md",
+      "commit": "253ce7044ef33eb718e671e9f918a88ba5fa3350",
+      "sha": "c297fc57145d735904ff62127a1296e264e790ba",
+      "success": true
+    },
+    {
+      "repo": "0xfdf/toraniko",
+      "path": "LICENSE",
+      "commit": "253ce7044ef33eb718e671e9f918a88ba5fa3350",
+      "sha": "c1902f68538478c87c1ed3177ba1d5b8e2795885",
+      "success": true
+    },
+    {
+      "repo": "0xfdf/toraniko",
+      "path": "toraniko/model.py",
+      "commit": "253ce7044ef33eb718e671e9f918a88ba5fa3350",
+      "sha": "56d6ccdc296f6e1cc1046490f40f4835ff503881",
+      "success": true
+    },
+    {
+      "repo": "0xfdf/toraniko",
+      "path": "toraniko/tests/test_model.py",
+      "commit": "253ce7044ef33eb718e671e9f918a88ba5fa3350",
+      "sha": "7301394d22f5189706d57c64b3ead240ce8081ec",
+      "success": true
+    },
+    {
+      "repo": "dgunning/edgartools",
+      "path": "LICENSE",
+      "commit": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "dgunning/edgartools",
+      "path": "edgar/xbrl/segments/report.py",
+      "commit": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "sha": "0e76ea6ff2f592d2b3a35ff7e0c1b7ab185f37f3",
+      "success": true
+    },
+    {
+      "repo": "dgunning/edgartools",
+      "path": "edgar/xbrl/segments/axes.py",
+      "commit": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "sha": "6045164754ddc24d1fc22c8e504829d7a5f43288",
+      "success": true
+    },
+    {
+      "repo": "dgunning/edgartools",
+      "path": "edgar/xbrl/segments/values.py",
+      "commit": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "sha": "aa90edec1aaac00fa8b16ad83e6dbc8b48817ac5",
+      "success": true
+    },
+    {
+      "repo": "dgunning/edgartools",
+      "path": "edgar/xbrl/design/segments-breakdown-design.md",
+      "commit": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "sha": "d0bad1dd40530ec32f41bd112c8107decf964b2d",
+      "success": true
+    },
+    {
+      "repo": "py-econometrics/pyfixest",
+      "path": "README.md",
+      "commit": "a140616a9f5603eb055d8e629fa5a839c498faeb",
+      "sha": "9531984d5bee5d42f14d63ae3e8f9433dcc7408c",
+      "success": true
+    },
+    {
+      "repo": "py-econometrics/pyfixest",
+      "path": "LICENSE",
+      "commit": "a140616a9f5603eb055d8e629fa5a839c498faeb",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "py-econometrics/pyfixest",
+      "path": "pyfixest/estimation/feols_.py",
+      "commit": "a140616a9f5603eb055d8e629fa5a839c498faeb",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "py-econometrics/pyfixest",
+      "path": "pyfixest/estimation/estimation.py",
+      "commit": "a140616a9f5603eb055d8e629fa5a839c498faeb",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "bashtage/linearmodels",
+      "path": "LICENSE.md",
+      "commit": "fce0e34a202d76ad61269b407d9c8507be2d8b58",
+      "sha": "bfa4c16ac71d95c4468ac670a5773c30ffa8b859",
+      "success": true
+    },
+    {
+      "repo": "bashtage/linearmodels",
+      "path": "README.md",
+      "commit": "fce0e34a202d76ad61269b407d9c8507be2d8b58",
+      "sha": "4a4ad0e4924fcd8eb71a3a5dc2b09106bbfaf369",
+      "success": true
+    },
+    {
+      "repo": "bashtage/linearmodels",
+      "path": "doc/source/panel/pandas.rst",
+      "commit": "fce0e34a202d76ad61269b407d9c8507be2d8b58",
+      "sha": "ece6bdedcd06bf31dbde90e3c56515b47d3da582",
+      "success": true
+    },
+    {
+      "repo": "bashtage/linearmodels",
+      "path": "linearmodels/panel/model.py",
+      "commit": "fce0e34a202d76ad61269b407d9c8507be2d8b58",
+      "sha": "3d205bbb164bbac2b1fd8eaf03f7de406fdda675",
+      "success": true
+    },
+    {
+      "repo": "cyanheads/secedgar-mcp-server",
+      "path": "LICENSE",
+      "commit": "9b6369bbafec0b1579bfd89499fc1e1c7ae52c14",
+      "sha": "cf6d86bbd1eb27c19c5d7b2445d19651e7a37251",
+      "success": true
+    },
+    {
+      "repo": "cyanheads/secedgar-mcp-server",
+      "path": "README.md",
+      "commit": "9b6369bbafec0b1579bfd89499fc1e1c7ae52c14",
+      "sha": "0e284bc424a037f67b1f0a5f89e3d647ec3f93bd",
+      "success": true
+    },
+    {
+      "repo": "cyanheads/secedgar-mcp-server",
+      "path": "src/services/edgar/fact-selection.ts",
+      "commit": "9b6369bbafec0b1579bfd89499fc1e1c7ae52c14",
+      "sha": "0de4805bc5043928c1327f34ddf8bbc6e70efdaa",
+      "success": true
+    },
+    {
+      "repo": "cyanheads/secedgar-mcp-server",
+      "path": "changelog/0.24.x/0.24.0.md",
+      "commit": "9b6369bbafec0b1579bfd89499fc1e1c7ae52c14",
+      "sha": "f15b2caca0fb9979adf82e574cc3f0f78e5169de",
+      "success": true
+    },
+    {
+      "repo": "inferentica/business-kpi-extractor",
+      "path": "README.md",
+      "commit": "5cb53d8fd98229b26a61f83810eb32a71127aef5",
+      "sha": "de8a529aa8d74f87b31c35db07c2419335a1cca8",
+      "success": true
+    },
+    {
+      "repo": "inferentica/business-kpi-extractor",
+      "path": "LICENSE",
+      "commit": "5cb53d8fd98229b26a61f83810eb32a71127aef5",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "inferentica/business-kpi-extractor",
+      "path": "pyproject.toml",
+      "commit": "5cb53d8fd98229b26a61f83810eb32a71127aef5",
+      "sha": "4a6457bc051f226ae1a4a0ac6294ff4c5ea24b24",
+      "success": true
+    },
+    {
+      "repo": "harvard-growth-lab/hscode-mapping",
+      "path": "hs_classifier/reranker.py",
+      "commit": "cdbb054dee91bca70da632a6bb7b2064ea2b516a",
+      "sha": "8c497f38d7264366e35d23f02603e57896860acc",
+      "success": true
+    },
+    {
+      "repo": "harvard-growth-lab/hscode-mapping",
+      "path": "hs_classifier/retrieval.py",
+      "commit": "cdbb054dee91bca70da632a6bb7b2064ea2b516a",
+      "sha": "7f8ad1b7f266a0d960f8c6a1d4a8a6e61681785d",
+      "success": true
+    },
+    {
+      "repo": "harvard-growth-lab/hscode-mapping",
+      "path": "hs_classifier/evaluator.py",
+      "commit": "cdbb054dee91bca70da632a6bb7b2064ea2b516a",
+      "sha": "101a652798bca80150cbae082aab0c369f3cc523",
+      "success": true
+    },
+    {
+      "repo": "LemaireJean-Baptiste/eventstudy",
+      "path": "eventstudy/single.py",
+      "commit": "f2537304b6e3f8eff369bc493ab5a80fd19aac0f",
+      "sha": "f90f0f360ef5de8ffdf6ff2d84f9a499075599e0",
+      "success": true
+    },
+    {
+      "repo": "LemaireJean-Baptiste/eventstudy",
+      "path": "eventstudy/multiple.py",
+      "commit": "f2537304b6e3f8eff369bc493ab5a80fd19aac0f",
+      "sha": "fbf83295bf6dbdeeb9423eac3ecad80bd39531c2",
+      "success": true
+    },
+    {
+      "repo": "inferentica/business-kpi-extractor",
+      "path": "kpi_extractor/xbrl.py",
+      "commit": "5cb53d8fd98229b26a61f83810eb32a71127aef5",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "inferentica/business-kpi-extractor",
+      "path": "kpi_extractor/quality/checks.py",
+      "commit": "5cb53d8fd98229b26a61f83810eb32a71127aef5",
+      "sha": "b51b3852c5550f03018ef1b134b26b70974b5b9b",
+      "success": true
+    },
+    {
+      "repo": "inferentica/business-kpi-extractor",
+      "path": "kpi_extractor/derive.py",
+      "commit": "5cb53d8fd98229b26a61f83810eb32a71127aef5",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "inferentica/business-kpi-extractor",
+      "path": "tests/test_store.py",
+      "commit": "5cb53d8fd98229b26a61f83810eb32a71127aef5",
+      "sha": null,
+      "success": false
+    },
+    {
+      "repo": "dgunning/edgartools",
+      "path": "LICENSE.txt",
+      "commit": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "sha": "dc9079e0ebc14cc9432b5070a8a23267a399667e",
+      "success": true
+    },
+    {
+      "repo": "dgunning/edgartools",
+      "path": "edgar/xbrl/segments/discovery.py",
+      "commit": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "sha": "32c7f041ac97a6f238538c8ecfcea9de914d5d34",
+      "success": true
+    },
+    {
+      "repo": "dgunning/edgartools",
+      "path": "edgar/xbrl/segments/profit.py",
+      "commit": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "sha": "ad67b1b9f48b8f875c1a12312a295b8800bc8b72",
+      "success": true
+    },
+    {
+      "repo": "py-econometrics/pyfixest",
+      "path": "LICENSE.md",
+      "commit": "a140616a9f5603eb055d8e629fa5a839c498faeb",
+      "sha": "2ff599b01f273441c1a0c1c5b260e4eae3ebd98d",
+      "success": true
+    },
+    {
+      "repo": "py-econometrics/pyfixest",
+      "path": "pyproject.toml",
+      "commit": "a140616a9f5603eb055d8e629fa5a839c498faeb",
+      "sha": "06aea636380f60942c83513fb56dfbc3140ae4ef",
+      "success": true
+    }
+  ],
+  "failures": [
+    "Github code errors four; alternate direct paths",
+    "Samsung FX note 5% detailed row no match; no coefficient",
+    "KB standalone NII English transcription unit issue; isolated",
+    "no exact SEC/IR first-public receipt timestamps, no primary price feed",
+    "actual title/detailed I/O workbook content not downloaded",
+    "no vendor permissions/consensus archival, media discrepancy",
+    "no real execution or market performance data"
+  ]
+}

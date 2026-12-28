@@ -385,3 +385,26 @@
 | OSS-89 | [macro-nowcasting](https://github.com/jainammehta1215/macro-nowcasting/tree/e1826a235ead2b481b1dd1ea9e185c21666c544e) | D2 revised data and future interpolation; no adoption. Source file details in diagnostics; no execution or copy. |
 | OSS-90 | [macro-regime-sector-rotation](https://github.com/shuklavaibhavv/Macro-regime-sector-rotation/tree/4d3d781191546056fcb6ba23c56b5edc34fb76e2) | D2 TLS verification disabled, revised data, reject direct usage. Source file details in diagnostics; no execution or copy. |
 | OSS-91 | [situation-aware-llm-twins](https://github.com/jerrydzj/situation-aware-llm-twins/tree/b7e7d40c3060e93cc4a0d460b1f305bb6dbc7ae2) | D2 one ALFRED file, vintage chunk/pagination, license pending. Source file details in diagnostics; no execution or copy. |
+
+## R3-B3c/M2 기업 노출·산업 구조·이벤트 (2026-12-28)
+
+[연구](../empirical-validation/AI_INVESTMENT_OFFICE_ISSUER_MACRO_EXPOSURE_R3B3CM2_v0.1_20261228.md) [진단](../empirical-validation/R3B3CM2_EXPOSURE_DIAGNOSTICS_v0.1.json). Actual API/market price/receipt, rights, economic performance unverified. D1/D2 official docs/code and D3 official fact arithmetic.
+
+| ID | 공급원·공개 구현 | 관측 및 조건 |
+|---|---|---|
+| EXP-01 | [SEC XBRL](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | Standard tag/whole entity companyfacts; original filing dimensions/custom/axis required. Keyless described; actual call not verified. |
+| EXP-02 | [BOK IO](https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=11064895), [ECOS](https://ecos.bok.or.kr/api/) | 2024 reference released 2026-09-21; official structural workbook link, not downloaded; vintage cutoff. |
+| EXP-03 | [BEA I-O](https://www.bea.gov/itable/input-output), [API](https://apps.bea.gov/api/) | Make/use/import, direct/total requirements, annual updates, key/table/metadata; not firm-level or price sensitivity. |
+| EXP-04 | [Census trade](https://www.census.gov/data/developers/data-sets/international-trade.html), [Korea Customs HS-country](https://www.data.go.kr/data/15100475/openapi.do) | Year-vintage official concordance, separate import/export/HS/NAICS; trade aggregate!=issuer revenue. |
+| EXP-05 | [EIA jet fuel](https://www.eia.gov/dnav/pet/hist/leafhandler.ashx?f=m&n=pet&s=eer_epjk_pf4_rgc_dpg), [API dashboard](https://www.eia.gov/opendata/browser/petroleum/pri/spt) | 12/23 monthly publication latest November; Q3 equal-month mean vs DAL realized difference 13pp. Live spot/realized distinction. |
+| EXP-06 | [FDIC BankFind](https://api.fdic.gov/banks/docs/) | Institution financial JSON/CSV, public key not required per docs, not consolidated BHC. |
+| OSS-92 | [IndEcol/pymrio](https://github.com/IndEcol/pymrio/tree/0c491bbd66ad0e9fc7bffeecb190e245ac172243) | D2 LGPL3 IO math, zero handling/label alignment. |
+| OSS-93 | [open-risk/leontief](https://github.com/open-risk/leontief/tree/71f62d0dd88aaa0240777f9cd8deead4c81f1a20) | D2 GPL3 C++ I/O, diagonal inverse and condition. |
+| OSS-94 | [harvard-growth-lab/hscode-mapping](https://github.com/harvard-growth-lab/hscode-mapping/tree/cdbb054dee91bca70da632a6bb7b2064ea2b516a) | D2 MIT semantic HS retrieval, external model/DB, not official concordance. |
+| OSS-95 | [LemaireJean-Baptiste/eventstudy](https://github.com/LemaireJean-Baptiste/eventstudy/tree/f2537304b6e3f8eff369bc493ab5a80fd19aac0f) | D2 GPL3 event study AR/CAR/date window, group/time gate. |
+| OSS-96 | [0xfdf/toraniko](https://github.com/0xfdf/toraniko/tree/253ce7044ef33eb718e671e9f918a88ba5fa3350) | D2 MIT factor attribution, inner join retention/size/PIT. |
+| OSS-97 | [dgunning/edgartools](https://github.com/dgunning/edgartools/tree/fae502bcbdf8d729dc8fa99dafc65c7484afd6bd) | D2 MIT segment/axis/signature/reconciling, original filing. |
+| OSS-98 | [py-econometrics/pyfixest](https://github.com/py-econometrics/pyfixest/tree/a140616a9f5603eb055d8e629fa5a839c498faeb) | D1 MIT docs only, estimator paths failed. |
+| OSS-99 | [bashtage/linearmodels](https://github.com/bashtage/linearmodels/tree/fce0e34a202d76ad61269b407d9c8507be2d8b58) | D2 BSD-style panel and clustered inference, time/identification. |
+| OSS-100 | [cyanheads/secedgar-mcp-server](https://github.com/cyanheads/secedgar-mcp-server/tree/9b6369bbafec0b1579bfd89499fc1e1c7ae52c14) | D2 Apache2 filing facts MCP with grouping/pagination. |
+| OSS-101 | [inferentica/business-kpi-extractor](https://github.com/inferentica/business-kpi-extractor/tree/5cb53d8fd98229b26a61f83810eb32a71127aef5) | D2 limited KPI checks, license unresolved, external DeepSeek, design only. |
