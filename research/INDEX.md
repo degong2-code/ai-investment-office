@@ -89,6 +89,8 @@
 
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_CAUSAL_PRICE_LEVELS_R3D4S2_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_CAUSAL_PRICE_LEVELS_R3D4S2_v0.1_20261228.md) | S2 — 24 원본 blob SHA/76,800행/173,139 중첩 사건/576 prefix, F5 74.83% vs shifted 76.01%, 폭·재접촉 반례, confirmation/role 전환, 31/36 공개 소스. [집계](empirical-validation/R3D4S2_CAUSAL_PRICE_LEVELS_OBSERVATIONS_v0.1.json)·[실행 방법](empirical-validation/R3D4S2_CAUSAL_PRICE_LEVELS_METHOD_v0.1.mjs); 실제 성과/OOS 미확증; S3 다음. |
 
+| 2026-12-28 | [AI_INVESTMENT_OFFICE_AUTONOMOUS_RESEARCH_R3XR1_v0.1_20261228.md](investment-strategies/AI_INVESTMENT_OFFICE_AUTONOMOUS_RESEARCH_R3XR1_v0.1_20261228.md) | XR1 — 학술·기관·실무/산업 자율 발굴 확대, 한국 turnover 원문/시장 반례, HXZ/JKP 재현 상충, ECB 312 event, JKP v1.0 402/16/59 metadata, 31 query/13 외부 파일. [집계](investment-strategies/R3XR1_DISCOVERY_DIAGNOSTICS_v0.1.json)·[산술](investment-strategies/R3XR1_DISCOVERY_METHOD_v0.1.mjs); 실제 전략/OOS 미확증. |
+
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
 

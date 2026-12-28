@@ -12,6 +12,7 @@
 | R2-B0 | API 공급원 선택 심층 감사 — KIS/Kiwoom/Kakao/Alpaca 및 공식 SDK·권리·비용 | 1차 문서/소스 감사 완료, 실응답 0/채택 미확정 |
 | R2-B1 | 실시간 API 공급자 심화, Toss 명세/KIS PR·fork 및 독립 GitHub 구현/권리·뉴스·컨센서스 | D1/D2 10개 repo 73 파일, 실응답 0; Toss/KIS 우선 후보, FnSpace DB 금지 반례 |
 | R2-B2 | 주/보완 공급원별 feed/세션·권리, 비용·quota, 독립 최신성/원시 시세·공시/뉴스와 PIT 기대치 시험 | DP1 최우선 데이터 중심; 인증·비용 별도 승인, 미완료 |
+| R3-XR1 | 독립 금융경제 지식/전략·반증·원천 발굴 및 실제 공개 연구자료 검산 | 31 web/2 외부 repo 13 files, JKP 402/16/59, ECB 312, 사용자 확정 v0.4; S3 및 A XR-A1/M2b 공동 심화 |
 | R3-A/B1 | 예측·전략 지도 및 가치/중장기 방법론 | 1차 완료, 수익성 미검증 |
 | R3-D1/D2 | 가격 영향 구조 및 기업·산업 분석 | 1차 완료 |
 | R3-D3A/B1 | 외부 시장/업종 및 내부 실적 영향 | 1차 완료, 실증 제한 |
@@ -51,6 +52,8 @@
 | D2 | 범위 확대 및 가상 포트폴리오 모의 운영, 검증·안전성·백업 | 미착수 |
 | V1 | 확정 수용 게이트 통과 및 완성 판정 | 미확정 |
 | M | 유지보수·방법론 업데이트·기능 변경·회귀 테스트 | 이후 |
+
+**자율 연구축 [R3-XR1](../research/investment-strategies/AI_INVESTMENT_OFFICE_AUTONOMOUS_RESEARCH_R3XR1_v0.1_20261228.md):** 학술·기관·산업/기업·운용·구현/데이터를 전부 탐색하고 신규 발견을 우선순위에 따라 계속 보강. S3 B·XR-A1/M2b A 공동 중요, R·효과/비용·시점 독립 검증. 기존 S4/S5/실증과 원시·권리/API gate 보존.
 
 **R3-D4S 가격구조 매매 심층축(사용자 교정):** [S1 사진·원전·실제 코드·제한 과거자료](../research/empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_STRUCTURE_R3D4S1_v0.1_20261228.md) 1차 완료. [S2 causal pivot/zone/추세선·역할 전환](../research/empirical-validation/AI_INVESTMENT_OFFICE_CAUSAL_PRICE_LEVELS_R3D4S2_v0.1_20261228.md) 제한 과거 실증 완료(실제 zone vs shifted 대조 우위 미관찰, 8 방식/76,800행/576 prefix). **S3 가격 위치·leg volume·effort-result·고저점/재시험 P0 다음**: 실제 차트 우선 복원. S4 VCP/SEPA/Darvas/Weinstein/O'Neil 구조 entry-stop-target, S5 BB 추세·일목/MTF/profile/AVWAP. D4c-3B.2 역사 검증 게이트 후 정책별 replay, A/M2b 동급 독립 보존; 단순 기술지표와 기계적 결합은 대조. 
 
