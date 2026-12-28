@@ -77,6 +77,8 @@
 
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_MACRO_PIT_R3B3CM1_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_MACRO_PIT_R3B3CM1_v0.1_20261228.md) | B3c/M1 — A/B 매크로 PIT/API, BEA GDP 3→3.3→3.8 및 54일 지연, BOK date-only gate, 10/10 시간 경계·최신 통관 잠정치, 기대치 사전 timestamp 0/3, FRED/ECOS·14 repo 63파일; [진단](empirical-validation/R3B3CM1_MACRO_DIAGNOSTICS_v0.1.json)·[독립 산술](empirical-validation/R3B3CM1_MACRO_DIAGNOSTIC_METHOD_v0.1.mjs); 실제 원시시세·API/권리/경제 성과 미확증 |
 
+| 2026-12-28 | [AI_INVESTMENT_OFFICE_RELEASE_REVISION_EVENTS_R3B3CM1A_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_RELEASE_REVISION_EVENTS_R3B3CM1A_v0.1_20261228.md) | M1a — 사용자 확정 최초/수정 발표별 독립 시장 사건, raw revision vs surprise, A 당시 상태/B 사건 반응, 동시 공개 묶음 중복 금지, BEA/BLS/NY Fed 근거; 실제 시장 반응/성과 미검증 |
+
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
 

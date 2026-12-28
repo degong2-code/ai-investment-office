@@ -214,6 +214,8 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [R3-B3c/M1 매크로·외부정보/PIT 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_MACRO_PIT_R3B3CM1_v0.1_20261228.md): macro A/B target/horizon/benchmark 분리. H.10/국채/ECOS 통계 vintage와 실제 intraday 시장 가격 구분, 발표 예정·실제 공개·수신·정정·사전 기대치 timestamp 별도. BEA 5/6 최초 관측값 수정, Q3 최초 발표 54일 지연, BOK date-only, 10/10 경계 검산. TE historical calendar는 사전 기대치의 timestamp 미증명(예제 0/3 적격). 국내 통관 조업일수·HS/기업 노출, 통화/헤지, 금리 정책/선물 충격 A/B 연결 별도. FRED/pyfredapi, PIT builder, ECOS/Cluefin, Claude Skill 후보는 독립 timestamp/완결성/권리 gate 후; 14 repo 63 파일. M2 A 노출/비교군과 B D4c 거래정책 공동 우선. 실제 수익성·가중치/인증/권리 미확정.
 
+[M1a 최초·수정 발표 사건 계약](../research/empirical-validation/AI_INVESTMENT_OFFICE_RELEASE_REVISION_EVENTS_R3B3CM1A_v0.1_20261228.md) — **사용자 확정 P0**: 최초/수정 발표를 동일 관측기간의 여러 독립 신규 공개 사건으로 보존한다. A는 그 당시 가용 빈티지로 전망/위험을 갱신, B는 각각의 실제 발표 시각·사전 기대 대비 충격/수정분과 시장 반응을 별도 평가한다. 사후 최종값 덮어쓰기 및 향후 수정치의 예측 입력 금지. 한 발표 묶음의 당월 최초치와 과거 기간 수정치는 별도 component, 동일 가격 반응은 중복 집계 금지. 기대 수정치 미확인 때 revision surprise NA (raw revision은 분리). M2/D4c/D5 필수 검증. 시장 반응/거래성과 미검증.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
