@@ -42,6 +42,7 @@
 | 2026-12-27 | [AI_INVESTMENT_OFFICE_CLAUDE_PRO_OPERATION_R1A_v0.1_20261227.md](ai-operation/AI_INVESTMENT_OFFICE_CLAUDE_PRO_OPERATION_R1A_v0.1_20261227.md) | R1-A — Claude Pro SDK/CLI 구독·bare와 API key 비용 반례·권한/한도 정책, 11 GitHub repo 질의·10 repo 67소스/8 issue, 기존 금융 워크스페이스·스킬·수집기 재사용 판단; 실제 로그인·호출 0, R1-B 승인 필요 |
 
 | 2026-12-27 | [AI_INVESTMENT_OFFICE_DATA_PIPELINE_REUSE_R1A2_v0.1_20261227.md](ai-operation/AI_INVESTMENT_OFFICE_DATA_PIPELINE_REUSE_R1A2_v0.1_20261227.md) | R1-A2 — PRISM/LangAlpha 고정 2 repo 60파일·7 issue, KIS 시세/뉴스/수급/DART·PIT 및 source lineage/correction/권한 반례; FMP 공식 Claude MCP·조건부 AI 권리·요금, 가상 산술 4건·인증 0 |
+| 2026-12-28 | [AI_INVESTMENT_OFFICE_SOCIAL_LEADS_REUSE_R1A3_v0.1_20261228.md](ai-operation/AI_INVESTMENT_OFFICE_SOCIAL_LEADS_REUSE_R1A3_v0.1_20261228.md) | R1-A3 — 영상 3단서, 공식 Claude 스킬/반복 검증/모의운용 6 repo 71파일 및 제3자 원장 701행/698행동 산술, exact trading-loop 미확인, 앱 모의, holdout/시점/갭 반례, 신규 전략 성과 미검증; [증거](ai-operation/R1A3_DISCOVERY_EVIDENCE_v0.1.json) |
 
 | 2026-12-27 | [AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C4_v0.1_20261227.md](empirical-validation/AI_INVESTMENT_OFFICE_PIT_PANEL_R3D3B2B2C4_v0.1_20261227.md) | C4 — KRX 2026-09-14 장후 제도 변경 전후 2/2→0/2, 30행 OHLCV 대조/종가 2/30·방향 7/27, 2025 사건 7/7, 거래대금 proxy 7,792/7,792, KXT/KRX skill·pykrx/stock_db 소스 26파일 감사; 인증 0·원시/권리/전체 PIT 미승격 |
 
