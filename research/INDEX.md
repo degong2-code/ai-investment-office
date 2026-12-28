@@ -93,6 +93,8 @@
 
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_PROBABILISTIC_MARKET_STRUCTURE_R3XR2_v0.1_20261228.md](investment-strategies/AI_INVESTMENT_OFFICE_PROBABILISTIC_MARKET_STRUCTURE_R3XR2_v0.1_20261228.md) | XR2 — 확률/위험 원칙·WFE 동일 10월 규모(19.73x)·미시구조/흐름·공식/대가/학술·2 repo 5파일, 실제 이전 집계 22정책의 새 순위 산술. [집계](investment-strategies/R3XR2_DECISION_OBSERVATIONS_v0.1.json)·[코드](investment-strategies/R3XR2_DECISION_DIAGNOSTICS_v0.1.mjs). 신규 OOS/실거래 없음. |
 
+| 2026-12-28 | [R3XR2A_CAGR_ACTION_ACCURACY_AUDIT_20261228.md](investment-strategies/R3XR2A_CAGR_ACTION_ACCURACY_AUDIT_20261228.md) | XR2A — 기존 실제 코드·집계 및 CAGR 재계산, 현금·노출 차이와 적중률 중시 해석 교정, 운영표준 §3.5. 신규 가격 replay 없음. |
+
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
 
