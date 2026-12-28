@@ -463,3 +463,6 @@ KIS period FID_ORG_ADJ_PRC=0 수정 설명; daily endpoint/legacy 상충 → end
 
 ## D4c-3B.1 복수 신호/청산 참고(2026-12-28)
 [보고서 및 pin](../empirical-validation/AI_INVESTMENT_OFFICE_MULTI_SIGNAL_POLICY_R3D4C3B_v0.1_20261228.md) / [관측과 데이터 blob](../empirical-validation/R3D4C3B_COMBINATION_OBSERVATIONS_v0.1.json). Freqtrade guard/trigger, vectorbt combination/stops(기존), freqtrade-strategies GPL3·Multi-Strategy-Trading Apache2·NostalgiaForInfinity GPL3(새 후보): D2 문서/부분 소스 감사, 지표 정의와 시장/종목 차이, 실운영/라이선스 미확증, 방법 참조만. 기존 archival GitHub mirror 데이터 24 blobs 실제 접근; 수정 OHLCV·재배포/PIT 미확증. 실시간/API 채택 변화 없음.
+
+## R3-D4S1 가격 구조·거래량 맥락 후보(2026-12-28)
+[원문/코드 감사](../empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_STRUCTURE_R3D4S1_v0.1_20261228.md) 및 [blob/관측 기록](../empirical-validation/R3D4S1_PRICE_STRUCTURE_OBSERVATIONS_v0.1.json). phuazz/vcp-screener D2 ZigZag/leg-depth/dry-up(license 미확증), mrhustlex/minervini-vcp-scanner 및 Trading-Masters-Strategies MIT D2(검출 취약/불가능 Darvas 조건), trendln MIT, smart-money-concepts MIT D2(후행 pivot 등), olaxbt/ai-market-maker AGPL3 D2 crypto phase evidence 참고. 재사용 후보가 아닌 조건부 설계/검증 참고. 원시 수급/가격별 거래량/체결·정규장 세션 및 실제 피벗/공개 시간 필수, KIS·Alpaca·현재 registry API 실응답/권리 승인 게이트 그대로. 기존 데이터 24 blob pin; 원본 스크린샷 미게시.
