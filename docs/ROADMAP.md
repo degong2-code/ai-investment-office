@@ -52,7 +52,7 @@
 | V1 | 확정 수용 게이트 통과 및 완성 판정 | 미확정 |
 | M | 유지보수·방법론 업데이트·기능 변경·회귀 테스트 | 이후 |
 
-**R3-D4S 가격구조 매매 심층축(사용자 교정):** [S1 사진·원전·실제 코드·제한 과거자료](../research/empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_STRUCTURE_R3D4S1_v0.1_20261228.md) 1차 완료. S2 causal pivot/지지저항·추세선·range/confirmation 및 S3 가격 위치·leg volume·effort-result·고저점/재시험 P0 공동: 실제 차트 우선 복원. S4 VCP/SEPA/Darvas/Weinstein/O'Neil 구조 entry-stop-target, S5 BB 추세·일목/MTF/profile/AVWAP. D4c-3B.2 역사 검증 게이트 후 정책별 replay, A/M2b 동급 독립 보존; 단순 기술지표와 기계적 결합은 대조. 
+**R3-D4S 가격구조 매매 심층축(사용자 교정):** [S1 사진·원전·실제 코드·제한 과거자료](../research/empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_STRUCTURE_R3D4S1_v0.1_20261228.md) 1차 완료. [S2 causal pivot/zone/추세선·역할 전환](../research/empirical-validation/AI_INVESTMENT_OFFICE_CAUSAL_PRICE_LEVELS_R3D4S2_v0.1_20261228.md) 제한 과거 실증 완료(실제 zone vs shifted 대조 우위 미관찰, 8 방식/76,800행/576 prefix). **S3 가격 위치·leg volume·effort-result·고저점/재시험 P0 다음**: 실제 차트 우선 복원. S4 VCP/SEPA/Darvas/Weinstein/O'Neil 구조 entry-stop-target, S5 BB 추세·일목/MTF/profile/AVWAP. D4c-3B.2 역사 검증 게이트 후 정책별 replay, A/M2b 동급 독립 보존; 단순 기술지표와 기계적 결합은 대조. 
 
 **D4c-3B.1 후속(2026-12-28):** [24개 개별주 다중 신호](../research/empirical-validation/AI_INVESTMENT_OFFICE_MULTI_SIGNAL_POLICY_R3D4C3B_v0.1_20261228.md) 제한 실제 대입, 576 정책·110,592 평가. 단일 지표 대조, 조합 필수/수치·청산 공동 연구. 다음 D4c-3B.2 전체 ledger 독립 rerun 및 raw/PIT/시장·기간 확대, risk/exposure matched, 기술 계열·수급/MTF의 증분·임계값 강건성, M2b 동일 우선. 기존 전체 게이트 유지.
 

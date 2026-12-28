@@ -87,6 +87,8 @@
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_MULTI_SIGNAL_POLICY_R3D4C3B_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_MULTI_SIGNAL_POLICY_R3D4C3B_v0.1_20261228.md) | D4c-3B.1 — 24 개별주·576 조합/청산·110,592 제한 평가, RVOL의 조건부 증분 및 노출 차이. [원천/관측 일부](empirical-validation/R3D4C3B_COMBINATION_OBSERVATIONS_v0.1.json), full ledger/실행 코드 미보존; 독립 재현 P0. |
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_PRICE_VOLUME_STRUCTURE_R3D4S1_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_STRUCTURE_R3D4S1_v0.1_20261228.md) | R3-D4S1 — 27장 사진 4묶음·VCP/실패·BB 추세·고저점/일목 구조. 26/31 source, 24 개별주·21,596 중첩 event rows 및 1,384 BB trade; [집계](empirical-validation/R3D4S1_PRICE_STRUCTURE_OBSERVATIONS_v0.1.json)·[방법](empirical-validation/R3D4S1_PRICE_STRUCTURE_PILOT_v0.1.mjs). S2/S3 우선; OOS/실거래 미검증. |
 
+| 2026-12-28 | [AI_INVESTMENT_OFFICE_CAUSAL_PRICE_LEVELS_R3D4S2_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_CAUSAL_PRICE_LEVELS_R3D4S2_v0.1_20261228.md) | S2 — 24 원본 blob SHA/76,800행/173,139 중첩 사건/576 prefix, F5 74.83% vs shifted 76.01%, 폭·재접촉 반례, confirmation/role 전환, 31/36 공개 소스. [집계](empirical-validation/R3D4S2_CAUSAL_PRICE_LEVELS_OBSERVATIONS_v0.1.json)·[실행 방법](empirical-validation/R3D4S2_CAUSAL_PRICE_LEVELS_METHOD_v0.1.mjs); 실제 성과/OOS 미확증; S3 다음. |
+
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
 
