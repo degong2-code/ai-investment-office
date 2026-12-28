@@ -218,6 +218,8 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [R3-B3c/M2 기업별 매크로 노출 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_ISSUER_MACRO_EXPOSURE_R3B3CM2_v0.1_20261228.md): A 구조/기업별 시변 노출·관리자 disclosure/scenario와 B 시장 가격 beta/실제 거래 알파를 분리. 6사 2026Q3 공식 원문: 삼성 잠정/상세(영업익 표시 동일, 부문·환율 정보 신규, B 보도 가격 차이/충돌), DX/DS·내부거래 매출 합 +16.2tn, 현대차 실적/연간 가이던스 방향 차이, KB NIM 재가격 및 전사/은행/대손, Exxon bridge 1m/0 residual, Delta spot vs realized +13pp 차이, JPM ±100/200bp EAR 시변/비선형. SEC original filing/axis vs companyfacts, 2024 BOK IO 공개 2026-09-21, BEA/HS concordance; I/O prior/transposed price solve. 10 repo 45파일, 52 web; 실제 API/가격/경제 성과·가중치 미확정. D4c-1 B 정책 우선 및 M2b 노출/시장 반응 실증 동급 후속. M1a 이벤트 분리 필수.
 
+[D4c-1 실제 거래정책](../research/empirical-validation/AI_INVESTMENT_OFFICE_TRADE_POLICY_R3D4C1_v0.1_20261228.md) — B 상태별 feasible action(관망/신규진입/보유/감축/청산/재진입)과 거래가격·시각·실행/위험/비용 별도. A-only/B-only/A+B 및 고정 entry/exit ablation. 승률·손익비·순기대·하방·불확실성, 장벽 순서 미확정/갭·체결·부분청산·OCO·종가 신호 시차 P0. 최초/수정 발표 별도 유지. 13/13 합성 산술, 15 repo 71/78 files. KIS 공개 전략 DSL/LEAN 연동 우선 참고 후보이되 generator 일봉 종가 SL(장중 stop 아님), 3 tick bands 현행 KRX 표 불일치, 수정주가/시점/fee·latest image/권리 검증 필요. 경제성과 미검증, 실제 승인·정책 수치 미확정. D4c-2/M2b 공동 후속.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan

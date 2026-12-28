@@ -408,3 +408,26 @@
 | OSS-99 | [bashtage/linearmodels](https://github.com/bashtage/linearmodels/tree/fce0e34a202d76ad61269b407d9c8507be2d8b58) | D2 BSD-style panel and clustered inference, time/identification. |
 | OSS-100 | [cyanheads/secedgar-mcp-server](https://github.com/cyanheads/secedgar-mcp-server/tree/9b6369bbafec0b1579bfd89499fc1e1c7ae52c14) | D2 Apache2 filing facts MCP with grouping/pagination. |
 | OSS-101 | [inferentica/business-kpi-extractor](https://github.com/inferentica/business-kpi-extractor/tree/5cb53d8fd98229b26a61f83810eb32a71127aef5) | D2 limited KPI checks, license unresolved, external DeepSeek, design only. |
+
+## D4c-1 거래정책·실행 기술 감사 (2026-12-28)
+[회차](../empirical-validation/AI_INVESTMENT_OFFICE_TRADE_POLICY_R3D4C1_v0.1_20261228.md) · [파일/버전/질의/합성 결과](../empirical-validation/R3D4C1_POLICY_DIAGNOSTICS_v0.1.json). 기존 registry ID 중복이 아닌 이번 용도별 cross-reference. 코드·권리·시장 rule/actual feed/실행/경제성과 gate 유지.
+
+| ID | 원천/구현 | 이번 발견 및 이용 판단 |
+| --- | --- | --- |
+| EXEC-01 | [KIS 공식 REST/WS](https://apiportal.koreainvestment.com/apiservice), [전략 빌더](https://apiportal.koreainvestment.com/toolkit-strategy), [pinned 코드](https://github.com/koreainvestment/open-trading-api/tree/f098dc73cd418042d74f3c09c8dc6b80ee50f6a0) | D2 .kis.yaml/DSL/LEAN, daily adjusted J/WS tick quote·fills; 일봉 종가 stop/entry reference, 3 tick band 불일치와 latest image, license path 실패. 재사용 조건부; 실제 인증/권리/주문 미실시. |
+| EXEC-02 | [KRX 호가단위](https://regulation.krx.co.kr/contents/RGL/03/03010100/RGL03010100T3.jsp), [단일가 배분](https://regulation.krx.co.kr/contents/RGL/03/03010202/RGL03010202.jsp) | 공식 rule 발췌, 2k/5k/20k/50k/200k/500k bands; 단일가 상/하한 예외. 기간·자산별 rule version 및 정규/시간외 분리 필요. |
+| EXEC-03 | [SEC stop](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-15), [Alpaca orders](https://docs.alpaca.markets/us/docs/orders-at-alpaca) | D1 gap, limit nonfill, bracket activate full fill, OCO race/partial sibling. 미국 규칙, 한국/다른 broker 확인 필요. |
+| EXEC-04 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean/tree/b8e3449b351389bdec58cd12b4c8995c02cef98e) | D2 Apache2 stop gap/quote/slippage, independent event candidate |
+| EXEC-05 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade/tree/f4941aaaa996008e721d07fa2319a82e1a92ee60) | D2 GPL3 crypto bar/exit assumptions; policy reference |
+| EXEC-06 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt/tree/10651f528223db7f843ffeb3040730846972d0c7) | D2 Apache2+Commons Clause portfolio stop/one-order, batch screening |
+| EXEC-07 | [kernc/backtesting.py](https://github.com/kernc/backtesting.py/tree/ca2e2611621e472542ba90f7243a1fa06a7d7108) | D2 AGPL3 next-open/contingent ambiguity, small cross-check |
+| EXEC-08 | [mementum/backtrader](https://github.com/mementum/backtrader/tree/b853d7c90b6721476eb5a5ea3135224e33db1f14) | D2 GPL3 gap/next open/filler, cross-check |
+| EXEC-09 | [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader/tree/837e7261b05f3161ab2bf9a5f2080ce219a42c2d) | D1/D2 LGPL3 bar/config heuristic; matching path fail |
+| EXEC-10 | [edtechre/pybroker](https://github.com/edtechre/pybroker/tree/5bc95932303aaf2df8303ddcdcf1c522b7a39744) | D2 Apache2+Commons Clause stops/portfolio |
+| EXEC-11 | [mchiuminatto/triple_barrier](https://github.com/mchiuminatto/triple_barrier/tree/2fc5f70abb3bd9b0910d14a35f3238cfe5e718e0) | D2 MIT first price/time barrier; ties |
+| EXEC-12 | [baobach/mlfinpy](https://github.com/baobach/mlfinpy/tree/ab46f6447599d6d713578a9de5b825e5079e0a9f) | D2 MIT close paths labeling, not fill |
+| EXEC-13 | [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest/tree/5f3ec40b2afb764e0fea112f941ed85523ef4e88) | D2 MIT queue/partial replay, no impact |
+| EXEC-14 | [marketcalls/vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills/tree/91b26b9e5e9d0be12132ebac39bc93d04fa32f6b) | D2 Claude Skill/shift examples, license unresolved |
+| EXEC-15 | [charlieyanhx/exitkit](https://github.com/charlieyanhx/exitkit/tree/f265f773d185c812854c48f179f8df2b8fc8a2aa) | D2 MIT percentage/trailing exit |
+| EXEC-16 | [yuyongkim/probably-alpha](https://github.com/yuyongkim/probably-alpha/tree/e6501b38e2a82e21677013471f6e117921d1bbfb) | D1 README code/license unresolved |
+| EXEC-17 | [val1813/whichfirst](https://github.com/val1813/whichfirst/tree/6cdcd973783c3fe69044f74d06e9ac48e8c745c2) | D1 MIT ambiguity set; code search fail |
