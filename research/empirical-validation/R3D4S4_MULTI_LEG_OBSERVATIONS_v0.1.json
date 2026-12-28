@@ -1,0 +1,3634 @@
+{
+  "id": "R3-D4S4",
+  "date_kst": "2026-12-28",
+  "preregistration_commit": "9a071f4e4f33bd13f8d27c9bc159cc911ac8130c",
+  "summary": {
+    "rows": 194987,
+    "sourceRows": 195111,
+    "tickersWithEligible": 62,
+    "totalSegments": 194,
+    "segmentsEvaluated": 122,
+    "evalDays": 2985,
+    "opportunities": 2932,
+    "retStatus": {
+      "signal": 1797,
+      "invalidated": 679,
+      "no_retest": 384,
+      "censored": 72
+    },
+    "prefixes": 244,
+    "fixtures": 5,
+    "policies": 11,
+    "variants": 9,
+    "replays": 594,
+    "tradeEventRowsAcrossRepeatedPolicies": 115713,
+    "preregistered_replays": 462,
+    "exploratory_replays": 132,
+    "primary_rerun_equal": true,
+    "separate_old_new_tickers": 62
+  },
+  "manifest": [
+    {
+      "s": "AAPL",
+      "path": "Stocks/aapl.us.txt",
+      "sha": "26ccd86e42188ef7cb66c294486aa22b73a8c410",
+      "expected": "26ccd86e42188ef7cb66c294486aa22b73a8c410",
+      "sourceRows": 8364,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "MSFT",
+      "path": "Stocks/msft.us.txt",
+      "sha": "394efa0e43af2ff7581bb42f5db714ef0b4d1ccb",
+      "expected": "394efa0e43af2ff7581bb42f5db714ef0b4d1ccb",
+      "sourceRows": 7983,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "IBM",
+      "path": "Stocks/ibm.us.txt",
+      "sha": "e0530eaf3cb338739b4de37b08ad7de3edeae929",
+      "expected": "e0530eaf3cb338739b4de37b08ad7de3edeae929",
+      "sourceRows": 14059,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "JPM",
+      "path": "Stocks/jpm.us.txt",
+      "sha": "0087c5a2248b4fc4ec55bffcab7c78e67bffcc8b",
+      "expected": "0087c5a2248b4fc4ec55bffcab7c78e67bffcc8b",
+      "sourceRows": 12074,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "BAC",
+      "path": "Stocks/bac.us.txt",
+      "sha": "6a341dfba37717274655f46abb75d6bac49726f0",
+      "expected": "6a341dfba37717274655f46abb75d6bac49726f0",
+      "sourceRows": 7929,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "XOM",
+      "path": "Stocks/xom.us.txt",
+      "sha": "46647fb0b14bbdcbfa0ab3d238979e4429e4b54d",
+      "expected": "46647fb0b14bbdcbfa0ab3d238979e4429e4b54d",
+      "sourceRows": 12074,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "CVX",
+      "path": "Stocks/cvx.us.txt",
+      "sha": "dde843bc38f41c1d261eb2d3bb563ebdd61770f7",
+      "expected": "dde843bc38f41c1d261eb2d3bb563ebdd61770f7",
+      "sourceRows": 12073,
+      "rows": 3201,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 1,
+      "knownExcluded": 1
+    },
+    {
+      "s": "WMT",
+      "path": "Stocks/wmt.us.txt",
+      "sha": "521337da65b7e2e223e191edc2e27670c5ca6d67",
+      "expected": "521337da65b7e2e223e191edc2e27670c5ca6d67",
+      "sourceRows": 11443,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "KO",
+      "path": "Stocks/ko.us.txt",
+      "sha": "62710551f4f774cb32e762a9602e7d0e7795ec21",
+      "expected": "62710551f4f774cb32e762a9602e7d0e7795ec21",
+      "sourceRows": 12075,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "PFE",
+      "path": "Stocks/pfe.us.txt",
+      "sha": "e5a473f40122ba19126bb0df90f1aafb183da79c",
+      "expected": "e5a473f40122ba19126bb0df90f1aafb183da79c",
+      "sourceRows": 9042,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "JNJ",
+      "path": "Stocks/jnj.us.txt",
+      "sha": "381cd3ca464b6095b3edcc508cb57bcbdc8f0c86",
+      "expected": "381cd3ca464b6095b3edcc508cb57bcbdc8f0c86",
+      "sourceRows": 12074,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "GE",
+      "path": "Stocks/ge.us.txt",
+      "sha": "261cc113052de98ed8f284ed4f27ee6b0a071586",
+      "expected": "261cc113052de98ed8f284ed4f27ee6b0a071586",
+      "sourceRows": 14058,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "PG",
+      "path": "Stocks/pg.us.txt",
+      "sha": "a02b32cdb3dd535e5f19bce41b50464a13f80d4f",
+      "expected": "a02b32cdb3dd535e5f19bce41b50464a13f80d4f",
+      "sourceRows": 12075,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "CAT",
+      "path": "Stocks/cat.us.txt",
+      "sha": "7b10674b089d0465baaeecd0dc69aabd713ad4e8",
+      "expected": "7b10674b089d0465baaeecd0dc69aabd713ad4e8",
+      "sourceRows": 12075,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "DIS",
+      "path": "Stocks/dis.us.txt",
+      "sha": "de182b5503aa54370718146de8581ac8d72e8933",
+      "expected": "de182b5503aa54370718146de8581ac8d72e8933",
+      "sourceRows": 12072,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "MCD",
+      "path": "Stocks/mcd.us.txt",
+      "sha": "c267811952dc618cf23b49f5e6e7a9b87c405465",
+      "expected": "c267811952dc618cf23b49f5e6e7a9b87c405465",
+      "sourceRows": 12075,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "HD",
+      "path": "Stocks/hd.us.txt",
+      "sha": "282243ee36e2801d6c8063531f79c9168199b21f",
+      "expected": "282243ee36e2801d6c8063531f79c9168199b21f",
+      "sourceRows": 9114,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "INTC",
+      "path": "Stocks/intc.us.txt",
+      "sha": "6436328258cf3033c947118b98c225ea15e3e22b",
+      "expected": "6436328258cf3033c947118b98c225ea15e3e22b",
+      "sourceRows": 11556,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "CSCO",
+      "path": "Stocks/csco.us.txt",
+      "sha": "858fcd61eb736390732b8482a90916b84e981254",
+      "expected": "858fcd61eb736390732b8482a90916b84e981254",
+      "sourceRows": 6964,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "MRK",
+      "path": "Stocks/mrk.us.txt",
+      "sha": "ba6ebcb5f11dc1e015fb1f21996349472af7eeb6",
+      "expected": "ba6ebcb5f11dc1e015fb1f21996349472af7eeb6",
+      "sourceRows": 12075,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "WFC",
+      "path": "Stocks/wfc.us.txt",
+      "sha": "8f262b5c56a89a664e8c77f288ef439369171116",
+      "expected": "8f262b5c56a89a664e8c77f288ef439369171116",
+      "sourceRows": 8323,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "UNH",
+      "path": "Stocks/unh.us.txt",
+      "sha": "0047222830ee3ba729d285932c07f3600c24743e",
+      "expected": "0047222830ee3ba729d285932c07f3600c24743e",
+      "sourceRows": 6964,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "BA",
+      "path": "Stocks/ba.us.txt",
+      "sha": "137f66d0e2f615d6fb96352367b2cb03b7f25cdf",
+      "expected": "137f66d0e2f615d6fb96352367b2cb03b7f25cdf",
+      "sourceRows": 12074,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "UPS",
+      "path": "Stocks/ups.us.txt",
+      "sha": "e090024c14fabfc9f56f5d5d27848df1325469cb",
+      "expected": "e090024c14fabfc9f56f5d5d27848df1325469cb",
+      "sourceRows": 4527,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "F",
+      "path": "Stocks/f.us.txt",
+      "sha": "a09dafbbf61fe1a3ef739deb61e7d8fbada47346",
+      "expected": "a09dafbbf61fe1a3ef739deb61e7d8fbada47346",
+      "sourceRows": 10305,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "GM",
+      "path": "Stocks/gm.us.txt",
+      "sha": "0668232043f105712379dd8caa496b47dc531175",
+      "expected": "0668232043f105712379dd8caa496b47dc531175",
+      "sourceRows": 1759,
+      "rows": 1759,
+      "first": "2010-11-17",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 1757,
+      "segments": 2,
+      "eligibleSegments": 1,
+      "invalid": 1,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 1
+    },
+    {
+      "s": "T",
+      "path": "Stocks/t.us.txt",
+      "sha": "73e97f764e1fffa88a04e226f16b97bc2d98dc8f",
+      "expected": "73e97f764e1fffa88a04e226f16b97bc2d98dc8f",
+      "sourceRows": 8401,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "VZ",
+      "path": "Stocks/vz.us.txt",
+      "sha": "ef597f55273fef9814a28a703423b7d7dc63f161",
+      "expected": "ef597f55273fef9814a28a703423b7d7dc63f161",
+      "sourceRows": 8564,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "TGT",
+      "path": "Stocks/tgt.us.txt",
+      "sha": "f05268d44c05736227901cd767d07e4df467dde9",
+      "expected": "f05268d44c05736227901cd767d07e4df467dde9",
+      "sourceRows": 8726,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "COST",
+      "path": "Stocks/cost.us.txt",
+      "sha": "b03e2d4a70ab5eb8d09445b2b375c905f433c539",
+      "expected": "b03e2d4a70ab5eb8d09445b2b375c905f433c539",
+      "sourceRows": 7903,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "LOW",
+      "path": "Stocks/low.us.txt",
+      "sha": "8f9a5042322004161d4c2cadfd9b92c5f140abc2",
+      "expected": "8f9a5042322004161d4c2cadfd9b92c5f140abc2",
+      "sourceRows": 8158,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "NKE",
+      "path": "Stocks/nke.us.txt",
+      "sha": "5626ed3548383fafcdba371074c4fb547f9ed5a3",
+      "expected": "5626ed3548383fafcdba371074c4fb547f9ed5a3",
+      "sourceRows": 7620,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "HON",
+      "path": "Stocks/hon.us.txt",
+      "sha": "d8b6534f08ab293782a5775d594f852eb28d2b30",
+      "expected": "d8b6534f08ab293782a5775d594f852eb28d2b30",
+      "sourceRows": 12072,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "MMM",
+      "path": "Stocks/mmm.us.txt",
+      "sha": "112fbbd590754b84d257ea47fab56e0989364c12",
+      "expected": "112fbbd590754b84d257ea47fab56e0989364c12",
+      "sourceRows": 12075,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "UTX",
+      "path": "Stocks/utx.us.txt",
+      "sha": "834db055a573870f75a2cdf0d51c53935e9536dc",
+      "expected": "834db055a573870f75a2cdf0d51c53935e9536dc",
+      "sourceRows": 12072,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "DD",
+      "path": "Stocks/dd.us.txt",
+      "sha": "dbeb9ca9c55b7f8d63017df3dcef03e8c1e8087d",
+      "expected": "dbeb9ca9c55b7f8d63017df3dcef03e8c1e8087d",
+      "sourceRows": 14,
+      "rows": 14,
+      "first": "2017-10-11",
+      "last": "2017-11-09",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 14,
+      "segments": 4,
+      "eligibleSegments": 0,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 3,
+      "knownExcluded": 0
+    },
+    {
+      "s": "DOW",
+      "path": "Stocks/dow.us.txt",
+      "error": "path_missing"
+    },
+    {
+      "s": "AMGN",
+      "path": "Stocks/amgn.us.txt",
+      "sha": "43719969f79a830c099f5570051a76c39720dd46",
+      "expected": "43719969f79a830c099f5570051a76c39720dd46",
+      "sourceRows": 8364,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "GILD",
+      "path": "Stocks/gild.us.txt",
+      "sha": "b0649679c271e69c9fb7e63021c9335980ac6df9",
+      "expected": "b0649679c271e69c9fb7e63021c9335980ac6df9",
+      "sourceRows": 6496,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "BIIB",
+      "path": "Stocks/biib.us.txt",
+      "sha": "0038c3e9b29d5d7521dc63c97c76b70c016a1be0",
+      "expected": "0038c3e9b29d5d7521dc63c97c76b70c016a1be0",
+      "sourceRows": 6586,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "LLY",
+      "path": "Stocks/lly.us.txt",
+      "sha": "a37227063be9a8c964f2b4cc36bf0c65e44c65c9",
+      "expected": "a37227063be9a8c964f2b4cc36bf0c65e44c65c9",
+      "sourceRows": 9044,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "BMY",
+      "path": "Stocks/bmy.us.txt",
+      "sha": "fb0c70c1017b3f36424216e66d0fb2e4eccdd9b7",
+      "expected": "fb0c70c1017b3f36424216e66d0fb2e4eccdd9b7",
+      "sourceRows": 10307,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "ABBV",
+      "path": "Stocks/abbv.us.txt",
+      "sha": "34bbca3433ab7972ac317e6df1874d0695241385",
+      "expected": "34bbca3433ab7972ac317e6df1874d0695241385",
+      "sourceRows": 1224,
+      "rows": 1224,
+      "first": "2013-01-04",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 1224,
+      "segments": 1,
+      "eligibleSegments": 1,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 0
+    },
+    {
+      "s": "ORCL",
+      "path": "Stocks/orcl.us.txt",
+      "sha": "6ad0812934e19a40ba859c276f77d5f81b96d409",
+      "expected": "6ad0812934e19a40ba859c276f77d5f81b96d409",
+      "sourceRows": 7486,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "AMD",
+      "path": "Stocks/amd.us.txt",
+      "sha": "5e25c0c484ab20fd123cf60eab3f102f3ed29d76",
+      "expected": "5e25c0c484ab20fd123cf60eab3f102f3ed29d76",
+      "sourceRows": 8737,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "QCOM",
+      "path": "Stocks/qcom.us.txt",
+      "sha": "f5a95aa4114c9b1ed6c82bbfad34805ff86db4ab",
+      "expected": "f5a95aa4114c9b1ed6c82bbfad34805ff86db4ab",
+      "sourceRows": 6527,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "TXN",
+      "path": "Stocks/txn.us.txt",
+      "sha": "01a086083014db9d2cdefb0a9ad3778a56c0abd7",
+      "expected": "01a086083014db9d2cdefb0a9ad3778a56c0abd7",
+      "sourceRows": 9041,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "AMZN",
+      "path": "Stocks/amzn.us.txt",
+      "sha": "0cd4862c31e3e03479b909ed625e8f818dcdb9ba",
+      "expected": "0cd4862c31e3e03479b909ed625e8f818dcdb9ba",
+      "sourceRows": 5153,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "GOOGL",
+      "path": "Stocks/googl.us.txt",
+      "sha": "c8d933f52b22d00dd0222d7fc0676ee08024dee7",
+      "expected": "c8d933f52b22d00dd0222d7fc0676ee08024dee7",
+      "sourceRows": 3333,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3199,
+      "segments": 4,
+      "eligibleSegments": 2,
+      "invalid": 1,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "NFLX",
+      "path": "Stocks/nflx.us.txt",
+      "sha": "919131ac153d48e5c7cfaf53bd4839ea86851663",
+      "expected": "919131ac153d48e5c7cfaf53bd4839ea86851663",
+      "sourceRows": 3201,
+      "rows": 3201,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3199,
+      "segments": 4,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 1,
+      "knownExcluded": 2
+    },
+    {
+      "s": "GS",
+      "path": "Stocks/gs.us.txt",
+      "sha": "524dfa4f048b2e1b34cf6745d9db1d095ebbce4f",
+      "expected": "524dfa4f048b2e1b34cf6745d9db1d095ebbce4f",
+      "sourceRows": 4661,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "C",
+      "path": "Stocks/c.us.txt",
+      "sha": "1eb05de332e75bf44a046543820915b854687380",
+      "expected": "1eb05de332e75bf44a046543820915b854687380",
+      "sourceRows": 12074,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3197,
+      "segments": 5,
+      "eligibleSegments": 2,
+      "invalid": 3,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "MS",
+      "path": "Stocks/ms.us.txt",
+      "sha": "5c58f0cd2d3acbb43f0682238e93c707e632a393",
+      "expected": "5c58f0cd2d3acbb43f0682238e93c707e632a393",
+      "sourceRows": 3201,
+      "rows": 3201,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3199,
+      "segments": 4,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 1,
+      "knownExcluded": 2
+    },
+    {
+      "s": "USB",
+      "path": "Stocks/usb.us.txt",
+      "sha": "83e1aad11d26458324c79aa04bf82435a9b47fa0",
+      "expected": "83e1aad11d26458324c79aa04bf82435a9b47fa0",
+      "sourceRows": 7561,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "SLB",
+      "path": "Stocks/slb.us.txt",
+      "sha": "52950fc4852b6b36165938d48a30b3ef6f8ab4e8",
+      "expected": "52950fc4852b6b36165938d48a30b3ef6f8ab4e8",
+      "sourceRows": 9045,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "COP",
+      "path": "Stocks/cop.us.txt",
+      "sha": "69bb21694b334d69a309cb5cf4d5e1603c950ae2",
+      "expected": "69bb21694b334d69a309cb5cf4d5e1603c950ae2",
+      "sourceRows": 9041,
+      "rows": 3201,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 1,
+      "knownExcluded": 1
+    },
+    {
+      "s": "HAL",
+      "path": "Stocks/hal.us.txt",
+      "sha": "0188c70b724e8df15d985bd5f1b2a72b121c5ff0",
+      "expected": "0188c70b724e8df15d985bd5f1b2a72b121c5ff0",
+      "sourceRows": 9043,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "OXY",
+      "path": "Stocks/oxy.us.txt",
+      "sha": "771c1ea3bd5a7342d4431dfddbff831a5a39e3c6",
+      "expected": "771c1ea3bd5a7342d4431dfddbff831a5a39e3c6",
+      "sourceRows": 9045,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "FCX",
+      "path": "Stocks/fcx.us.txt",
+      "sha": "b29bf046e5e7edb3c60f5490bfb3fdb08740cc21",
+      "expected": "b29bf046e5e7edb3c60f5490bfb3fdb08740cc21",
+      "sourceRows": 5627,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "AA",
+      "path": "Stocks/aa.us.txt",
+      "sha": "7237b8342407fde69271c51aa8d6f3270af04278",
+      "expected": "7237b8342407fde69271c51aa8d6f3270af04278",
+      "sourceRows": 12074,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "X",
+      "path": "Stocks/x.us.txt",
+      "sha": "383ea793d7776c0a577e03481180cdf80bc777eb",
+      "expected": "383ea793d7776c0a577e03481180cdf80bc777eb",
+      "sourceRows": 6697,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "SHLD",
+      "path": "Stocks/shld.us.txt",
+      "sha": "ff64ef664432317aea2ce76b8451fdd3dc78d1f4",
+      "expected": "ff64ef664432317aea2ce76b8451fdd3dc78d1f4",
+      "sourceRows": 3201,
+      "rows": 3201,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3199,
+      "segments": 4,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 1,
+      "knownExcluded": 2
+    },
+    {
+      "s": "JCP",
+      "path": "Stocks/jcp.us.txt",
+      "sha": "f4cf6683ef0fe4db5bd9bc167738ccc64d0576c3",
+      "expected": "f4cf6683ef0fe4db5bd9bc167738ccc64d0576c3",
+      "sourceRows": 9042,
+      "rows": 3202,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3200,
+      "segments": 3,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 0,
+      "knownExcluded": 2
+    },
+    {
+      "s": "CHK",
+      "path": "Stocks/chk.us.txt",
+      "sha": "a2d63a687dac6ba073d0e95754393ffee0506304",
+      "expected": "a2d63a687dac6ba073d0e95754393ffee0506304",
+      "sourceRows": 3201,
+      "rows": 3201,
+      "first": "2005-02-25",
+      "last": "2017-11-10",
+      "header": "Date,Open,High,Low,Close,Volume,OpenInt",
+      "validRows": 3199,
+      "segments": 4,
+      "eligibleSegments": 2,
+      "invalid": 0,
+      "offCalendar": 0,
+      "gaps": 1,
+      "knownExcluded": 2
+    }
+  ],
+  "source": {
+    "repo": "masaok/kaggle-boris-huge-stock-market-dataset",
+    "pin": "3397c3fddd868ddf3d6539c302771dba2ccc788d",
+    "license_declaration": "Kaggle publisher CC0; source lineage independently unverified; no raw redistribution",
+    "start": "2005-02-25",
+    "evaluation_start": "2006-01-03",
+    "end": "2017-11-10"
+  },
+  "comparisons": [
+    {
+      "group": "old",
+      "parent": "P_strong",
+      "child": "P_strong_trend",
+      "yesOpp": 481,
+      "noOpp": 371,
+      "yes": {
+        "n": 388,
+        "wins": 203,
+        "losses": 185,
+        "win_pct": 52.319588,
+        "mean_net_pct": 0.144613,
+        "mean_win_pct": 2.819285,
+        "mean_loss_pct": 2.790298,
+        "payoff": 1.010389,
+        "mean_R": 0.035684,
+        "mean_hold": 8.716495,
+        "exits": {
+          "time": 271,
+          "stop": 79,
+          "target": 38
+        },
+        "gapStops": 17,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 301,
+        "wins": 166,
+        "losses": 135,
+        "win_pct": 55.149502,
+        "mean_net_pct": 0.33965,
+        "mean_win_pct": 3.597308,
+        "mean_loss_pct": 3.666064,
+        "payoff": 0.981245,
+        "mean_R": 0.021073,
+        "mean_hold": 9.142857,
+        "exits": {
+          "stop": 52,
+          "time": 233,
+          "target": 16
+        },
+        "gapStops": 5,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -2.829914,
+      "net_delta_pp": -0.195037
+    },
+    {
+      "group": "old",
+      "parent": "P_strong",
+      "child": "P_strong_VCP2",
+      "yesOpp": 341,
+      "noOpp": 511,
+      "yes": {
+        "n": 311,
+        "wins": 167,
+        "losses": 144,
+        "win_pct": 53.697749,
+        "mean_net_pct": 0.404392,
+        "mean_win_pct": 3.282943,
+        "mean_loss_pct": 2.933927,
+        "payoff": 1.118959,
+        "mean_R": 0.069193,
+        "mean_hold": 8.893891,
+        "exits": {
+          "stop": 58,
+          "time": 228,
+          "target": 25
+        },
+        "gapStops": 10,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 378,
+        "wins": 202,
+        "losses": 176,
+        "win_pct": 53.439153,
+        "mean_net_pct": 0.086186,
+        "mean_win_pct": 3.07533,
+        "mean_loss_pct": 3.344536,
+        "payoff": 0.919509,
+        "mean_R": -0.00352,
+        "mean_hold": 8.910053,
+        "exits": {
+          "time": 276,
+          "stop": 73,
+          "target": 29
+        },
+        "gapStops": 12,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 0.258596,
+      "net_delta_pp": 0.318206
+    },
+    {
+      "group": "old",
+      "parent": "P_strong_VCP2",
+      "child": "P_strong_VCP2_dry",
+      "yesOpp": 136,
+      "noOpp": 205,
+      "yes": {
+        "n": 125,
+        "wins": 73,
+        "losses": 52,
+        "win_pct": 58.4,
+        "mean_net_pct": 0.405186,
+        "mean_win_pct": 3.039457,
+        "mean_loss_pct": 3.292925,
+        "payoff": 0.923026,
+        "mean_R": 0.10477,
+        "mean_hold": 8.648,
+        "exits": {
+          "stop": 27,
+          "time": 85,
+          "target": 13
+        },
+        "gapStops": 7,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 186,
+        "wins": 94,
+        "losses": 92,
+        "win_pct": 50.537634,
+        "mean_net_pct": 0.403859,
+        "mean_win_pct": 3.472033,
+        "mean_loss_pct": 2.731014,
+        "payoff": 1.271335,
+        "mean_R": 0.045284,
+        "mean_hold": 9.05914,
+        "exits": {
+          "time": 143,
+          "target": 12,
+          "stop": 31
+        },
+        "gapStops": 3,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 7.862366,
+      "net_delta_pp": 0.001327
+    },
+    {
+      "group": "old",
+      "parent": "P_strong_VCP2_dry",
+      "child": "P_strong_VCP2_dry_trend",
+      "yesOpp": 72,
+      "noOpp": 64,
+      "yes": {
+        "n": 63,
+        "wins": 39,
+        "losses": 24,
+        "win_pct": 61.904762,
+        "mean_net_pct": 0.881408,
+        "mean_win_pct": 3.427562,
+        "mean_loss_pct": 3.256093,
+        "payoff": 1.052661,
+        "mean_R": 0.196646,
+        "mean_hold": 8.174603,
+        "exits": {
+          "time": 37,
+          "stop": 15,
+          "target": 11
+        },
+        "gapStops": 5,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 62,
+        "wins": 34,
+        "losses": 28,
+        "win_pct": 54.83871,
+        "mean_net_pct": -0.078716,
+        "mean_win_pct": 2.594278,
+        "mean_loss_pct": 3.324495,
+        "payoff": 0.780353,
+        "mean_R": 0.011412,
+        "mean_hold": 9.129032,
+        "exits": {
+          "stop": 12,
+          "time": 48,
+          "target": 2
+        },
+        "gapStops": 2,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 7.066052,
+      "net_delta_pp": 0.960124
+    },
+    {
+      "group": "old",
+      "parent": "P_strong_VCP2",
+      "child": "P_strong_VCP3",
+      "yesOpp": 55,
+      "noOpp": 286,
+      "yes": {
+        "n": 51,
+        "wins": 26,
+        "losses": 25,
+        "win_pct": 50.980392,
+        "mean_net_pct": 0.790972,
+        "mean_win_pct": 4.235653,
+        "mean_loss_pct": 2.791496,
+        "payoff": 1.517342,
+        "mean_R": 0.142535,
+        "mean_hold": 8.941176,
+        "exits": {
+          "stop": 10,
+          "target": 4,
+          "time": 37
+        },
+        "gapStops": 1,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 260,
+        "wins": 141,
+        "losses": 119,
+        "win_pct": 54.230769,
+        "mean_net_pct": 0.328563,
+        "mean_win_pct": 3.107266,
+        "mean_loss_pct": 2.963849,
+        "payoff": 1.048389,
+        "mean_R": 0.054807,
+        "mean_hold": 8.884615,
+        "exits": {
+          "time": 191,
+          "target": 21,
+          "stop": 48
+        },
+        "gapStops": 9,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -3.250377,
+      "net_delta_pp": 0.462409
+    },
+    {
+      "group": "old",
+      "parent": "P_strong",
+      "child": "P_strong_low",
+      "yesOpp": 139,
+      "noOpp": 713,
+      "yes": {
+        "n": 120,
+        "wins": 65,
+        "losses": 55,
+        "win_pct": 54.166667,
+        "mean_net_pct": 0.139643,
+        "mean_win_pct": 3.191682,
+        "mean_loss_pct": 3.467313,
+        "payoff": 0.920506,
+        "mean_R": 0.039034,
+        "mean_hold": 8.85,
+        "exits": {
+          "stop": 28,
+          "time": 83,
+          "target": 9
+        },
+        "gapStops": 5,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 569,
+        "wins": 304,
+        "losses": 265,
+        "win_pct": 53.427065,
+        "mean_net_pct": 0.248835,
+        "mean_win_pct": 3.164502,
+        "mean_loss_pct": 3.09593,
+        "payoff": 1.022149,
+        "mean_R": 0.027248,
+        "mean_hold": 8.913884,
+        "exits": {
+          "time": 421,
+          "stop": 103,
+          "target": 45
+        },
+        "gapStops": 17,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 0.739602,
+      "net_delta_pp": -0.109192
+    },
+    {
+      "group": "old",
+      "parent": "P_strong_VCP2_dry",
+      "child": "P_strong_VCP2_dry_high",
+      "yesOpp": 13,
+      "noOpp": 123,
+      "yes": {
+        "n": 11,
+        "wins": 8,
+        "losses": 3,
+        "win_pct": 72.727273,
+        "mean_net_pct": 1.383088,
+        "mean_win_pct": 2.997975,
+        "mean_loss_pct": 2.923276,
+        "payoff": 1.025553,
+        "mean_R": 0.303199,
+        "mean_hold": 9.272727,
+        "exits": {
+          "time": 9,
+          "target": 1,
+          "stop": 1
+        },
+        "gapStops": 0,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 114,
+        "wins": 65,
+        "losses": 49,
+        "win_pct": 57.017544,
+        "mean_net_pct": 0.310827,
+        "mean_win_pct": 3.044563,
+        "mean_loss_pct": 3.315557,
+        "payoff": 0.918266,
+        "mean_R": 0.085623,
+        "mean_hold": 8.587719,
+        "exits": {
+          "stop": 26,
+          "time": 76,
+          "target": 12
+        },
+        "gapStops": 7,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 15.709729,
+      "net_delta_pp": 1.072261
+    },
+    {
+      "group": "old",
+      "parent": "P_strong_VCP2_dry",
+      "child": "P_strong_VCP2_dry_nonlow",
+      "yesOpp": 107,
+      "noOpp": 29,
+      "yes": {
+        "n": 100,
+        "wins": 58,
+        "losses": 42,
+        "win_pct": 58,
+        "mean_net_pct": 0.489054,
+        "mean_win_pct": 3.089074,
+        "mean_loss_pct": 3.101451,
+        "payoff": 0.996009,
+        "mean_R": 0.103435,
+        "mean_hold": 8.65,
+        "exits": {
+          "time": 69,
+          "stop": 20,
+          "target": 11
+        },
+        "gapStops": 7,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 25,
+        "wins": 15,
+        "losses": 10,
+        "win_pct": 60,
+        "mean_net_pct": 0.069716,
+        "mean_win_pct": 2.847606,
+        "mean_loss_pct": 4.097118,
+        "payoff": 0.695026,
+        "mean_R": 0.110106,
+        "mean_hold": 8.64,
+        "exits": {
+          "stop": 7,
+          "time": 16,
+          "target": 2
+        },
+        "gapStops": 0,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -2,
+      "net_delta_pp": 0.419338
+    },
+    {
+      "group": "new",
+      "parent": "P_strong",
+      "child": "P_strong_trend",
+      "yesOpp": 662,
+      "noOpp": 589,
+      "yes": {
+        "n": 506,
+        "wins": 248,
+        "losses": 258,
+        "win_pct": 49.011858,
+        "mean_net_pct": -0.186792,
+        "mean_win_pct": 3.189495,
+        "mean_loss_pct": 3.432215,
+        "payoff": 0.929282,
+        "mean_R": -0.048396,
+        "mean_hold": 8.814229,
+        "exits": {
+          "time": 361,
+          "stop": 113,
+          "target": 32
+        },
+        "gapStops": 16,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 457,
+        "wins": 237,
+        "losses": 220,
+        "win_pct": 51.859956,
+        "mean_net_pct": -0.123635,
+        "mean_win_pct": 4.729346,
+        "mean_loss_pct": 5.351619,
+        "payoff": 0.883722,
+        "mean_R": 0.013917,
+        "mean_hold": 9.050328,
+        "exits": {
+          "stop": 83,
+          "time": 340,
+          "target": 34
+        },
+        "gapStops": 7,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -2.848098,
+      "net_delta_pp": -0.063157
+    },
+    {
+      "group": "new",
+      "parent": "P_strong",
+      "child": "P_strong_VCP2",
+      "yesOpp": 507,
+      "noOpp": 744,
+      "yes": {
+        "n": 460,
+        "wins": 240,
+        "losses": 220,
+        "win_pct": 52.173913,
+        "mean_net_pct": 0.412507,
+        "mean_win_pct": 4.44964,
+        "mean_loss_pct": 3.991639,
+        "payoff": 1.11474,
+        "mean_R": 0.043266,
+        "mean_hold": 8.85,
+        "exits": {
+          "time": 322,
+          "target": 44,
+          "stop": 94
+        },
+        "gapStops": 12,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 503,
+        "wins": 245,
+        "losses": 258,
+        "win_pct": 48.707753,
+        "mean_net_pct": -0.677477,
+        "mean_win_pct": 3.444637,
+        "mean_loss_pct": 4.591887,
+        "payoff": 0.750157,
+        "mean_R": -0.075608,
+        "mean_hold": 8.996024,
+        "exits": {
+          "stop": 102,
+          "time": 379,
+          "target": 22
+        },
+        "gapStops": 11,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 3.46616,
+      "net_delta_pp": 1.089984
+    },
+    {
+      "group": "new",
+      "parent": "P_strong_VCP2",
+      "child": "P_strong_VCP2_dry",
+      "yesOpp": 214,
+      "noOpp": 293,
+      "yes": {
+        "n": 194,
+        "wins": 99,
+        "losses": 95,
+        "win_pct": 51.030928,
+        "mean_net_pct": 0.486793,
+        "mean_win_pct": 4.526511,
+        "mean_loss_pct": 3.723017,
+        "payoff": 1.215818,
+        "mean_R": 0.026807,
+        "mean_hold": 8.695876,
+        "exits": {
+          "time": 131,
+          "stop": 44,
+          "target": 19
+        },
+        "gapStops": 3,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 266,
+        "wins": 141,
+        "losses": 125,
+        "win_pct": 53.007519,
+        "mean_net_pct": 0.358328,
+        "mean_win_pct": 4.395668,
+        "mean_loss_pct": 4.195791,
+        "payoff": 1.047637,
+        "mean_R": 0.05527,
+        "mean_hold": 8.962406,
+        "exits": {
+          "time": 191,
+          "target": 25,
+          "stop": 50
+        },
+        "gapStops": 9,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -1.976591,
+      "net_delta_pp": 0.128465
+    },
+    {
+      "group": "new",
+      "parent": "P_strong_VCP2_dry",
+      "child": "P_strong_VCP2_dry_trend",
+      "yesOpp": 110,
+      "noOpp": 104,
+      "yes": {
+        "n": 103,
+        "wins": 50,
+        "losses": 53,
+        "win_pct": 48.543689,
+        "mean_net_pct": 0.359607,
+        "mean_win_pct": 4.276467,
+        "mean_loss_pct": 3.335544,
+        "payoff": 1.28209,
+        "mean_R": 0.008191,
+        "mean_hold": 8.572816,
+        "exits": {
+          "time": 64,
+          "stop": 26,
+          "target": 13
+        },
+        "gapStops": 2,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 91,
+        "wins": 49,
+        "losses": 42,
+        "win_pct": 53.846154,
+        "mean_net_pct": 0.630752,
+        "mean_win_pct": 4.781657,
+        "mean_loss_pct": 4.211971,
+        "payoff": 1.135254,
+        "mean_R": 0.047878,
+        "mean_hold": 8.835165,
+        "exits": {
+          "time": 67,
+          "stop": 18,
+          "target": 6
+        },
+        "gapStops": 1,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -5.302465,
+      "net_delta_pp": -0.271145
+    },
+    {
+      "group": "new",
+      "parent": "P_strong_VCP2",
+      "child": "P_strong_VCP3",
+      "yesOpp": 88,
+      "noOpp": 419,
+      "yes": {
+        "n": 82,
+        "wins": 43,
+        "losses": 39,
+        "win_pct": 52.439024,
+        "mean_net_pct": 0.77379,
+        "mean_win_pct": 4.848205,
+        "mean_loss_pct": 3.718515,
+        "payoff": 1.303802,
+        "mean_R": 0.007404,
+        "mean_hold": 8.52439,
+        "exits": {
+          "time": 54,
+          "stop": 21,
+          "target": 7
+        },
+        "gapStops": 2,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 378,
+        "wins": 197,
+        "losses": 181,
+        "win_pct": 52.116402,
+        "mean_net_pct": 0.334133,
+        "mean_win_pct": 4.362644,
+        "mean_loss_pct": 4.050489,
+        "payoff": 1.077066,
+        "mean_R": 0.051046,
+        "mean_hold": 8.920635,
+        "exits": {
+          "time": 268,
+          "target": 37,
+          "stop": 73
+        },
+        "gapStops": 10,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 0.322622,
+      "net_delta_pp": 0.439657
+    },
+    {
+      "group": "new",
+      "parent": "P_strong",
+      "child": "P_strong_low",
+      "yesOpp": 225,
+      "noOpp": 1026,
+      "yes": {
+        "n": 189,
+        "wins": 99,
+        "losses": 90,
+        "win_pct": 52.380952,
+        "mean_net_pct": -0.129325,
+        "mean_win_pct": 3.996053,
+        "mean_loss_pct": 4.667242,
+        "payoff": 0.856192,
+        "mean_R": -0.010012,
+        "mean_hold": 9.121693,
+        "exits": {
+          "target": 14,
+          "time": 134,
+          "stop": 41
+        },
+        "gapStops": 2,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 774,
+        "wins": 386,
+        "losses": 388,
+        "win_pct": 49.870801,
+        "mean_net_pct": -0.163534,
+        "mean_win_pct": 3.928084,
+        "mean_loss_pct": 4.234061,
+        "payoff": 0.927734,
+        "mean_R": -0.020977,
+        "mean_hold": 8.878553,
+        "exits": {
+          "stop": 155,
+          "time": 567,
+          "target": 52
+        },
+        "gapStops": 21,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 2.510151,
+      "net_delta_pp": 0.034209
+    },
+    {
+      "group": "new",
+      "parent": "P_strong_VCP2_dry",
+      "child": "P_strong_VCP2_dry_high",
+      "yesOpp": 37,
+      "noOpp": 177,
+      "yes": {
+        "n": 28,
+        "wins": 17,
+        "losses": 11,
+        "win_pct": 60.714286,
+        "mean_net_pct": 1.425653,
+        "mean_win_pct": 5.464225,
+        "mean_loss_pct": 4.815775,
+        "payoff": 1.134651,
+        "mean_R": 0.169294,
+        "mean_hold": 9.035714,
+        "exits": {
+          "time": 21,
+          "stop": 3,
+          "target": 4
+        },
+        "gapStops": 1,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 166,
+        "wins": 82,
+        "losses": 84,
+        "win_pct": 49.39759,
+        "mean_net_pct": 0.328432,
+        "mean_win_pct": 4.332107,
+        "mean_loss_pct": 3.579918,
+        "payoff": 1.210113,
+        "mean_R": 0.002773,
+        "mean_hold": 8.638554,
+        "exits": {
+          "time": 110,
+          "stop": 41,
+          "target": 15
+        },
+        "gapStops": 2,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 11.316696,
+      "net_delta_pp": 1.097221
+    },
+    {
+      "group": "new",
+      "parent": "P_strong_VCP2_dry",
+      "child": "P_strong_VCP2_dry_nonlow",
+      "yesOpp": 175,
+      "noOpp": 39,
+      "yes": {
+        "n": 158,
+        "wins": 79,
+        "losses": 79,
+        "win_pct": 50,
+        "mean_net_pct": 0.355371,
+        "mean_win_pct": 4.364167,
+        "mean_loss_pct": 3.653425,
+        "payoff": 1.194541,
+        "mean_R": 0.002016,
+        "mean_hold": 8.677215,
+        "exits": {
+          "time": 109,
+          "stop": 35,
+          "target": 14
+        },
+        "gapStops": 3,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 36,
+        "wins": 20,
+        "losses": 16,
+        "win_pct": 55.555556,
+        "mean_net_pct": 1.063592,
+        "mean_win_pct": 5.167769,
+        "mean_loss_pct": 4.06663,
+        "payoff": 1.270774,
+        "mean_R": 0.135613,
+        "mean_hold": 8.777778,
+        "exits": {
+          "time": 22,
+          "stop": 9,
+          "target": 5
+        },
+        "gapStops": 0,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -5.555556,
+      "net_delta_pp": -0.708221
+    },
+    {
+      "group": "all",
+      "parent": "P_strong",
+      "child": "P_strong_trend",
+      "yesOpp": 1143,
+      "noOpp": 960,
+      "yes": {
+        "n": 894,
+        "wins": 451,
+        "losses": 443,
+        "win_pct": 50.447427,
+        "mean_net_pct": -0.042961,
+        "mean_win_pct": 3.02286,
+        "mean_loss_pct": 3.164145,
+        "payoff": 0.955348,
+        "mean_R": -0.011905,
+        "mean_hold": 8.771812,
+        "exits": {
+          "time": 632,
+          "stop": 192,
+          "target": 70
+        },
+        "gapStops": 33,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 758,
+        "wins": 403,
+        "losses": 355,
+        "win_pct": 53.166227,
+        "mean_net_pct": 0.060334,
+        "mean_win_pct": 4.263047,
+        "mean_loss_pct": 4.710633,
+        "payoff": 0.904984,
+        "mean_R": 0.016758,
+        "mean_hold": 9.087071,
+        "exits": {
+          "stop": 135,
+          "time": 573,
+          "target": 50
+        },
+        "gapStops": 12,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -2.7188,
+      "net_delta_pp": -0.103295
+    },
+    {
+      "group": "all",
+      "parent": "P_strong",
+      "child": "P_strong_VCP2",
+      "yesOpp": 848,
+      "noOpp": 1255,
+      "yes": {
+        "n": 771,
+        "wins": 407,
+        "losses": 364,
+        "win_pct": 52.788586,
+        "mean_net_pct": 0.409234,
+        "mean_win_pct": 3.970922,
+        "mean_loss_pct": 3.573203,
+        "payoff": 1.111306,
+        "mean_R": 0.053724,
+        "mean_hold": 8.867704,
+        "exits": {
+          "stop": 152,
+          "time": 550,
+          "target": 69
+        },
+        "gapStops": 22,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 881,
+        "wins": 447,
+        "losses": 434,
+        "win_pct": 50.737798,
+        "mean_net_pct": -0.349821,
+        "mean_win_pct": 3.277746,
+        "mean_loss_pct": 4.086049,
+        "payoff": 0.80218,
+        "mean_R": -0.044678,
+        "mean_hold": 8.959137,
+        "exits": {
+          "time": 655,
+          "stop": 175,
+          "target": 51
+        },
+        "gapStops": 23,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 2.050788,
+      "net_delta_pp": 0.759055
+    },
+    {
+      "group": "all",
+      "parent": "P_strong_VCP2",
+      "child": "P_strong_VCP2_dry",
+      "yesOpp": 350,
+      "noOpp": 498,
+      "yes": {
+        "n": 319,
+        "wins": 172,
+        "losses": 147,
+        "win_pct": 53.918495,
+        "mean_net_pct": 0.454816,
+        "mean_win_pct": 3.895377,
+        "mean_loss_pct": 3.570876,
+        "payoff": 1.090875,
+        "mean_R": 0.057357,
+        "mean_hold": 8.677116,
+        "exits": {
+          "stop": 71,
+          "time": 216,
+          "target": 32
+        },
+        "gapStops": 10,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 452,
+        "wins": 235,
+        "losses": 217,
+        "win_pct": 51.99115,
+        "mean_net_pct": 0.377064,
+        "mean_win_pct": 4.026214,
+        "mean_loss_pct": 3.57478,
+        "payoff": 1.126283,
+        "mean_R": 0.05116,
+        "mean_hold": 9.002212,
+        "exits": {
+          "time": 334,
+          "target": 37,
+          "stop": 81
+        },
+        "gapStops": 12,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 1.927345,
+      "net_delta_pp": 0.077752
+    },
+    {
+      "group": "all",
+      "parent": "P_strong_VCP2_dry",
+      "child": "P_strong_VCP2_dry_trend",
+      "yesOpp": 182,
+      "noOpp": 168,
+      "yes": {
+        "n": 166,
+        "wins": 89,
+        "losses": 77,
+        "win_pct": 53.614458,
+        "mean_net_pct": 0.55764,
+        "mean_win_pct": 3.904475,
+        "mean_loss_pct": 3.31078,
+        "payoff": 1.179322,
+        "mean_R": 0.079713,
+        "mean_hold": 8.421687,
+        "exits": {
+          "time": 101,
+          "stop": 41,
+          "target": 24
+        },
+        "gapStops": 7,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 153,
+        "wins": 83,
+        "losses": 70,
+        "win_pct": 54.248366,
+        "mean_net_pct": 0.343255,
+        "mean_win_pct": 3.885623,
+        "mean_loss_pct": 3.856981,
+        "payoff": 1.007426,
+        "mean_R": 0.033101,
+        "mean_hold": 8.954248,
+        "exits": {
+          "stop": 30,
+          "time": 115,
+          "target": 8
+        },
+        "gapStops": 3,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -0.633908,
+      "net_delta_pp": 0.214385
+    },
+    {
+      "group": "all",
+      "parent": "P_strong_VCP2",
+      "child": "P_strong_VCP3",
+      "yesOpp": 143,
+      "noOpp": 705,
+      "yes": {
+        "n": 133,
+        "wins": 69,
+        "losses": 64,
+        "win_pct": 51.879699,
+        "mean_net_pct": 0.780378,
+        "mean_win_pct": 4.617388,
+        "mean_loss_pct": 3.356398,
+        "payoff": 1.375698,
+        "mean_R": 0.059221,
+        "mean_hold": 8.684211,
+        "exits": {
+          "stop": 31,
+          "target": 11,
+          "time": 91
+        },
+        "gapStops": 3,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 638,
+        "wins": 338,
+        "losses": 300,
+        "win_pct": 52.978056,
+        "mean_net_pct": 0.331863,
+        "mean_win_pct": 3.838951,
+        "mean_loss_pct": 3.619455,
+        "payoff": 1.060643,
+        "mean_R": 0.052578,
+        "mean_hold": 8.905956,
+        "exits": {
+          "time": 459,
+          "target": 58,
+          "stop": 121
+        },
+        "gapStops": 19,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -1.098357,
+      "net_delta_pp": 0.448515
+    },
+    {
+      "group": "all",
+      "parent": "P_strong",
+      "child": "P_strong_low",
+      "yesOpp": 364,
+      "noOpp": 1739,
+      "yes": {
+        "n": 309,
+        "wins": 164,
+        "losses": 145,
+        "win_pct": 53.074434,
+        "mean_net_pct": -0.024872,
+        "mean_win_pct": 3.677248,
+        "mean_loss_pct": 4.212096,
+        "payoff": 0.873021,
+        "mean_R": 0.009035,
+        "mean_hold": 9.016181,
+        "exits": {
+          "stop": 69,
+          "time": 217,
+          "target": 23
+        },
+        "gapStops": 7,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 1343,
+        "wins": 690,
+        "losses": 653,
+        "win_pct": 51.377513,
+        "mean_net_pct": 0.011178,
+        "mean_win_pct": 3.591665,
+        "mean_loss_pct": 3.772186,
+        "payoff": 0.952144,
+        "mean_R": -0.000545,
+        "mean_hold": 8.893522,
+        "exits": {
+          "time": 988,
+          "stop": 258,
+          "target": 97
+        },
+        "gapStops": 38,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 1.696921,
+      "net_delta_pp": -0.03605
+    },
+    {
+      "group": "all",
+      "parent": "P_strong_VCP2_dry",
+      "child": "P_strong_VCP2_dry_high",
+      "yesOpp": 50,
+      "noOpp": 300,
+      "yes": {
+        "n": 39,
+        "wins": 25,
+        "losses": 14,
+        "win_pct": 64.102564,
+        "mean_net_pct": 1.413648,
+        "mean_win_pct": 4.675025,
+        "mean_loss_pct": 4.41024,
+        "payoff": 1.060039,
+        "mean_R": 0.207062,
+        "mean_hold": 9.102564,
+        "exits": {
+          "time": 30,
+          "target": 5,
+          "stop": 4
+        },
+        "gapStops": 1,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 280,
+        "wins": 147,
+        "losses": 133,
+        "win_pct": 52.5,
+        "mean_net_pct": 0.321264,
+        "mean_win_pct": 3.762784,
+        "mean_loss_pct": 3.482522,
+        "payoff": 1.080477,
+        "mean_R": 0.036505,
+        "mean_hold": 8.617857,
+        "exits": {
+          "stop": 67,
+          "time": 186,
+          "target": 27
+        },
+        "gapStops": 9,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": 11.602564,
+      "net_delta_pp": 1.092384
+    },
+    {
+      "group": "all",
+      "parent": "P_strong_VCP2_dry",
+      "child": "P_strong_VCP2_dry_nonlow",
+      "yesOpp": 282,
+      "noOpp": 68,
+      "yes": {
+        "n": 258,
+        "wins": 137,
+        "losses": 121,
+        "win_pct": 53.100775,
+        "mean_net_pct": 0.407186,
+        "mean_win_pct": 3.824346,
+        "mean_loss_pct": 3.46183,
+        "payoff": 1.104718,
+        "mean_R": 0.041326,
+        "mean_hold": 8.666667,
+        "exits": {
+          "time": 178,
+          "stop": 55,
+          "target": 25
+        },
+        "gapStops": 10,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "no": {
+        "n": 61,
+        "wins": 35,
+        "losses": 26,
+        "win_pct": 57.377049,
+        "mean_net_pct": 0.656266,
+        "mean_win_pct": 4.173413,
+        "mean_loss_pct": 4.078357,
+        "payoff": 1.023308,
+        "mean_R": 0.125159,
+        "mean_hold": 8.721311,
+        "exits": {
+          "stop": 16,
+          "time": 38,
+          "target": 7
+        },
+        "gapStops": 0,
+        "dual": 0,
+        "trailChanges": 0
+      },
+      "win_delta_pp": -4.276274,
+      "net_delta_pp": -0.24908
+    }
+  ],
+  "posthoc": {
+    "pairedTiming": [
+      {
+        "g": "old",
+        "policy": "P_strong",
+        "n": 377,
+        "direct": {
+          "n": 377,
+          "wins": 206,
+          "losses": 171,
+          "win_pct": 54.64191,
+          "mean_net_pct": 0.318182,
+          "mean_win_pct": 2.874346,
+          "mean_loss_pct": 2.761174,
+          "payoff": 1.040987,
+          "mean_R": 0.089279,
+          "mean_hold": 9.395225,
+          "exits": {
+            "time": 295,
+            "stop": 48,
+            "target": 34
+          },
+          "gapStops": 8,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 377,
+          "wins": 195,
+          "losses": 182,
+          "win_pct": 51.724138,
+          "mean_net_pct": -0.100778,
+          "mean_win_pct": 2.790979,
+          "mean_loss_pct": 3.19909,
+          "payoff": 0.872429,
+          "mean_R": -0.0021,
+          "mean_hold": 9.159151,
+          "exits": {
+            "time": 291,
+            "target": 23,
+            "stop": 63
+          },
+          "gapStops": 9,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.41896,
+        "positiveDelta": 153
+      },
+      {
+        "g": "old",
+        "policy": "P_strong_VCP2",
+        "n": 181,
+        "direct": {
+          "n": 181,
+          "wins": 102,
+          "losses": 79,
+          "win_pct": 56.353591,
+          "mean_net_pct": 0.644098,
+          "mean_win_pct": 3.152655,
+          "mean_loss_pct": 2.594799,
+          "payoff": 1.21499,
+          "mean_R": 0.162736,
+          "mean_hold": 9.40884,
+          "exits": {
+            "time": 143,
+            "target": 18,
+            "stop": 20
+          },
+          "gapStops": 4,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 181,
+          "wins": 102,
+          "losses": 79,
+          "win_pct": 56.353591,
+          "mean_net_pct": 0.395926,
+          "mean_win_pct": 3.076824,
+          "mean_loss_pct": 3.065486,
+          "payoff": 1.003699,
+          "mean_R": 0.091964,
+          "mean_hold": 9.104972,
+          "exits": {
+            "time": 139,
+            "stop": 25,
+            "target": 17
+          },
+          "gapStops": 5,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.248172,
+        "positiveDelta": 79
+      },
+      {
+        "g": "old",
+        "policy": "P_strong_VCP2_dry",
+        "n": 76,
+        "direct": {
+          "n": 76,
+          "wins": 44,
+          "losses": 32,
+          "win_pct": 57.894737,
+          "mean_net_pct": 0.414423,
+          "mean_win_pct": 2.993812,
+          "mean_loss_pct": 3.132239,
+          "payoff": 0.955806,
+          "mean_R": 0.149575,
+          "mean_hold": 9.118421,
+          "exits": {
+            "time": 54,
+            "stop": 13,
+            "target": 9
+          },
+          "gapStops": 4,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 76,
+          "wins": 40,
+          "losses": 36,
+          "win_pct": 52.631579,
+          "mean_net_pct": 0.070865,
+          "mean_win_pct": 3.22253,
+          "mean_loss_pct": 3.430985,
+          "payoff": 0.939244,
+          "mean_R": 0.056362,
+          "mean_hold": 8.736842,
+          "exits": {
+            "time": 53,
+            "stop": 15,
+            "target": 8
+          },
+          "gapStops": 4,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.343557,
+        "positiveDelta": 29
+      },
+      {
+        "g": "old",
+        "policy": "P_strong_VCP3",
+        "n": 29,
+        "direct": {
+          "n": 29,
+          "wins": 16,
+          "losses": 13,
+          "win_pct": 55.172414,
+          "mean_net_pct": 1.090849,
+          "mean_win_pct": 4.002413,
+          "mean_loss_pct": 2.492616,
+          "payoff": 1.605708,
+          "mean_R": 0.275918,
+          "mean_hold": 9.310345,
+          "exits": {
+            "target": 4,
+            "stop": 4,
+            "time": 21
+          },
+          "gapStops": 0,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 29,
+          "wins": 19,
+          "losses": 10,
+          "win_pct": 65.517241,
+          "mean_net_pct": 0.60283,
+          "mean_win_pct": 3.206327,
+          "mean_loss_pct": 4.343814,
+          "payoff": 0.738136,
+          "mean_R": 0.187149,
+          "mean_hold": 9.172414,
+          "exits": {
+            "target": 3,
+            "stop": 5,
+            "time": 21
+          },
+          "gapStops": 1,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.488018,
+        "positiveDelta": 11
+      },
+      {
+        "g": "old",
+        "policy": "P_strong_VCP2_dry_high",
+        "n": 6,
+        "direct": {
+          "n": 6,
+          "wins": 4,
+          "losses": 2,
+          "win_pct": 66.666667,
+          "mean_net_pct": 0.544383,
+          "mean_win_pct": 2.808312,
+          "mean_loss_pct": 3.983474,
+          "payoff": 0.704991,
+          "mean_R": 0.134756,
+          "mean_hold": 8.666667,
+          "exits": {
+            "time": 4,
+            "target": 1,
+            "stop": 1
+          },
+          "gapStops": 0,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 6,
+          "wins": 4,
+          "losses": 2,
+          "win_pct": 66.666667,
+          "mean_net_pct": 0.989261,
+          "mean_win_pct": 3.741259,
+          "mean_loss_pct": 4.514736,
+          "payoff": 0.828677,
+          "mean_R": 0.252862,
+          "mean_hold": 8.333333,
+          "exits": {
+            "time": 4,
+            "target": 1,
+            "stop": 1
+          },
+          "gapStops": 0,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": 0.444878,
+        "positiveDelta": 4
+      },
+      {
+        "g": "new",
+        "policy": "P_strong",
+        "n": 512,
+        "direct": {
+          "n": 512,
+          "wins": 262,
+          "losses": 250,
+          "win_pct": 51.171875,
+          "mean_net_pct": -0.201756,
+          "mean_win_pct": 3.382027,
+          "mean_loss_pct": 3.957561,
+          "payoff": 0.854574,
+          "mean_R": 0.014366,
+          "mean_hold": 9.330078,
+          "exits": {
+            "target": 35,
+            "time": 400,
+            "stop": 77
+          },
+          "gapStops": 11,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 512,
+          "wins": 250,
+          "losses": 262,
+          "win_pct": 48.828125,
+          "mean_net_pct": -0.748328,
+          "mean_win_pct": 3.150583,
+          "mean_loss_pct": 4.468664,
+          "payoff": 0.705039,
+          "mean_R": -0.061859,
+          "mean_hold": 9.041016,
+          "exits": {
+            "stop": 97,
+            "time": 391,
+            "target": 24
+          },
+          "gapStops": 12,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.546572,
+        "positiveDelta": 218
+      },
+      {
+        "g": "new",
+        "policy": "P_strong_VCP2",
+        "n": 271,
+        "direct": {
+          "n": 271,
+          "wins": 142,
+          "losses": 129,
+          "win_pct": 52.398524,
+          "mean_net_pct": 0.20237,
+          "mean_win_pct": 3.941949,
+          "mean_loss_pct": 3.914065,
+          "payoff": 1.007124,
+          "mean_R": 0.076154,
+          "mean_hold": 9.202952,
+          "exits": {
+            "target": 26,
+            "time": 201,
+            "stop": 44
+          },
+          "gapStops": 7,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 271,
+          "wins": 144,
+          "losses": 127,
+          "win_pct": 53.136531,
+          "mean_net_pct": -0.488069,
+          "mean_win_pct": 3.486886,
+          "mean_loss_pct": 4.995104,
+          "payoff": 0.698061,
+          "mean_R": -0.012524,
+          "mean_hold": 8.815498,
+          "exits": {
+            "stop": 59,
+            "time": 192,
+            "target": 20
+          },
+          "gapStops": 8,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.690439,
+        "positiveDelta": 112
+      },
+      {
+        "g": "new",
+        "policy": "P_strong_VCP2_dry",
+        "n": 118,
+        "direct": {
+          "n": 118,
+          "wins": 59,
+          "losses": 59,
+          "win_pct": 50,
+          "mean_net_pct": 0.179781,
+          "mean_win_pct": 3.648481,
+          "mean_loss_pct": 3.288919,
+          "payoff": 1.109325,
+          "mean_R": 0.081412,
+          "mean_hold": 9.186441,
+          "exits": {
+            "time": 87,
+            "stop": 19,
+            "target": 12
+          },
+          "gapStops": 1,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 118,
+          "wins": 66,
+          "losses": 52,
+          "win_pct": 55.932203,
+          "mean_net_pct": -0.318561,
+          "mean_win_pct": 3.329835,
+          "mean_loss_pct": 4.949217,
+          "payoff": 0.6728,
+          "mean_R": 0.029478,
+          "mean_hold": 8.694915,
+          "exits": {
+            "time": 81,
+            "stop": 26,
+            "target": 11
+          },
+          "gapStops": 2,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.498342,
+        "positiveDelta": 46
+      },
+      {
+        "g": "new",
+        "policy": "P_strong_VCP3",
+        "n": 45,
+        "direct": {
+          "n": 45,
+          "wins": 25,
+          "losses": 20,
+          "win_pct": 55.555556,
+          "mean_net_pct": 0.445116,
+          "mean_win_pct": 3.341205,
+          "mean_loss_pct": 3.174996,
+          "payoff": 1.052349,
+          "mean_R": 0.042031,
+          "mean_hold": 9.222222,
+          "exits": {
+            "time": 35,
+            "stop": 8,
+            "target": 2
+          },
+          "gapStops": 1,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 45,
+          "wins": 24,
+          "losses": 21,
+          "win_pct": 53.333333,
+          "mean_net_pct": -0.37537,
+          "mean_win_pct": 2.681614,
+          "mean_loss_pct": 3.869067,
+          "payoff": 0.693091,
+          "mean_R": -0.075688,
+          "mean_hold": 8.844444,
+          "exits": {
+            "time": 34,
+            "stop": 10,
+            "target": 1
+          },
+          "gapStops": 1,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.820486,
+        "positiveDelta": 18
+      },
+      {
+        "g": "new",
+        "policy": "P_strong_VCP2_dry_high",
+        "n": 17,
+        "direct": {
+          "n": 17,
+          "wins": 9,
+          "losses": 8,
+          "win_pct": 52.941176,
+          "mean_net_pct": 0.812725,
+          "mean_win_pct": 4.415143,
+          "mean_loss_pct": 3.239994,
+          "payoff": 1.362701,
+          "mean_R": 0.144365,
+          "mean_hold": 9.705882,
+          "exits": {
+            "time": 15,
+            "target": 1,
+            "stop": 1
+          },
+          "gapStops": 0,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 17,
+          "wins": 10,
+          "losses": 7,
+          "win_pct": 58.823529,
+          "mean_net_pct": -0.639255,
+          "mean_win_pct": 3.27564,
+          "mean_loss_pct": 6.231963,
+          "payoff": 0.525619,
+          "mean_R": 0.05239,
+          "mean_hold": 9.529412,
+          "exits": {
+            "time": 14,
+            "stop": 3
+          },
+          "gapStops": 0,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -1.45198,
+        "positiveDelta": 7
+      },
+      {
+        "g": "all",
+        "policy": "P_strong",
+        "n": 889,
+        "direct": {
+          "n": 889,
+          "wins": 468,
+          "losses": 421,
+          "win_pct": 52.64342,
+          "mean_net_pct": 0.018735,
+          "mean_win_pct": 3.158561,
+          "mean_loss_pct": 3.471618,
+          "payoff": 0.909824,
+          "mean_R": 0.046134,
+          "mean_hold": 9.357705,
+          "exits": {
+            "time": 695,
+            "stop": 125,
+            "target": 69
+          },
+          "gapStops": 19,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 889,
+          "wins": 445,
+          "losses": 444,
+          "win_pct": 50.056243,
+          "mean_net_pct": -0.47372,
+          "mean_win_pct": 2.993004,
+          "mean_loss_pct": 3.948253,
+          "payoff": 0.758058,
+          "mean_R": -0.036517,
+          "mean_hold": 9.091114,
+          "exits": {
+            "time": 682,
+            "target": 47,
+            "stop": 160
+          },
+          "gapStops": 21,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.492455,
+        "positiveDelta": 371
+      },
+      {
+        "g": "all",
+        "policy": "P_strong_VCP2",
+        "n": 452,
+        "direct": {
+          "n": 452,
+          "wins": 244,
+          "losses": 208,
+          "win_pct": 53.982301,
+          "mean_net_pct": 0.379257,
+          "mean_win_pct": 3.611998,
+          "mean_loss_pct": 3.412998,
+          "payoff": 1.058307,
+          "mean_R": 0.110826,
+          "mean_hold": 9.285398,
+          "exits": {
+            "time": 344,
+            "target": 44,
+            "stop": 64
+          },
+          "gapStops": 11,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 452,
+          "wins": 246,
+          "losses": 206,
+          "win_pct": 54.424779,
+          "mean_net_pct": -0.13408,
+          "mean_win_pct": 3.31686,
+          "mean_loss_pct": 4.255105,
+          "payoff": 0.779501,
+          "mean_R": 0.029317,
+          "mean_hold": 8.931416,
+          "exits": {
+            "time": 331,
+            "stop": 84,
+            "target": 37
+          },
+          "gapStops": 13,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.513337,
+        "positiveDelta": 191
+      },
+      {
+        "g": "all",
+        "policy": "P_strong_VCP2_dry",
+        "n": 194,
+        "direct": {
+          "n": 194,
+          "wins": 103,
+          "losses": 91,
+          "win_pct": 53.092784,
+          "mean_net_pct": 0.271702,
+          "mean_win_pct": 3.368817,
+          "mean_loss_pct": 3.233823,
+          "payoff": 1.041744,
+          "mean_R": 0.108115,
+          "mean_hold": 9.159794,
+          "exits": {
+            "time": 141,
+            "stop": 32,
+            "target": 21
+          },
+          "gapStops": 5,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 194,
+          "wins": 106,
+          "losses": 88,
+          "win_pct": 54.639175,
+          "mean_net_pct": -0.166002,
+          "mean_win_pct": 3.289343,
+          "mean_loss_pct": 4.328122,
+          "payoff": 0.759993,
+          "mean_R": 0.04001,
+          "mean_hold": 8.71134,
+          "exits": {
+            "time": 134,
+            "stop": 41,
+            "target": 19
+          },
+          "gapStops": 6,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.437704,
+        "positiveDelta": 75
+      },
+      {
+        "g": "all",
+        "policy": "P_strong_VCP3",
+        "n": 74,
+        "direct": {
+          "n": 74,
+          "wins": 41,
+          "losses": 33,
+          "win_pct": 55.405405,
+          "mean_net_pct": 0.698173,
+          "mean_win_pct": 3.599237,
+          "mean_loss_pct": 2.906179,
+          "payoff": 1.238477,
+          "mean_R": 0.13369,
+          "mean_hold": 9.256757,
+          "exits": {
+            "target": 6,
+            "stop": 12,
+            "time": 56
+          },
+          "gapStops": 1,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 74,
+          "wins": 43,
+          "losses": 31,
+          "win_pct": 58.108108,
+          "mean_net_pct": 0.007979,
+          "mean_win_pct": 2.913464,
+          "mean_loss_pct": 4.022211,
+          "payoff": 0.724344,
+          "mean_R": 0.027316,
+          "mean_hold": 8.972973,
+          "exits": {
+            "target": 4,
+            "stop": 15,
+            "time": 55
+          },
+          "gapStops": 2,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.690195,
+        "positiveDelta": 29
+      },
+      {
+        "g": "all",
+        "policy": "P_strong_VCP2_dry_high",
+        "n": 23,
+        "direct": {
+          "n": 23,
+          "wins": 13,
+          "losses": 10,
+          "win_pct": 56.521739,
+          "mean_net_pct": 0.742723,
+          "mean_win_pct": 3.920733,
+          "mean_loss_pct": 3.38869,
+          "payoff": 1.157005,
+          "mean_R": 0.141859,
+          "mean_hold": 9.434783,
+          "exits": {
+            "time": 19,
+            "target": 2,
+            "stop": 2
+          },
+          "gapStops": 0,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "retest": {
+          "n": 23,
+          "wins": 14,
+          "losses": 9,
+          "win_pct": 60.869565,
+          "mean_net_pct": -0.214425,
+          "mean_win_pct": 3.408674,
+          "mean_loss_pct": 5.850357,
+          "payoff": 0.582644,
+          "mean_R": 0.104687,
+          "mean_hold": 9.217391,
+          "exits": {
+            "time": 18,
+            "target": 1,
+            "stop": 4
+          },
+          "gapStops": 0,
+          "dual": 0,
+          "trailChanges": 0
+        },
+        "avgPairedDelta_pct": -0.957148,
+        "positiveDelta": 11
+      }
+    ],
+    "blockIntervals": [
+      {
+        "g": "old",
+        "parent": "P_strong",
+        "child": "P_strong_VCP2",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          -0.311795,
+          0.970769
+        ],
+        "win_pp": [
+          -6.269148,
+          7.198933
+        ]
+      },
+      {
+        "g": "old",
+        "parent": "P_strong_VCP2",
+        "child": "P_strong_VCP2_dry",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          -0.884068,
+          0.855382
+        ],
+        "win_pp": [
+          -2.057974,
+          17.289841
+        ]
+      },
+      {
+        "g": "old",
+        "parent": "P_strong_VCP2_dry",
+        "child": "P_strong_VCP2_dry_high",
+        "blocks": 40,
+        "replicates": 1500,
+        "net_pp": [
+          -1.186886,
+          3.332791
+        ],
+        "win_pp": [
+          -19.84252,
+          46.956522
+        ]
+      },
+      {
+        "g": "old",
+        "parent": "P_strong",
+        "child": "P_strong_low",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          -1.216279,
+          0.917176
+        ],
+        "win_pp": [
+          -9.087055,
+          9.91147
+        ]
+      },
+      {
+        "g": "new",
+        "parent": "P_strong",
+        "child": "P_strong_VCP2",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          0.327285,
+          1.811443
+        ],
+        "win_pp": [
+          -3.673384,
+          10.347379
+        ]
+      },
+      {
+        "g": "new",
+        "parent": "P_strong_VCP2",
+        "child": "P_strong_VCP2_dry",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          -1.012103,
+          1.205866
+        ],
+        "win_pp": [
+          -11.384615,
+          7.409274
+        ]
+      },
+      {
+        "g": "new",
+        "parent": "P_strong_VCP2_dry",
+        "child": "P_strong_VCP2_dry_high",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          -1.452367,
+          3.485156
+        ],
+        "win_pp": [
+          -6.379438,
+          29.087719
+        ]
+      },
+      {
+        "g": "new",
+        "parent": "P_strong",
+        "child": "P_strong_low",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          -0.847638,
+          0.980576
+        ],
+        "win_pp": [
+          -5.549697,
+          10.519637
+        ]
+      },
+      {
+        "g": "all",
+        "parent": "P_strong",
+        "child": "P_strong_VCP2",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          0.290485,
+          1.309339
+        ],
+        "win_pp": [
+          -2.626063,
+          7.035888
+        ]
+      },
+      {
+        "g": "all",
+        "parent": "P_strong_VCP2",
+        "child": "P_strong_VCP2_dry",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          -0.701074,
+          0.83207
+        ],
+        "win_pp": [
+          -4.783369,
+          8.314095
+        ]
+      },
+      {
+        "g": "all",
+        "parent": "P_strong_VCP2_dry",
+        "child": "P_strong_VCP2_dry_high",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          -0.878352,
+          2.947713
+        ],
+        "win_pp": [
+          -6.291391,
+          28.045455
+        ]
+      },
+      {
+        "g": "all",
+        "parent": "P_strong",
+        "child": "P_strong_low",
+        "blocks": 42,
+        "replicates": 1500,
+        "net_pp": [
+          -0.760952,
+          0.765118
+        ],
+        "win_pp": [
+          -5.127784,
+          8.888675
+        ]
+      }
+    ]
+  },
+  "third_party_published_vcp_ledger": {
+    "all": {
+      "n": 144,
+      "win": 44,
+      "loss": 100,
+      "zero": 0,
+      "win_pct": 30.555555555555557,
+      "mean_return": 11.486666666666668,
+      "mean_w": 55.83272727272727,
+      "mean_l": -8.025599999999999,
+      "mean_r": 0.8047222222222222,
+      "rounded_price_gross_money_pf": 2.329782927262547,
+      "unique_names": 128,
+      "reason": {
+        "stop": 83,
+        "trail_ma": 53,
+        "open_end": 8
+      },
+      "mean_win_loss_ratio": 6.956829056111353,
+      "sum_percent_pf": 3.061004784688995
+    },
+    "train": {
+      "n": 76,
+      "win": 25,
+      "loss": 51,
+      "zero": 0,
+      "win_pct": 32.89473684210526,
+      "mean_return": 3.2223684210526313,
+      "mean_w": 26.684,
+      "mean_l": -8.278431372549019,
+      "mean_r": 0.13710526315789476,
+      "rounded_price_gross_money_pf": 1.1717203016823263,
+      "unique_names": 73,
+      "reason": {
+        "stop": 44,
+        "trail_ma": 32
+      }
+    },
+    "holdout": {
+      "n": 68,
+      "win": 19,
+      "loss": 49,
+      "zero": 0,
+      "win_pct": 27.941176470588236,
+      "mean_return": 20.723235294117647,
+      "mean_w": 94.18631578947368,
+      "mean_l": -7.762448979591834,
+      "mean_r": 1.5508823529411766,
+      "rounded_price_gross_money_pf": 3.5421143660535392,
+      "unique_names": 60,
+      "reason": {
+        "stop": 39,
+        "trail_ma": 21,
+        "open_end": 8
+      }
+    },
+    "cross_split": 0,
+    "kpis": {
+      "cagr": 0.0851,
+      "total_return": 1.0798,
+      "vol": 0.1471,
+      "sharpe": 0.5,
+      "sortino": 0.61,
+      "max_dd": -0.1824,
+      "calmar": 0.47,
+      "num_trades": 144,
+      "win_rate": 0.3056,
+      "profit_factor": 3.06,
+      "expectancy_r": 0.8,
+      "avg_win_pct": 55.83,
+      "avg_loss_pct": -8.03,
+      "avg_bars": 84.6,
+      "exposure": 0.6757,
+      "bench_cagr": 0.1472,
+      "bench_sharpe": 0.72,
+      "bench_total_return": 2.4232,
+      "bench_max_dd": -0.346
+    },
+    "meta": {
+      "period": "10y",
+      "benchmark": "IWB",
+      "start": "2017-06-30",
+      "end": "2026-06-17",
+      "initial_equity": 100000,
+      "names_traded": 902,
+      "universe_size": 903,
+      "risk_per_trade": 0.0075,
+      "max_positions": 8,
+      "entry_slippage": 0.002,
+      "exit_slippage": 0.001,
+      "commission": 0.0005,
+      "trail_ma_len": 200,
+      "cash_yield_annual": 0.02,
+      "risk_free_annual": 0.02,
+      "filters": {
+        "breakout_volume": 1.5,
+        "rs_ranking": true,
+        "regime_filter": 200,
+        "composite_ranking": true,
+        "extension_rules": false
+      }
+    },
+    "validation": {
+      "train_frac": 0.6,
+      "split_date": "2022-11-10",
+      "train": {
+        "start": "2017-06-30",
+        "end": "2022-11-10",
+        "cagr": 0.02,
+        "sharpe": 0.04,
+        "max_dd": -0.17,
+        "bench_cagr": 0.11,
+        "bench_sharpe": 0.51,
+        "num_trades": 76,
+        "win_rate": 0.33,
+        "profit_factor": 1.58,
+        "expectancy_r": 0.14
+      },
+      "holdout": {
+        "start": "2022-11-10",
+        "end": "2026-06-17",
+        "cagr": 0.2,
+        "sharpe": 1.01,
+        "max_dd": -0.18,
+        "bench_cagr": 0.2,
+        "bench_sharpe": 1.17,
+        "num_trades": 68,
+        "win_rate": 0.28,
+        "profit_factor": 4.7,
+        "expectancy_r": 1.55
+      }
+    }
+  },
+  "discovery": {
+    "web_queries": [
+      "GitHub Korean stock historical daily OHLCV 2024 2025 KOSPI KOSDAQ csv dataset license pykrx finance datareader",
+      "github Korea stock market OHLCV daily historical CSV KRX 2018 2024 open source dataset",
+      "github daily stock prices US 2018 2025 historical OHLCV individual stock csv dataset license",
+      "volatility contraction pattern VCP multi leg volume contraction retest empirical study stock breakout",
+      "GitHub VCP volatility contraction pattern Minervini swing pivot volume contraction backtest scanner",
+      "Korea exchange individual stock trading investor volume public data KRX stock daily historical API data download license",
+      "Korean stock historical dataset daily OHLCV open license CC BY Korea KOSPI KOSDAQ 2025 data",
+      "site:huggingface.co/datasets Korea stock OHLCV daily license Korean equity csv market",
+      "site:github.com Korean stock OHLCV daily data csv license 2023 2024 2025 KOSPI",
+      "stock market OHLCV 2018 2025 open dataset CC0 historical stock prices GitHub daily stocks csv",
+      "historical daily stock prices dataset public domain OHLC 2025 US equities data GitHub CC0",
+      "site:legal.yahoo.com Yahoo Finance terms personal non commercial use data financial market data redistribution Yahoo finance personal research",
+      "site:data.go.kr 15094808 금융위원회 주식시세정보 이용허락범위 공공누리 제4유형",
+      "Kaggle Boris Marjanovic Huge Stock Market Dataset US stocks ETFs CC0 public domain Stooq 2017"
+    ],
+    "web_opens": [
+      "https://huggingface.co/datasets/aikstockdata/korea-equity-daily",
+      "https://thesis.lib.nycu.edu.tw/handle/20.500.14371/88077/full?lang=en",
+      "https://openapi.krx.co.kr/contents/OPP/USES/service/OPPUSES002_S2.cmd?BO_ID=JvJFzlAENzZlPBDNGAWC",
+      "https://www.data.go.kr/catalog/15094808/openapi.json"
+    ],
+    "github_queries": [
+      {
+        "q": "volatility contraction pattern stock screener in:name,description,readme",
+        "observed_results": 20
+      },
+      {
+        "q": "VCP Minervini backtest in:name,description",
+        "observed_results": 2
+      },
+      {
+        "q": "KOSPI OHLCV dataset in:name,description",
+        "observed_results": 0
+      },
+      {
+        "q": "stock prices daily OHLCV 2025 dataset in:name,description",
+        "observed_results": 0
+      },
+      {
+        "q": "Korean stocks historical prices dataset in:name,description",
+        "observed_results": 0
+      }
+    ],
+    "candidate_repo_tree_failures": [
+      "hyunshoon/stock_information"
+    ],
+    "candidate_source_files": [
+      {
+        "repo": "phuazz/vcp-screener",
+        "head": "9bf162f3ef3cca80b5a85650eb5224cb489cc388",
+        "license": null,
+        "files": [
+          {
+            "path": "README.md",
+            "blob": "a04750aa12db06a1c1e3b0f0a52d573fcdf39a0b",
+            "chars": 12070
+          },
+          {
+            "path": "screener/vcp.py",
+            "blob": "5975c11f3c95260a0b7e3c37cd2c0e9413776346",
+            "chars": 6367
+          },
+          {
+            "path": "screener/swings.py",
+            "blob": "f4a932efae5a6b65955797d994fe26519bcfceb0",
+            "chars": 3968
+          },
+          {
+            "path": "screener/backtest.py",
+            "blob": "ad3a0925833eaabf5116a2c84a090168be278abc",
+            "chars": 26326
+          },
+          {
+            "path": "config.py",
+            "blob": "b8d0a0e4d70319c9f71253c348b15182b98f0a79",
+            "chars": 11863
+          },
+          {
+            "path": "screener/universe.py",
+            "blob": "8056ce9047eb7d60e3177f73e1f6684bcd6787c7",
+            "chars": 5335
+          },
+          {
+            "path": "screener/data.py",
+            "blob": "042e476faaa52429983c93168dbc7b805e006ba0",
+            "chars": 4754
+          },
+          {
+            "path": "data/backtest.json",
+            "blob": "779f76d00304bc3c015cc35aef8e404f7dea0756",
+            "chars": 142673
+          }
+        ]
+      },
+      {
+        "repo": "gomjellie/kospi-kosdaq-csv",
+        "head": "7fcac1054c3f3649c45ee4a924152858e6080093",
+        "license": null,
+        "files": [
+          {
+            "path": "README.md",
+            "blob": "1706f249b5a6df007133ede711f9d8853e19fa4b",
+            "chars": 1294
+          }
+        ]
+      },
+      {
+        "repo": "Lukedino/Daily-Market-Data-Crawling",
+        "head": "4bef346cf54b5e412a607b67427a0ebd6516fec4",
+        "license": null,
+        "files": [
+          {
+            "path": "README.md",
+            "blob": "48bbd47bf8c6b4cd584f2c81d2ffaeabaeae1ea2",
+            "chars": 2692
+          },
+          {
+            "path": "data/kr_official.py",
+            "blob": "8a7e0a5e72bbbd5a96e522fc7e168482e884fc79",
+            "chars": 22528
+          },
+          {
+            "path": "data/execution_safety.py",
+            "blob": "203c970f52d4ab2f15ca0353309634fff2b8ba8f",
+            "chars": 15716
+          }
+        ]
+      },
+      {
+        "repo": "Pubmarks/datasets",
+        "head": "686323f58a8ab47d91b18a5067053c0377c535e3",
+        "license": null,
+        "files": [
+          {
+            "path": "README.md",
+            "blob": "5691db28e1560805b0b260056d99586a31970dc5",
+            "chars": 10244
+          },
+          {
+            "path": ".github/workflows/stocks-history.yaml",
+            "blob": "00014ae09ed71640c2aa62aff3175082e1aba917",
+            "chars": 2596
+          },
+          {
+            "path": ".github/workflows/stocks-ohlcv-daily.yaml",
+            "blob": "9d3b4ed622321c7b3c8ca3e52a50d494ed5ff376",
+            "chars": 2546
+          },
+          {
+            "path": "data/stocks/AAPL/2025/ohlcv.csv",
+            "blob": "4258a06d0dba22e8941730cd83f1c0e76da6a01d",
+            "chars": 11827
+          }
+        ]
+      },
+      {
+        "repo": "Sakibul786/stock-ohclv-dataset",
+        "head": "0c23f435827df70c1d1abdc7c51ec71b698eb867",
+        "license": null,
+        "files": [
+          {
+            "path": "README.md",
+            "blob": "6cfe71ad5b575f8e15e1d3e8c33bb5d0d69f81c4",
+            "chars": 419
+          }
+        ]
+      },
+      {
+        "repo": "FinanceData/FinanceDataReader",
+        "head": "77783e9b9d82f600304b8bf149ae21ddf9820828",
+        "license": "MIT",
+        "files": [
+          {
+            "path": "README.md",
+            "blob": "17072bedf159d1d4e06054f2c8ed606e4bb81522",
+            "chars": 13496
+          },
+          {
+            "path": "LICENSE.txt",
+            "blob": "1ae3228fa5d83cb281c06476ed53867ea515ef8d",
+            "chars": 1072
+          },
+          {
+            "path": "src/FinanceDataReader/data.py",
+            "blob": "e1b6a0d57f32261d4900d892fbec6cffed34a1c2",
+            "chars": 8935
+          },
+          {
+            "path": "src/FinanceDataReader/naver/data.py",
+            "blob": "f3122a54878834e82e04d7c2c743d14cc602465c",
+            "chars": 8637
+          },
+          {
+            "path": "src/FinanceDataReader/krx/_http.py",
+            "blob": "2b87a97831c2b0ce9c093922b0747c7af4f4a9b6",
+            "chars": 3170
+          },
+          {
+            "path": "src/FinanceDataReader/krx/data.py",
+            "blob": "ca8bcd855f256365860b171abc2e53b8403a2491",
+            "chars": 10112
+          }
+        ]
+      },
+      {
+        "repo": "HKUDS/AI-Trader",
+        "head": "f9c0864fd7519a136f1dcac4198fc4a132e95fef",
+        "license": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "blob": "663ede9d250ee27822c65c8a6dab28cebb6e1681",
+            "chars": 1062
+          },
+          {
+            "path": "AI-Trader/README.md",
+            "blob": "ec7c80c50f594ff2eef3d6355dfd577df36bafce",
+            "chars": 1196
+          },
+          {
+            "path": "AI-Trader/data/daily_prices_AAPL.json",
+            "blob": "3c2bc9426e19242fd2895808f1cd675b6ffb3188",
+            "chars": 38483
+          },
+          {
+            "path": "AI-Trader/data/get_daily_price.py",
+            "blob": "b3a10234f437df4a18959e21739e821a2961dc18",
+            "chars": 2188
+          },
+          {
+            "path": "AI-Trader/data/get_daily_price_yfinance.py",
+            "blob": "bea4a9247947f7773b83e185531bb4b43ceecd99",
+            "chars": 2590
+          }
+        ]
+      }
+    ]
+  },
+  "verification": {
+    "prefixes": 244,
+    "fixture_passes": 5,
+    "fixture_initial_failure": "synthetic bar invalidation fixture did not create invalidating low; replaced only fixture, not strategy",
+    "replay": "three runs after fixing fixture, primary results exact equality after adding posthoc quarter/paired comparisons, extra cost variants; all cash/quantity/NAV and event trade count reconcile; no external code install or run",
+    "no_live_api": true,
+    "no_raw_redistribution": true,
+    "method": "V8 pure JS function actual execution; Node wrapper not executed"
+  },
+  "result_files": {
+    "all": "research/empirical-validation/R3D4S4_MULTI_LEG_RESULTS_ALL_v0.1.json",
+    "old": "research/empirical-validation/R3D4S4_MULTI_LEG_RESULTS_OLD_v0.1.json",
+    "new": "research/empirical-validation/R3D4S4_MULTI_LEG_RESULTS_NEW_v0.1.json"
+  }
+}

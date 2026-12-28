@@ -59,6 +59,8 @@
 
 **자율 연구축 [R3-XR1](../research/investment-strategies/AI_INVESTMENT_OFFICE_AUTONOMOUS_RESEARCH_R3XR1_v0.1_20261228.md):** 학술·기관·산업/기업·운용·구현/데이터를 전부 탐색하고 신규 발견을 우선순위에 따라 계속 보강. S3 B·XR-A1/M2b A 공동 중요, R·효과/비용·시점 독립 검증. 기존 S4/S5/실증과 원시·권리/API gate 보존.
 
+**R3-D4S4 제한 실증:** [원문](../research/empirical-validation/AI_INVESTMENT_OFFICE_MULTI_LEG_RETEST_EXIT_R3D4S4_v0.1_20261228.md) 63 blob/194,987행/2,932 기회, 신규 38 포함 62종목, 462+132 replays. 다단 VCP2 유력 후속, dry/high RVOL 필수 미확증, 재시험 정의 반례, 20봉/trail 비용·MDD 양면. 2006–17 같은 시기, 시간적 신규/OOS·한국·API 실측 0. 새 시장/기간, 고점 청산·S5 및 A XR-A1/M2b 동급.
+
 **R3-D4S3 제한 실증:** [원문](../research/empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXECUTION_R3D4S3_v0.1_20261228.md) 24주/76,800행/5,057 기회/168 portfolio replays, 공유현금·stop/target·volume 제거 대조. 강종가 저RVOL 돌파 승률 -8.85pp vs nonlow, 비용25bp 평균 net 0/28 양수; 새 기간/시장/권리 검증, S4 VCP/고점 청산·S5 및 A 동급.
 
 **R3-D4S 가격구조 매매 심층축(사용자 교정):** [S1 사진·원전·실제 코드·제한 과거자료](../research/empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_STRUCTURE_R3D4S1_v0.1_20261228.md) 1차 완료. [S2 causal pivot/zone/추세선·역할 전환](../research/empirical-validation/AI_INVESTMENT_OFFICE_CAUSAL_PRICE_LEVELS_R3D4S2_v0.1_20261228.md) 제한 과거 실증 완료(실제 zone vs shifted 대조 우위 미관찰, 8 방식/76,800행/576 prefix). **S3 가격 위치·leg volume·effort-result·고저점/재시험 P0 다음**: 실제 차트 우선 복원. S4 VCP/SEPA/Darvas/Weinstein/O'Neil 구조 entry-stop-target, S5 BB 추세·일목/MTF/profile/AVWAP. D4c-3B.2 역사 검증 게이트 후 정책별 replay, A/M2b 동급 독립 보존; 단순 기술지표와 기계적 결합은 대조. 

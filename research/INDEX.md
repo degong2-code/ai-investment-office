@@ -97,6 +97,7 @@
 | 2026-12-28 | [R3XR2A_CAGR_ACTION_ACCURACY_AUDIT_20261228.md](investment-strategies/R3XR2A_CAGR_ACTION_ACCURACY_AUDIT_20261228.md) | XR2A — 기존 실제 코드·집계 및 CAGR 재계산, 현금·노출 차이와 적중률 중시 해석 교정, 운영표준 §3.5. 신규 가격 replay 없음. |
 
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXECUTION_R3D4S3_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXECUTION_R3D4S3_v0.1_20261228.md) | S3 — 24 blob/76,800행/5,057 기회/168 portfolio replays, 거래량/CLV·구조·청산·공유현금 실제 대입, 저RVOL 돌파 승률 41.07/49.93%, 비용25bp 0/28 mean net positive. [집계](empirical-validation/R3D4S3_PRICE_VOLUME_OBSERVATIONS_v0.1.json)·[코드](empirical-validation/R3D4S3_PRICE_VOLUME_EXECUTION_METHOD_v0.1.mjs). 검증 144 prefix/5 fixtures/1,344 summary, 신규 OOS/실거래 없음. |
+| 2026-12-28 | [AI_INVESTMENT_OFFICE_MULTI_LEG_RETEST_EXIT_R3D4S4_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_MULTI_LEG_RETEST_EXIT_R3D4S4_v0.1_20261228.md) | S4 — 사전등록 9a071f4, 63 blob/194,987 유효행/62 종목(새38), 2,932 기회/462+132 replays, VCP2 순익 +.409 vs −.350%, retest 열위, 20봉/HL trail 후보, 244 prefix/5 fixture/반복 동일; 공식 FSC·FDR 최신 source audit, 외부 VCP ledger 144 산술/시점 반례. [관측](empirical-validation/R3D4S4_MULTI_LEG_OBSERVATIONS_v0.1.json)·[방법](empirical-validation/R3D4S4_MULTI_LEG_METHOD_v0.1.mjs). 신규 시간 OOS/한국/API 실제 접근·실거래 0. |
 
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
