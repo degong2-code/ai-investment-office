@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-28 KST",
+  "scope": "actual WFE Oct 2026 summary arithmetic and reaggregation of prior historical results; simulated examples only; new price replay 0",
+  "historical_base": "1e353994b3715390484b8d141eb829b041a94292",
+  "historical_blob": "35730c1cd1cc4e39d1824457c05fe5bf56ba0659",
+  "historical_file": "research/empirical-validation/R3D4C3A_HISTORICAL_REPLAY_AGGREGATES_v0.1.json",
+  "web_query_count": 27,
+  "web_queries": [
+    "world federation exchanges monthly statistics domestic market capitalisation November 2026 Korea Exchange NYSE Nasdaq 2026 WFE",
+    "World Federation Exchanges market statistics domestic market capitalization Korea Exchange NYSE Nasdaq end 2025 December WFE market statistics",
+    "KRX Korea stock market 2025 annual market capitalization KOSPI KOSDAQ investors trading statistics 2025",
+    "KRX market structure price limits 30 percent Korea exchange volatility interruption short sale 2025 uptick official",
+    "SEC FINRA US limit up limit down individual stock trading pause short sale rule 201 10% official",
+    "Korea equity market foreign institutional individual investor price impact trades small stocks liquidity informed trading empirical study Korean stock market",
+    "Korea KOSDAQ small stocks price manipulation enforcement FSC FSS capital market illegal stock manipulation evidence",
+    "Korean stock market foreign investor program trading futures spot price pressure index arbitrage empirical Korea research",
+    "Kaminski Lo when do stop loss rules stop losses journal financial markets momentum random walk stop loss pdf",
+    "Warren Buffett Berkshire annual letter cash patience no called strikes investment official 1997 2023 2024",
+    "William O'Neil IBD sell rule 7 8 percent stop loss Investors Business Daily official",
+    "SEC investor bulletin leveraged inverse ETFs daily reset compounding long term risk official",
+    "site:global.krx.co.kr stock daily price limit 30% volatility interruption Korea stock trading",
+    "site:fsc.go.kr eng short selling resumes March 31 2025 Korea institutional short selling net position",
+    "site:finra.org short sale volume daily not short interest off exchange",
+    "site:sec.gov form 13f filing 45 days quarter short positions",
+    "Kaminski Lo when do stop loss rules stop losses full pdf MIT",
+    "Cont Kukanov Stoikov price impact order book events order flow imbalance depth pdf",
+    "Korea equity investors foreign trading liquidity price impact small stocks Korea academic study Choe Kho Stulz",
+    "site:fsc.go.kr 불공정거래 주가조작 시세조종 증권선물위원회 주식 시장",
+    "site:github.com quantconnect lean maximum drawdown percent per security risk management model",
+    "site:github.com quantopian empyrical max_drawdown downside_risk",
+    "site:investors.com william o'neil cut losses 7% 8% rule buying stock",
+    "site:oaktreecapital.com insights memo Howard Marks risk control investment avoiding losers",
+    "site:investor.gov stop order stop price not guaranteed execution investor bulletin",
+    "Odean 1998 are investors reluctant to realize their losses disposition effect brokerage accounts pdf",
+    "site:global.krx.co.kr KOSPI price limit 30 percent KRX stock market"
+  ],
+  "direct_open": 18,
+  "direct_find": 5,
+  "direct_failures": [
+    "ScienceDirect Korea liquidity",
+    "ScienceDirect Kaminski Lo",
+    "KRX KOSDAQ limits",
+    "KRX VI"
+  ],
+  "external_repository_pins": {
+    "QuantConnect/Lean": "b8e3449b351389bdec58cd12b4c8995c02cef98e",
+    "quantopian/empyrical": "40f61b4f229df10898d46d08f7b1bdc543c0f99c"
+  },
+  "diagnostics": {
+    "market_cap_usd_millions_2026_10": {
+      "KRX": 3848568.99,
+      "NasdaqUS": 42710693.5,
+      "NYSE": 33220308.62
+    },
+    "us_two_exchange_sum": 75931002.12,
+    "ratio_to_krx": 19.72967155,
+    "cohorts": [
+      {
+        "cohort": "ETF",
+        "n": 11,
+        "win_vs_cagr_spearman": -0.20909091,
+        "discordant_pairs": 31,
+        "total_pairs": 55,
+        "highest_win": "RSI14_40_60",
+        "highest_cagr": "SMA50_200",
+        "cagr_mdd_pareto": [
+          "SMA200",
+          "SMA50_200",
+          "Ichimoku9_26_52",
+          "SMA200_RSI14"
+        ]
+      },
+      {
+        "cohort": "Stock",
+        "n": 11,
+        "win_vs_cagr_spearman": -0.31818182,
+        "discordant_pairs": 32,
+        "total_pairs": 55,
+        "highest_win": "RSI14_30_55",
+        "highest_cagr": "SMA200",
+        "cagr_mdd_pareto": [
+          "SMA200",
+          "SMA50_200",
+          "RSI14_30_55",
+          "Donchian20_10",
+          "Bollinger20_2_meanrev",
+          "SMA200_RSI14"
+        ]
+      }
+    ],
+    "illustrative_cases": [
+      {
+        "p": 0.7,
+        "w": 0.4,
+        "l": 1,
+        "c": 0.04,
+        "expectancy_R": -0.06,
+        "break_even_p": 0.74285714
+      },
+      {
+        "p": 0.4,
+        "w": 2,
+        "l": 1,
+        "c": 0.04,
+        "expectancy_R": 0.16,
+        "break_even_p": 0.34666667
+      },
+      {
+        "p": 0.55,
+        "w": 1,
+        "l": 1,
+        "c": 0.1,
+        "expectancy_R": 0,
+        "break_even_p": 0.55
+      }
+    ],
+    "ideal_daily_reset_no_cost": [
+      {
+        "daily_multiple": 1,
+        "total_return": 0
+      },
+      {
+        "daily_multiple": 2,
+        "total_return": -0.01818182
+      },
+      {
+        "daily_multiple": -1,
+        "total_return": -0.01818182
+      },
+      {
+        "daily_multiple": -2,
+        "total_return": -0.05454545
+      }
+    ],
+    "illustrative_gap": {
+      "entry": 100,
+      "stop": 96,
+      "stress_fill": 90,
+      "illustrative_loss_budget": 0.01,
+      "position_weight": 0.25,
+      "stress_portfolio_loss": 0.025
+    }
+  }
+}
