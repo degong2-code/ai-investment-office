@@ -15,7 +15,7 @@
 
 ## 연구 방법론 (모든 회차 공통)
 - [UDRP 0.1.0-alpha.4 원문](methodology/UDRP-alpha.4.md) — 사용자 제공 전문. 방법론 후보 자체의 성능은 미검증.
-- [AI IV 연구 운영 표준 v0.3](RESEARCH_OPERATING_STANDARD.md) — 각 꼭지의 기존 성과·데이터/API 발굴 및 감사, 실시간/당일 정보 최신성, 회차 기록과 방법론 개선 규칙. 2026-12-27 도입 및 v0.2 중요도 비례/높은 공통 품질 하한, v0.3 A/B 독립 판단 원칙 추가; 실제 적용 효과는 후속 회차에서 검증.
+- [AI IV 연구 운영 표준 v0.6](RESEARCH_OPERATING_STANDARD.md) — 각 꼭지의 기존 성과·데이터/API 발굴 및 감사, 실시간/당일 정보 최신성, 회차 기록과 방법론 개선 규칙. 2026-12-27 도입 및 v0.2 중요도 비례/높은 공통 품질 하한, v0.3 A/B 독립 판단 원칙 추가; 실제 적용 효과는 후속 회차에서 검증.
 
 ## GitHub 정본 신규 회차
 
@@ -100,6 +100,8 @@
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_MULTI_LEG_RETEST_EXIT_R3D4S4_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_MULTI_LEG_RETEST_EXIT_R3D4S4_v0.1_20261228.md) | S4 — 사전등록 9a071f4, 63 blob/194,987 유효행/62 종목(새38), 2,932 기회/462+132 replays, VCP2 순익 +.409 vs −.350%, retest 열위, 20봉/HL trail 후보, 244 prefix/5 fixture/반복 동일; 공식 FSC·FDR 최신 source audit, 외부 VCP ledger 144 산술/시점 반례. [관측](empirical-validation/R3D4S4_MULTI_LEG_OBSERVATIONS_v0.1.json)·[방법](empirical-validation/R3D4S4_MULTI_LEG_METHOD_v0.1.mjs). 신규 시간 OOS/한국/API 실제 접근·실거래 0. |
 
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_KR_FLOW_TIMING_R3D4S5A_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_KR_FLOW_TIMING_R3D4S5A_v0.1_20261228.md) | S5A — 최근 국내 수급/종가 자료 100 CSV, 날짜·결측 반례, 41일 65,783 종목일 실제 진단. 수정 등록 및 사후 품질 민감도 분리, 외국인/기관/가격 위치 시장별 증분, 독립 확증/거래전략 미검증. [집계](empirical-validation/R3D4S5A_KR_FLOW_OBSERVATIONS_v0.1.json)·[방법](empirical-validation/R3D4S5A_KR_FLOW_METHOD_v0.1.mjs). |
+
+| 2026-12-28 | [R0-SL1 연구 자체의 자가발전](methodology/AI_INVESTMENT_OFFICE_RESEARCH_SELF_IMPROVEMENT_R0SL1_v0.1_20261228.md) | 실제 이전 5 관측기록을 재집계: 111→63 unique SHA, S5A 날짜/분모·미래 결측, 시도·거래 원장 15/15 및 synthetic 14/14, repeat 동일. DVC/Pandera/MLflow 8 파일 D2 및 Dwork/SRE D1. [관측](methodology/R0SL1_RESEARCH_SELF_IMPROVEMENT_OBSERVATIONS_v0.1.json)·[방법](methodology/RESEARCH_SELF_IMPROVEMENT_AUDIT_v0.1.mjs)·[활성 개선 원장](methodology/RESEARCH_LESSONS.md). v0.6 시험 적용, 실제 효율/경제성·독립 미래 성능 미검증. |
 
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
