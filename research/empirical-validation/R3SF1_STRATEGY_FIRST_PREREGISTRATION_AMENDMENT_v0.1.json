@@ -1,0 +1,32 @@
+{
+  "id": "R3-SF1-A1",
+  "prior": "c030fcd2772774d69c52b18a57ed70b3e5c8d4d3",
+  "motivation": "source metadata/header/first/mid/last probe after original prereg revealed all 3 25-grid files actually run through 202312 (paper restricted to 201612). To exploit historical material, freeze secondary 201701–202312 check now before any policy performance calculation. No rules/parameters changed; raw first/mid/last rows visible during probe, not blinded/true forward OOS; separate same vintage chronological check; no promotion on basis solely of this.",
+  "secondary": {
+    "start": 201701,
+    "end": 202312,
+    "carryState": "run identical continuous policies from primary onward, report slice separately using start wealth reset only for metrics; allocation/drift/boundary preserved"
+  },
+  "primaryUnchanged": {
+    "warmupStart": 197310,
+    "evalStart": 197410,
+    "end": 201612,
+    "eras": [
+      [
+        "1974-89",
+        197410,
+        198912
+      ],
+      [
+        "1990-03",
+        199001,
+        200312
+      ],
+      [
+        "2004-16",
+        200401,
+        201612
+      ]
+    ]
+  }
+}
