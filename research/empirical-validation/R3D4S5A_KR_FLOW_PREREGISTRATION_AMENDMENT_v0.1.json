@@ -1,0 +1,181 @@
+{
+  "parent": "3568ddc5753555a753df47abc675dac144618eba",
+  "reason": "Original full contiguous archive gate failed before any return calculations. 53/100 folder/asof mismatches, 90 unique headers, 10 missing calendar sessions, 3 conflicting duplicates, five dates with 2529 invalid rows; original continuous 26-session window only 3 t dates even before row quality. Withdraw original primary as planned; no imputation.",
+  "calendar": {
+    "source": "data/korea-sectors-latest.json same upstream, internal cross-check not independent official",
+    "sha": "5de504b2d09b8899facbf1bff34e1c03d847bb6a",
+    "missing": [
+      "2026-07-31",
+      "2026-09-08",
+      "2026-09-14",
+      "2026-09-21",
+      "2026-09-28",
+      "2026-10-06",
+      "2026-10-12",
+      "2026-11-04",
+      "2026-11-09",
+      "2026-11-16"
+    ],
+    "conflicts": [
+      "2026-09-23",
+      "2026-10-02",
+      "2026-10-08"
+    ],
+    "duplicates": [
+      [
+        "2026-09-07",
+        [
+          {
+            "folder": "2026-09-04",
+            "sha": "211b8b6d537bb0dfed8452e5d4768d3d70139ec7"
+          },
+          {
+            "folder": "2026-09-07",
+            "sha": "211b8b6d537bb0dfed8452e5d4768d3d70139ec7"
+          }
+        ]
+      ],
+      [
+        "2026-09-11",
+        [
+          {
+            "folder": "2026-09-10",
+            "sha": "dad01d78e90d66b613449fa58f775c2714d36e16"
+          },
+          {
+            "folder": "2026-09-11",
+            "sha": "dad01d78e90d66b613449fa58f775c2714d36e16"
+          }
+        ]
+      ],
+      [
+        "2026-09-18",
+        [
+          {
+            "folder": "2026-09-17",
+            "sha": "c32f0b7c950b47e2947ef5de557967b02033dea9"
+          },
+          {
+            "folder": "2026-09-18",
+            "sha": "c32f0b7c950b47e2947ef5de557967b02033dea9"
+          }
+        ]
+      ],
+      [
+        "2026-09-23",
+        [
+          {
+            "folder": "2026-09-22",
+            "sha": "f60ce3029256f679c5f11d83ef20dec5ce168744"
+          },
+          {
+            "folder": "2026-09-23",
+            "sha": "7178a79a42cbdb005c2a86d623d631ad47498eb2"
+          }
+        ]
+      ],
+      [
+        "2026-10-02",
+        [
+          {
+            "folder": "2026-10-01",
+            "sha": "eb5d21fff665079b61450a2fc11c51c3f9b9f926"
+          },
+          {
+            "folder": "2026-10-02",
+            "sha": "a62e0939f580c3f9e8a4415fdc1d947d9ad937cc"
+          }
+        ]
+      ],
+      [
+        "2026-10-08",
+        [
+          {
+            "folder": "2026-10-07",
+            "sha": "a2c95e709a9370c36df875ada96d86bfd818ab50"
+          },
+          {
+            "folder": "2026-10-08",
+            "sha": "ea2312c434386ab9a3a01787592c16fd2bfeddbc"
+          }
+        ]
+      ],
+      [
+        "2026-10-16",
+        [
+          {
+            "folder": "2026-10-15",
+            "sha": "f3cf1d8fa3c4c1add6233fe935b581f2ff608b43"
+          },
+          {
+            "folder": "2026-10-16",
+            "sha": "f3cf1d8fa3c4c1add6233fe935b581f2ff608b43"
+          }
+        ]
+      ],
+      [
+        "2026-11-06",
+        [
+          {
+            "folder": "2026-11-05",
+            "sha": "72ac4d4601889d4247f8bafefb11e47c7cc62474"
+          },
+          {
+            "folder": "2026-11-06",
+            "sha": "72ac4d4601889d4247f8bafefb11e47c7cc62474"
+          }
+        ]
+      ],
+      [
+        "2026-11-13",
+        [
+          {
+            "folder": "2026-11-12",
+            "sha": "ea0f5cdefacec743a0988c83ffd1672df3715e11"
+          },
+          {
+            "folder": "2026-11-13",
+            "sha": "ea0f5cdefacec743a0988c83ffd1672df3715e11"
+          }
+        ]
+      ],
+      [
+        "2026-11-19",
+        [
+          {
+            "folder": "2026-11-18",
+            "sha": "93fa5699a9047384fa39af28c8d2d95e61fb826f"
+          },
+          {
+            "folder": "2026-11-19",
+            "sha": "93fa5699a9047384fa39af28c8d2d95e61fb826f"
+          }
+        ]
+      ]
+    ],
+    "rule": "deduplicate identical sha by as-of, quarantine all differing sha, use exact calendar indices; require preceding 5 sessions t-4..t, price t-5, and t+1,t+2,t+6. Missing future endpoints excluded, no rollover; missing intermediate future is flagged, no jumps sensitivity for it."
+  },
+  "revised": {
+    "signal": "5d net foreign buying F_pos=f5>0, F_neg=f5<0; strong F_hi=f5>0 and f5/sum(abs(f1 last5))>=0.5; F_lo analogue <=-0.5; require exact f5=sum(f1 last5), I consistency i5=sum(i1 last5), finite positive past prices, stable board; daily missing row excludes. Denom>0. No use of future returns to assign groups/rank. Retain I_pos=i5>0, I_neg=i5<0, price P_up close(t)>close(t-5); group combinations and same-day board comparators.",
+    "groups": [
+      "ALL",
+      "Fpos",
+      "Fneg",
+      "Fhi",
+      "Flo",
+      "Ipos",
+      "Pup",
+      "Pnotup",
+      "Ipos_Pup",
+      "Ipos_Pnotup",
+      "Fpos_Ipos",
+      "Fhi_Ipos",
+      "Fhi_Ipos_Pup",
+      "Fhi_Ipos_Pnotup",
+      "Flo_Ineg",
+      "Flo_Ineg_Pup"
+    ],
+    "comparison": "Ipos_Pup vs Pup and Fhi_Ipos_Pup vs Ipos_Pup; same for Pnotup. Primary descriptive 5-session return, positive net hit, equal-weight board-date means, excess vs matched baseline; first 59 calendar sessions vs later, KOSPI/KOSDAQ separately, no repeated tuning. Report coverage and checks. 1-day secondary. Use same t universe for horizons with future endpoints; separately missing outcome count; sensitivity exclude >35% observed daily jumps only in fully observed intermediate period, note conditional.",
+    "sourceLimit": "No OHLCV, capitalization, turnover, corporate actions; no small-cap inference; possible source revision/vintage unknown, not true backtest. Nonindependent dates and overlapping holdings."
+  }
+}
