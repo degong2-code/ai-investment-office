@@ -431,3 +431,19 @@
 | EXEC-15 | [charlieyanhx/exitkit](https://github.com/charlieyanhx/exitkit/tree/f265f773d185c812854c48f179f8df2b8fc8a2aa) | D2 MIT percentage/trailing exit |
 | EXEC-16 | [yuyongkim/probably-alpha](https://github.com/yuyongkim/probably-alpha/tree/e6501b38e2a82e21677013471f6e117921d1bbfb) | D1 README code/license unresolved |
 | EXEC-17 | [val1813/whichfirst](https://github.com/val1813/whichfirst/tree/6cdcd973783c3fe69044f74d06e9ac48e8c745c2) | D1 MIT ambiguity set; code search fail |
+
+## R3-D4c-2 추가 — 체결/비용·검증 (2026-12-28)
+
+[보고서](../empirical-validation/AI_INVESTMENT_OFFICE_EXECUTION_VALIDATION_R3D4C2_v0.1_20261228.md) / [진단·원천 핀/검색기록](../empirical-validation/R3D4C2_EXECUTION_DIAGNOSTICS_v0.1.json). 실제 엔진/권리/API 실행 0. 기존 EXEC-01/04/07/08/12를 교차감사(정확한 커밋은 JSON). 새/변경 asset:
+
+| ID | 원천·핀 | 판단 |
+|---|---|---|
+| EXEC-18 | [purgedcv](https://github.com/eslazarev/purged-cross-validation/tree/52b4f640245be8a527473c960104eb30d6121f62) | D2 MIT, _purge half-open/disjoint, walk-forward, PBO strict/average tie, DSR/PSR; 조건부 부분 재사용 우선. 실제 시행/라벨 availability/단위 및 dependency 권리 검증 필요 |
+| EXEC-19 | [pypbo](https://github.com/esvhd/pypbo/tree/4d723f06498267a2a6280cb9d7d5649348e961d1) | D2 GPL3 average ranks inclusive; 참조만 |
+| EXEC-20 | [skill-backtest-overfit](https://github.com/quantskills/skill-backtest-overfit/tree/c6c01622193d85340e156bd6fc5c16f1808f8a01) | D2 GPL3 PBO max tie rank/DSR fallback/자동 판정, AI workflow 참고만. Claude Pro 단독 계산/자동 승인 금지 |
+| EXEC-21 | [KRX 현행](https://regulation.krx.co.kr/contents/RGL/03/03010100/RGL03010100T3.jsp) / [2023 호가단위 시행 안내](https://www.hanwhawm.com/main/common/common_file/fileView.cmd?category=1&dir=notice%2F2023%2F01&file=20230112092954506.pdf&store=20230112092954506.pdf) | D1 2023-01-25 effective tick, date+instrument+venue rule table, prior KOSDAQ/특수상품 미확인 |
+| EXEC-22 | [세법 2026](https://www.law.go.kr/lsInfoP.do?lsiSeq=282431&viewCls=lsRvsDocInfoR) / [NABO](https://korea.nabo.go.kr/board/file/down.do?fid=33319156#page=421) | D1 2022–26 한국 일반 주식 sell tax, KOSPI 농특세 포함; 실제 brokerage fee separate |
+| EXEC-23 | [SEC §31](https://www.sec.gov/rules-regulations/fee-rate-advisories/2026-2) / [FINRA TAF 4Q pause](https://www.sec.gov/files/rules/sro/finra/2026/34-106409.pdf#page=1) | D1 effective dates; 실제 소비자 pass-through 및 후속 공지 미확인 |
+| EXEC-24 | [PBO](https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf) / [DSR](https://davidhbailey.com/dhbpapers/deflated-sharpe.pdf) | D1 논문 원문, PBO/DSR 시간순 OOS 보완 및 trial ledger; 실제 경제성 근거 아님 |
+
+KIS period FID_ORG_ADJ_PRC=0 수정 설명; daily endpoint/legacy 상충 → endpoint·TR ID별 raw split test. REST/WS actual capture·fees/rights 필요. LEAN generic Base customs EndTime 시간/always-open fallback/ImmediateFillModel, KIS runtime latest 미핀; D2 조건부 원천 가설 및 P0 trace 필수. 실제 시장 성과와 독립 arithmetic 18/18 분리. 

@@ -220,6 +220,8 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [D4c-1 실제 거래정책](../research/empirical-validation/AI_INVESTMENT_OFFICE_TRADE_POLICY_R3D4C1_v0.1_20261228.md) — B 상태별 feasible action(관망/신규진입/보유/감축/청산/재진입)과 거래가격·시각·실행/위험/비용 별도. A-only/B-only/A+B 및 고정 entry/exit ablation. 승률·손익비·순기대·하방·불확실성, 장벽 순서 미확정/갭·체결·부분청산·OCO·종가 신호 시차 P0. 최초/수정 발표 별도 유지. 13/13 합성 산술, 15 repo 71/78 files. KIS 공개 전략 DSL/LEAN 연동 우선 참고 후보이되 generator 일봉 종가 SL(장중 stop 아님), 3 tick bands 현행 KRX 표 불일치, 수정주가/시점/fee·latest image/권리 검증 필요. 경제성과 미검증, 실제 승인·정책 수치 미확정. D4c-2/M2b 공동 후속.
 
+[D4c-2 체결·시변 비용·과최적화 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_EXECUTION_VALIDATION_R3D4C2_v0.1_20261228.md) — KIS PythonData EndTime=Time 및 Base/USA generic NY always-open fallback·ImmediateFillModel 조건부 경로, 일반 Equity와 구분; 실제 image/TZ/체결 trace 필요. KRX 2023-01-25 tick 및 연도별 세금, US SEC/FINRA effective fees, endpoint별 수정/원주가/FeeModel 통화 gate. 18/18 독립 합성: close vs next-open +2.514/−.852%, 2025→2026 비용 후 부호 반전, 승률 vs 기회당 순수익, purged split 및 PBO tie 0/100/0%, DSR/240회 영가설·A/B factorial. 8 repo 80/90 파일 조회(78 고유); purgedcv MIT split/metrics 조건부 후보, AI skill GPL3 방법 참조. 실제 경제효과·실응답·엔진 실행·권리 미검증. D4c-3 수용 조건(별도 승인·데이터 gate) 및 M2b 기업노출/최초·수정 event impact 공동 후속.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
