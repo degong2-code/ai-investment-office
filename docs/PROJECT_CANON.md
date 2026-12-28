@@ -222,6 +222,10 @@ R5: 정식 개발 사양 및 V1.0 수용 테스트 승격. 미해결 중대한 �
 
 [D4c-2 체결·시변 비용·과최적화 감사](../research/empirical-validation/AI_INVESTMENT_OFFICE_EXECUTION_VALIDATION_R3D4C2_v0.1_20261228.md) — KIS PythonData EndTime=Time 및 Base/USA generic NY always-open fallback·ImmediateFillModel 조건부 경로, 일반 Equity와 구분; 실제 image/TZ/체결 trace 필요. KRX 2023-01-25 tick 및 연도별 세금, US SEC/FINRA effective fees, endpoint별 수정/원주가/FeeModel 통화 gate. 18/18 독립 합성: close vs next-open +2.514/−.852%, 2025→2026 비용 후 부호 반전, 승률 vs 기회당 순수익, purged split 및 PBO tie 0/100/0%, DSR/240회 영가설·A/B factorial. 8 repo 80/90 파일 조회(78 고유); purgedcv MIT split/metrics 조건부 후보, AI skill GPL3 방법 참조. 실제 경제효과·실응답·엔진 실행·권리 미검증. D4c-3 수용 조건(별도 승인·데이터 gate) 및 M2b 기업노출/최초·수정 event impact 공동 후속.
 
+[R3-D4c-3A 역사 실자료 대입](../research/empirical-validation/AI_INVESTMENT_OFFICE_HISTORICAL_REPLAY_R3D4C3A_v0.1_20261228.md) — 사용자 확정 대량 역사자료 반복 검증. 17 ETF+12 미국 주식 2006–2017 수정 OHLC 6,032 asset-policy-period-cost, 86,507 자산×관측간격, 11 규칙+2 baseline(13)·4 비용·3 부분+전체. 32 data blobs(29+3 mirror SHA)·3 이상일 제외 및 다음 관측일 거래차단/377 native sensitivity. 10bp full: ETF buyhold 7.60% CAGR/46.78% MDD, SMA50/200 6.58/17.00, RSI40/60 2.78/40.25 승률76.66%; ETF MACD 0→25bp +2.25→−2.87%. 0/22 규칙 buyhold CAGR 초과, MDD 감소 22/22(노출 다름), 사후 exposure matched 별도. 실제 데이터 제한 실증 D3 자체 계산; survivor 편향·수정가·결측·retrospective·실행/권리 제한, true OOS/실거래 및 A/A+B 성과 미검증. 다음 D4c-3B 확대·raw/PIT/권리와 M2b 최초·수정 event-time 동급.
+
+**사용자 확정 역사 실증 운영 원칙:** 가능할 때 개별 전략 가설을 수많은 실제 역사자료에 대입하여 시간순·기간/국면·비용·노출/위험·비교군별 성과를 누적 검증한다. 합성 테스트는 구현/오류검증이며 실제 성과 근거가 아니다. 명확한 gate를 통과한 범위에서 실증하고, 데이터 사용권/정확성/시점이 부족한 분야의 결과는 조건부로 표시. 최종 전망·현재 거래 판단은 최신 원자료 별도 필요. A, B, A+B 및 최초/수정 발표에 모두 적용.
+
 ## 14. 주요 근거 (공식 원문 중심)
 
 - Claude Agent SDK 구독 사용 안내: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan

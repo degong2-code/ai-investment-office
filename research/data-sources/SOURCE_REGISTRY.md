@@ -447,3 +447,16 @@
 | EXEC-24 | [PBO](https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf) / [DSR](https://davidhbailey.com/dhbpapers/deflated-sharpe.pdf) | D1 논문 원문, PBO/DSR 시간순 OOS 보완 및 trial ledger; 실제 경제성 근거 아님 |
 
 KIS period FID_ORG_ADJ_PRC=0 수정 설명; daily endpoint/legacy 상충 → endpoint·TR ID별 raw split test. REST/WS actual capture·fees/rights 필요. LEAN generic Base customs EndTime 시간/always-open fallback/ImmediateFillModel, KIS runtime latest 미핀; D2 조건부 원천 가설 및 P0 trace 필수. 실제 시장 성과와 독립 arithmetic 18/18 분리. 
+
+## R3-D4c-3A 역사자료 실증 1차 (2026-12-28)
+
+[원문](../empirical-validation/AI_INVESTMENT_OFFICE_HISTORICAL_REPLAY_R3D4C3A_v0.1_20261228.md) / [원천 SHA·진단](../empirical-validation/R3D4C3A_HISTORICAL_REPLAY_AGGREGATES_v0.1.json) — 실제 historical adjusted OHLC 제한 replay 29 자산/6,032 tests, 원시 데이터 재배포 없음. 현재 시장 데이터/원주가 및 실행 적합성 미검증.
+
+| ID | 원천 | 판단 |
+|---|---|---|
+| HIST-01 | [Kaggle Boris](https://www.kaggle.com/borismarjanovic/price-volume-data-for-all-us-stocks-etfs/) / [masaok pinned mirror](https://github.com/masaok/kaggle-boris-huge-stock-market-dataset/tree/3397c3fddd868ddf3d6539c302771dba2ccc788d) / [neo pinned mirror](https://github.com/neo-zhao/CMSC320_Final_Tutorial_Huge_Stock_Market_Dataset/tree/8c717d3e937d247f7c64918880b7e2cf49df280a) | 제공자 CC0 소유 주장, 29 primary files 실제 조회+3 mirror 동일 SHA, 2017-11-10 종료, split/dividend adjusted. 3 anomaly dates, survivorship·raw/권리 제한. 제한된 연구 only, 현행 자료 대체 불가 |
+| HIST-02 | [Johnbrick123/sp500-data](https://github.com/Johnbrick123/sp500-data/tree/581cba13dd68e3aaa2f742123ab54b0eafed9e8c) | D1 README PIT membership/CRSP/vendor 조합 및 cross-check 접근, 원천 권리/정지 carry/raw basis 재검증 전 데이터 채택 유보 |
+| HIST-03 | [Shiller data package](https://github.com/datasets/s-and-p-500/tree/397ffa818ccd9aa0fc50094b624488d04f0a31a7) / [French industry daily](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library/det_10_ind_port.html) | D1 월평균/산업 수익률 비교군, actual OHLC/미래 시점 실행 불가; 원천 권리/PIT 별도 |
+| HIST-04 | [KRX Open API](https://openapi.krx.co.kr/contents/OPP/INFO/service/OPPINFO004.cmd) / [historical](https://data.krx.co.kr/contents/RDC/DATAINFO/sub/historical.jsp) / [license](https://openapi.krx.co.kr/contents/OPP/DATA/OPPDATA004.jsp) | D1 2010~일별 일부·유료 historical order/trade/수급, 실제 권리/응답 및 PIT universe gate; KIS REST/WS 보완 |
+| HIST-05 | [Alpaca v2](https://docs.alpaca.markets/us/v1.4.2/reference/stockbarsingle-1) / [v3](https://docs.alpaca.markets/us/reference/stockv3bars) | D1 raw/adjusted 정책·feed/endpoints 별도, API 실제 승인/시각·coverage 후 최근 기간 시험 |
+| HIST-06 | [SEC EDGAR bulk APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | D1 companyfacts/submissions bulk PIT accession·filing acceptance join, raw adjusted 가격 데이터와 A 독립 검증; 실제 bulk 대입 후 확정 |
