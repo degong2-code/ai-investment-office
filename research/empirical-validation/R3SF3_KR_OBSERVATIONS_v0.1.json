@@ -1,0 +1,928 @@
+{
+  "source": "한국주식데이터(aikstockdata.com) — 원천: 금융위원회 공공데이터포털",
+  "license": "aiksd-public-1.1; noncommercial attributed analysis only; upstream licensing notice differs official 2026-12-28 KOGL1 and mirror states KOGL4; no raw data republication or actual operational use",
+  "sourceSnapshot": "20261228-181352",
+  "dataDate": "20261224",
+  "sources": [
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "rows": 1714,
+      "valid": 1714,
+      "missingCalendar": 0,
+      "breaks": 0,
+      "baseChanges": 0,
+      "sha1VisibleText": "ddd2d62db6c3ae6a59d0ba80c96303b52b21c980",
+      "bytes": 95074,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/005930_history.json"
+    },
+    {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "rows": 1714,
+      "valid": 1714,
+      "missingCalendar": 0,
+      "breaks": 0,
+      "baseChanges": 0,
+      "sha1VisibleText": "35e709f78f79b1e15f1da558e91780c3d9a3e43b",
+      "bytes": 98155,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/000660_history.json"
+    },
+    {
+      "code": "005380",
+      "name": "현대차",
+      "rows": 1714,
+      "valid": 1714,
+      "missingCalendar": 0,
+      "breaks": 0,
+      "baseChanges": 0,
+      "sha1VisibleText": "4ab3f699ca013f755ca7f06ce232dcd0dd5d469e",
+      "bytes": 97847,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/005380_history.json"
+    },
+    {
+      "code": "105560",
+      "name": "KB금융",
+      "rows": 1712,
+      "valid": 1712,
+      "missingCalendar": 2,
+      "breaks": 0,
+      "baseChanges": 0,
+      "sha1VisibleText": "2c9532ae8e6abd53d95785f4f59c6c1d1fc5f4d3",
+      "bytes": 93279,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/105560_history.json"
+    },
+    {
+      "code": "035420",
+      "name": "NAVER",
+      "rows": 1714,
+      "valid": 1714,
+      "missingCalendar": 0,
+      "breaks": 0,
+      "baseChanges": 0,
+      "sha1VisibleText": "3d5f69df2626742426b7f12e446757d30e86cac8",
+      "bytes": 97944,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/035420_history.json"
+    },
+    {
+      "code": "051910",
+      "name": "LG화학",
+      "rows": 1712,
+      "valid": 1712,
+      "missingCalendar": 2,
+      "breaks": 0,
+      "baseChanges": 0,
+      "sha1VisibleText": "20153b380dfb5e9f0e3e540ffb0c6802397c0a1f",
+      "bytes": 97441,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/051910_history.json"
+    },
+    {
+      "code": "060250",
+      "name": "NHN KCP",
+      "rows": 1712,
+      "valid": 1712,
+      "missingCalendar": 2,
+      "breaks": 1,
+      "baseChanges": 0,
+      "sha1VisibleText": "3d9f88a57284bec731ce373ef536c5a39128af99",
+      "bytes": 90640,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/060250_history.json"
+    },
+    {
+      "code": "036930",
+      "name": "주성엔지니어링",
+      "rows": 1714,
+      "valid": 1714,
+      "missingCalendar": 0,
+      "breaks": 0,
+      "baseChanges": 0,
+      "sha1VisibleText": "0a0965ab4da18532d85eb63299d261cb6f844cfa",
+      "bytes": 90926,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/036930_history.json"
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "rows": 1712,
+      "valid": 1712,
+      "missingCalendar": 2,
+      "breaks": 0,
+      "baseChanges": 0,
+      "sha1VisibleText": "061d2725d2a3375e68fbe2e80b08d72a0bccfbda",
+      "bytes": 89993,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/053800_history.json"
+    },
+    {
+      "code": "078340",
+      "name": "컴투스",
+      "rows": 1712,
+      "valid": 1712,
+      "missingCalendar": 2,
+      "breaks": 0,
+      "baseChanges": 0,
+      "sha1VisibleText": "4d391993fc468fe3a0ca56709844b70bf73d0d32",
+      "bytes": 91638,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/078340_history.json"
+    },
+    {
+      "code": "041510",
+      "name": "에스엠",
+      "rows": 1714,
+      "valid": 1714,
+      "missingCalendar": 0,
+      "breaks": 0,
+      "baseChanges": 0,
+      "sha1VisibleText": "9350f099398c4f621cb0535c755a32b207d63ec3",
+      "bytes": 92201,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/041510_history.json"
+    },
+    {
+      "code": "247540",
+      "name": "에코프로비엠",
+      "rows": 1710,
+      "valid": 1710,
+      "missingCalendar": 4,
+      "breaks": 1,
+      "baseChanges": 1,
+      "sha1VisibleText": "7da433729605f665e16f4ff7af0ee98fb624059d",
+      "bytes": 99130,
+      "baseChecked": "20251118",
+      "period": [
+        "20200102",
+        "20261224"
+      ],
+      "snapshot": "20261228-181352",
+      "url": "https://aikstockdata.com/data/public/s/247540_history.json"
+    }
+  ],
+  "calendar": 1714,
+  "rows": 20554,
+  "missingCalendar": 14,
+  "preCount": 682,
+  "repeat": true,
+  "checks": {
+    "passed": 342,
+    "n": 342
+  },
+  "eligibility": {
+    "early": {
+      "sessions": 11124,
+      "featureEligible": 11002,
+      "missingHistory": 0,
+      "eventHistory": 122,
+      "baseCoverage": 0,
+      "base": 409
+    },
+    "recent_unverified": {
+      "sessions": 5472,
+      "featureEligible": 4896,
+      "missingHistory": 576,
+      "eventHistory": 0,
+      "baseCoverage": 0,
+      "base": 186
+    },
+    "base_checked": {
+      "sessions": 3252,
+      "featureEligible": 2463,
+      "missingHistory": 8,
+      "eventHistory": 61,
+      "baseCoverage": 720,
+      "base": 87
+    }
+  },
+  "metricColumns": [
+    "signals",
+    "closed",
+    "win",
+    "mean net return",
+    "payoff",
+    "mean R after friction",
+    "sequential closed",
+    "sequential win",
+    "sequential mean",
+    "known sleeve-day exposure",
+    "sequential unresolved"
+  ],
+  "metrics": {
+    "ALL|2|ALL|0.003": {
+      "BASE": [
+        682,
+        109,
+        0.4678899083,
+        0.0133942131,
+        1.6531481649,
+        0.1231945477,
+        66,
+        0.4696969697,
+        0.0185043292,
+        0.0572978893,
+        5
+      ],
+      "PRICE": [
+        129,
+        42,
+        0.4047619048,
+        0.0109005516,
+        1.9860567795,
+        0.0955812564,
+        32,
+        0.375,
+        0.0075248063,
+        0.0273297491,
+        3
+      ],
+      "VOL_DRY_EXPAND": [
+        50,
+        9,
+        0.3333333333,
+        0.0101819141,
+        2.8127320536,
+        0.1268967815,
+        9,
+        0.3333333333,
+        0.0101819141,
+        0.0074671446,
+        1
+      ],
+      "PRICE_EXPAND": [
+        57,
+        19,
+        0.3684210526,
+        0.0053951821,
+        1.9807508169,
+        0.0423380758,
+        18,
+        0.3333333333,
+        -0.003090499,
+        0.0152329749,
+        1
+      ],
+      "FULL": [
+        26,
+        6,
+        0.3333333333,
+        0.0178316083,
+        3.2242179996,
+        0.2119032004,
+        6,
+        0.3333333333,
+        0.0178316083,
+        0.0044802867,
+        1
+      ]
+    },
+    "ALL|1|ALL|0.003": {
+      "BASE": [
+        682,
+        159,
+        0.4968553459,
+        0.0159687655,
+        1.5677694134,
+        0.1639762926,
+        87,
+        0.4942528736,
+        0.0157931964,
+        0.0709378734,
+        5
+      ],
+      "PRICE": [
+        129,
+        54,
+        0.4259259259,
+        0.0154479345,
+        1.995555409,
+        0.1726500135,
+        42,
+        0.4285714286,
+        0.0141039318,
+        0.0322580645,
+        2
+      ],
+      "VOL_DRY_EXPAND": [
+        50,
+        13,
+        0.6153846154,
+        0.0170871055,
+        1.0011274561,
+        0.2272307284,
+        12,
+        0.5833333333,
+        -0.0005626406,
+        0.0086121067,
+        1
+      ],
+      "PRICE_EXPAND": [
+        57,
+        22,
+        0.5,
+        0.0108350637,
+        1.2896112386,
+        0.1461398818,
+        21,
+        0.4761904762,
+        0.0041446363,
+        0.0163779371,
+        1
+      ],
+      "FULL": [
+        26,
+        8,
+        0.625,
+        0.0312359984,
+        1.1886163515,
+        0.3805758434,
+        8,
+        0.625,
+        0.0312359984,
+        0.0046794106,
+        1
+      ]
+    },
+    "ALL|2|ALL|0.006": {
+      "BASE": [
+        682,
+        109,
+        0.4678899083,
+        0.0103942131,
+        1.5170657092,
+        0.0885226755,
+        66,
+        0.4696969697,
+        0.0155043292,
+        0.0572978893,
+        5
+      ],
+      "PRICE": [
+        129,
+        42,
+        0.4047619048,
+        0.0079005516,
+        1.8239039614,
+        0.0566736048,
+        32,
+        0.375,
+        0.0045248063,
+        0.0273297491,
+        3
+      ],
+      "VOL_DRY_EXPAND": [
+        50,
+        9,
+        0.3333333333,
+        0.0071819141,
+        2.5308921914,
+        0.0861506855,
+        9,
+        0.3333333333,
+        0.0071819141,
+        0.0074671446,
+        1
+      ],
+      "PRICE_EXPAND": [
+        57,
+        19,
+        0.3684210526,
+        0.0023951821,
+        1.8264590921,
+        0.0032072443,
+        18,
+        0.3333333333,
+        -0.006090499,
+        0.0152329749,
+        1
+      ],
+      "FULL": [
+        26,
+        6,
+        0.3333333333,
+        0.0148316083,
+        2.9528383372,
+        0.1676030027,
+        6,
+        0.3333333333,
+        0.0148316083,
+        0.0044802867,
+        1
+      ]
+    },
+    "early|2|ALL|0.003": {
+      "BASE": [
+        409,
+        90,
+        0.4222222222,
+        0.00680786,
+        1.6688101398,
+        0.0389273473,
+        56,
+        0.4464285714,
+        0.0139748325,
+        0.0859732489,
+        4
+      ],
+      "PRICE": [
+        89,
+        35,
+        0.3428571429,
+        0.0019870012,
+        2.0336237441,
+        -0.0422630026,
+        28,
+        0.3571428571,
+        0.0064526175,
+        0.0419746568,
+        2
+      ],
+      "VOL_DRY_EXPAND": [
+        36,
+        9,
+        0.3333333333,
+        0.0101819141,
+        2.8127320536,
+        0.1268967815,
+        9,
+        0.3333333333,
+        0.0101819141,
+        0.0131995776,
+        1
+      ],
+      "PRICE_EXPAND": [
+        41,
+        16,
+        0.375,
+        0.0138607105,
+        2.416341063,
+        0.1241647064,
+        15,
+        0.3333333333,
+        0.0042422618,
+        0.0217353045,
+        1
+      ],
+      "FULL": [
+        20,
+        6,
+        0.3333333333,
+        0.0178316083,
+        3.2242179996,
+        0.2119032004,
+        6,
+        0.3333333333,
+        0.0178316083,
+        0.0079197466,
+        1
+      ]
+    },
+    "recent_unverified|2|ALL|0.003": {
+      "BASE": [
+        186,
+        19,
+        0.6842105263,
+        0.0445927278,
+        1.3768465742,
+        0.5223549708,
+        10,
+        0.6,
+        0.0438695106,
+        0.0317982456,
+        1
+      ],
+      "PRICE": [
+        24,
+        7,
+        0.7142857143,
+        0.0554683038,
+        1.3331246814,
+        0.7848025516,
+        4,
+        0.5,
+        0.0150301277,
+        0.0131578947,
+        1
+      ],
+      "VOL_DRY_EXPAND": [
+        9,
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        0,
+        0
+      ],
+      "PRICE_EXPAND": [
+        11,
+        3,
+        0.3333333333,
+        -0.039754303,
+        0.5669143282,
+        -0.3940706209,
+        3,
+        0.3333333333,
+        -0.039754303,
+        0.0107821637,
+        0
+      ],
+      "FULL": [
+        4,
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        0,
+        0
+      ]
+    },
+    "base_checked|2|ALL|0.003": {
+      "BASE": [
+        87,
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        0,
+        0
+      ],
+      "PRICE": [
+        16,
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        0,
+        0
+      ],
+      "VOL_DRY_EXPAND": [
+        5,
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        0,
+        0
+      ],
+      "PRICE_EXPAND": [
+        5,
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        0,
+        0
+      ],
+      "FULL": [
+        2,
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        0,
+        0
+      ]
+    },
+    "base_checked|1|ALL|0.003": {
+      "BASE": [
+        87,
+        4,
+        0.5,
+        0.0609161924,
+        2.3414021145,
+        0.5721876779,
+        4,
+        0.5,
+        0.0609161924,
+        0.0116851169,
+        0
+      ],
+      "PRICE": [
+        16,
+        1,
+        1,
+        0.2273571429,
+        null,
+        1.9739534884,
+        1,
+        1,
+        0.2273571429,
+        0.0024600246,
+        0
+      ],
+      "VOL_DRY_EXPAND": [
+        5,
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        0,
+        0
+      ],
+      "PRICE_EXPAND": [
+        5,
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        0,
+        0
+      ],
+      "FULL": [
+        2,
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        0,
+        0
+      ]
+    },
+    "ALL|2|KOSPI|0.003": {
+      "BASE": [
+        377,
+        86,
+        0.476744186,
+        0.0106042913,
+        1.5180433339,
+        0.087040485
+      ],
+      "PRICE": [
+        74,
+        33,
+        0.3333333333,
+        -0.0020457742,
+        1.879085803,
+        -0.0672934687
+      ],
+      "VOL_DRY_EXPAND": [
+        18,
+        6,
+        0.1666666667,
+        -0.0171405769,
+        1.2793586937,
+        -0.2895208911
+      ],
+      "PRICE_EXPAND": [
+        28,
+        14,
+        0.2142857143,
+        -0.0321785357,
+        0.7797775519,
+        -0.4291455462
+      ],
+      "FULL": [
+        9,
+        3,
+        0,
+        -0.0291636793,
+        null,
+        -0.5359257259
+      ]
+    },
+    "ALL|2|KOSDAQ|0.003": {
+      "BASE": [
+        305,
+        23,
+        0.4347826087,
+        0.0238260948,
+        2.1501686148,
+        0.2583793039
+      ],
+      "PRICE": [
+        55,
+        9,
+        0.6666666667,
+        0.0583704128,
+        1.8863815205,
+        0.6927885815
+      ],
+      "VOL_DRY_EXPAND": [
+        32,
+        3,
+        0.6666666667,
+        0.064826896,
+        1.6138958265,
+        0.9597321267
+      ],
+      "PRICE_EXPAND": [
+        29,
+        5,
+        0.8,
+        0.1106015918,
+        1.8336874717,
+        1.3624922172
+      ],
+      "FULL": [
+        17,
+        3,
+        0.6666666667,
+        0.064826896,
+        1.6138958265,
+        0.9597321267
+      ]
+    }
+  },
+  "primeStates": {
+    "BASE": {
+      "closed": 109,
+      "no_entry_gap": 287,
+      "no_entry_risk": 268,
+      "unresolved_boundary": 10,
+      "no_entry_right_edge": 3,
+      "unresolved_missing": 2,
+      "unresolved_event": 2,
+      "no_entry_missing": 1
+    },
+    "PRICE": {
+      "closed": 42,
+      "no_entry_gap": 47,
+      "unresolved_boundary": 3,
+      "no_entry_risk": 35,
+      "unresolved_event": 2
+    },
+    "VOL_DRY_EXPAND": {
+      "closed": 9,
+      "no_entry_gap": 21,
+      "no_entry_risk": 19,
+      "unresolved_event": 1
+    },
+    "PRICE_EXPAND": {
+      "closed": 19,
+      "no_entry_risk": 19,
+      "no_entry_gap": 18,
+      "unresolved_event": 1
+    },
+    "FULL": {
+      "closed": 6,
+      "no_entry_gap": 9,
+      "no_entry_risk": 10,
+      "unresolved_event": 1
+    }
+  },
+  "recentRejectionPosthoc": {
+    "baseCandidates": 87,
+    "gapLostPivot": 24,
+    "gapTooExtended": 30,
+    "riskBelow2": 0,
+    "riskAbove12": 33,
+    "other": 0
+  },
+  "exits": {
+    "BASE": {
+      "time": 69,
+      "target": 17,
+      "stop": 20,
+      "gap_target": 2,
+      "gap_stop": 1
+    },
+    "FULL": {
+      "stop": 2,
+      "time": 2,
+      "target": 2
+    }
+  },
+  "worstHoldPFBusyUnresolved": {
+    "BASE": [
+      -0.1268938053,
+      17.3577981651,
+      1.4536302829,
+      145,
+      5
+    ],
+    "PRICE": [
+      -0.1053738872,
+      16.880952381,
+      1.3505186101,
+      23,
+      3
+    ],
+    "VOL_DRY_EXPAND": [
+      -0.0872975207,
+      16.6666666667,
+      1.4063660268,
+      2,
+      1
+    ],
+    "PRICE_EXPAND": [
+      -0.0975330296,
+      17.1052631579,
+      1.1554379765,
+      2,
+      1
+    ],
+    "FULL": [
+      -0.0872975207,
+      15,
+      1.6121089998,
+      1,
+      1
+    ]
+  },
+  "notes": [
+    "Subset of the 48 computed cohort×delay×market×cost buckets transcribed to 10 decimal digits; five variants per bucket. No raw candle or trade ledger published.",
+    "No returns for recent base-checked cohort under T+2; earlier records incomplete corporate action coverage, retrospective only.",
+    "Case-based overlapping trade results vs sequential selected sleeve trades separate; no portfolio CAGR or full MDD."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "R3-SF3",
+  "frozen": "2026-12-29 KST; in browser REPL before calculation and before further stock reads; Samsung header and visible rows already observed",
+  "codes": [
+    "005930",
+    "000660",
+    "005380",
+    "105560",
+    "035420",
+    "051910",
+    "060250",
+    "036930",
+    "053800",
+    "078340",
+    "041510",
+    "247540"
+  ],
+  "groups": {
+    "KOSPI": [
+      "005930",
+      "000660",
+      "005380",
+      "105560",
+      "035420",
+      "051910"
+    ],
+    "KOSDAQ": [
+      "060250",
+      "036930",
+      "053800",
+      "078340",
+      "041510",
+      "247540"
+    ]
+  },
+  "range": [
+    "20200102",
+    "20261224"
+  ],
+  "cohorts": [
+    [
+      "early",
+      "20200301",
+      "20231231"
+    ],
+    [
+      "recent_unverified",
+      "20240101",
+      "20251117"
+    ],
+    [
+      "base_checked",
+      "20251118",
+      "20261224"
+    ]
+  ],
+  "signal": {
+    "lookback": 60,
+    "breakout": 20,
+    "trend": "C>MA50 and MA50>MA50 ten sessions prior",
+    "price": "recent 10-day range% <= 0.7 older 10-day and higher/equal recent low",
+    "dry": "recent10 mean volume <= 0.8 older10",
+    "rvol": "signal volume / previous20 mean >= 1.5",
+    "variants": [
+      "BASE",
+      "PRICE",
+      "VOL_DRY_EXPAND",
+      "PRICE_EXPAND",
+      "FULL"
+    ],
+    "primary": "public source T+1, conservative order T+2 open; T+1 comparator only hypothetical same-day data"
+  },
+  "risk": {
+    "entry": "open >= prior20 high and <= 1.03 signal close; stop=min prior10 low; 2–12% initial stop distance; 2R target; 20 sessions including entry; gap stop at open, favorable gap target price at limit, both touched stop first, day20 close; assumed order not actual fill",
+    "costs": [
+      0.003,
+      0.006
+    ],
+    "sizing": "event returns on entry notional; separate one trade per ticker, 1% sleeve risk max 100%, cash idle; no CAGR claim",
+    "calendar": "Samsung reference date proxy, absent/zero/malformed invalid; known breaks/base_changes in historical 60+signal window suppress, known event before entry reject, while open unresolved; checked cohort entire 60-session prior window within source base_changes_checked_from; cohort end censor, no imputation"
+  },
+  "noTuning": "no parameter sweep; no historical point-in-time membership or prospective lock; only non-commercial aggregate research, no raw redistribution"
+}
