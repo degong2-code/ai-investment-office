@@ -17,3 +17,5 @@
 - 다음 적용 회차 기록 형식(관련 항목만): 회차/ID, trigger와 실제 발생 여부, 비교 방식, 실제 관측·재작업/비용(측정된 것만), 오탐/누락·상태 및 되돌릴 조건. 변경 없으면 ‘변경 없음’. 최소 3개 서로 다른 회차 후 운영표준의 불필요한 부담 및 효과 재평가. 
 
 - S5B (trial 1/3): SL-01 동일 pin/63 unique 기존 SHA, 0 신규 시기/종목; SL-02 3 probe+63 SHA·5 invalid/9 gap/119 known, DOW/short DD 사전 표본 점검; SL-03 64/63/62 및 872→782 분모; SL-04 prereg 32, 후행 추가0; SL-05 VCP2 후보782 vs 체결722~729, 현금 비중 기록; SL-08 현재 목표/게이트 중심 기록. 기존 발견의 재확인, 효율·시간 절감/신규 오류 발견 확증0, 인계 누락 효과 미측정. 목표 우선 게이트 사용자 확정, 별도 성능 주장 없음. 다음 두 다른 회차 검증 유지.
+
+- SF1 (trial 2/3): 새 academic source 4/4 blobs, 3 grids 507+84개월; SL-02 preflight raw 202312 vs paper end201612 → 성과 계산 전 locked amendment(2017–23 chronological same-vintage, not forward); SL-03 75 cells×591 months·96 overlapping policies, trade 승률 미계산; SL-04 no post-outcome params/secondary separately; SL-05 cash months/target exposure/monthend MDD; SL-08 [요구 원장](../investment-strategies/STRATEGY_DECISION_REQUIREMENTS_v0.1.md)과 compact state. 외부 thesis full-window valid universe/same-bar stop 반례 발견, 운영 방법의 인과 품질/시간 절감 효과 미측정. 다음 1개 다른 연구 trial 유지.

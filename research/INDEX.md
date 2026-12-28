@@ -15,7 +15,7 @@
 
 ## 연구 방법론 (모든 회차 공통)
 - [UDRP 0.1.0-alpha.4 원문](methodology/UDRP-alpha.4.md) — 사용자 제공 전문. 방법론 후보 자체의 성능은 미검증.
-- [AI IV 연구 운영 표준 v0.6.1](RESEARCH_OPERATING_STANDARD.md) — 각 꼭지의 기존 성과·데이터/API 발굴 및 감사, 실시간/당일 정보 최신성, 회차 기록과 방법론 개선 규칙. 2026-12-27 도입 및 v0.2 중요도 비례/높은 공통 품질 하한, v0.3 A/B 독립 판단 원칙 추가; 실제 적용 효과는 후속 회차에서 검증.
+- [AI IV 연구 운영 표준 v0.6.2](RESEARCH_OPERATING_STANDARD.md) — 각 꼭지의 기존 성과·데이터/API 발굴 및 감사, 실시간/당일 정보 최신성, 회차 기록과 방법론 개선 규칙. 2026-12-27 도입 및 v0.2 중요도 비례/높은 공통 품질 하한, v0.3 A/B 독립 판단 원칙 추가; 실제 적용 효과는 후속 회차에서 검증.
 
 ## GitHub 정본 신규 회차
 
@@ -104,6 +104,8 @@
 | 2026-12-28 | [R0-SL1 연구 자체의 자가발전](methodology/AI_INVESTMENT_OFFICE_RESEARCH_SELF_IMPROVEMENT_R0SL1_v0.1_20261228.md) | 실제 이전 5 관측기록을 재집계: 111→63 unique SHA, S5A 날짜/분모·미래 결측, 시도·거래 원장 15/15 및 synthetic 14/14, repeat 동일. DVC/Pandera/MLflow 8 파일 D2 및 Dwork/SRE D1. [관측](methodology/R0SL1_RESEARCH_SELF_IMPROVEMENT_OBSERVATIONS_v0.1.json)·[방법](methodology/RESEARCH_SELF_IMPROVEMENT_AUDIT_v0.1.mjs)·[활성 개선 원장](methodology/RESEARCH_LESSONS.md). v0.6 시험 적용, 실제 효율/경제성·독립 미래 성능 미검증. |
 
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXIT_R3D4S5B_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXIT_R3D4S5B_v0.1_20261228.md) | R3-D4S5B 63/64 파일, 194,987 유효행, 782 VCP2 matched, 8 exits×2 비용, 244 causal prefix/8 fixtures. 추적 stop 승률↑/순익↓, climax 필수 불승격. 기존 개발 기간/수정 자료, 현대 OOS 0. [집계](empirical-validation/R3D4S5B_EXIT_OBSERVATIONS_v0.1.json)·[방법](empirical-validation/R3D4S5B_EXIT_METHOD_v0.1.mjs)·[prereg](empirical-validation/R3D4S5B_EXIT_PREREGISTRATION_v0.1.json). 목표 우선 gate v0.6.1. |
+
+| 2026-12-28 | [AI_INVESTMENT_OFFICE_STRATEGY_FIRST_R3SF1_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_STRATEGY_FIRST_R3SF1_v0.1_20261228.md) | R3-SF1 4 CSV SHA, 507+84개월 75 cell/96 policy, 가치·수익성/투자 조합·cash 노출 반례, 타 AI thesis source leakage 감사; 실제 individual/LLM 효과 미검증. [정보·에이전트 요구 역산](investment-strategies/STRATEGY_DECISION_REQUIREMENTS_v0.1.md)·[집계](empirical-validation/R3SF1_STRATEGY_FIRST_OBSERVATIONS_v0.1.json)·[방법](empirical-validation/R3SF1_STRATEGY_FIRST_METHOD_v0.1.mjs). v0.6.2. |
 
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 

@@ -1,13 +1,17 @@
 # 현재 상태 — 2026-12-28 KST
 이 문서는 현재 의사결정·열린 게이트·다음 작업만 담는다. 역사 결과는 [연구 색인](../research/INDEX.md), [로드맵](ROADMAP.md), [공급원 등록부](../research/data-sources/SOURCE_REGISTRY.md)와 개별 고정 보고서가 정본이다. [직전 상세 상태 전문 스냅샷](https://github.com/degong2-code/ai-investment-office/blob/b95df8ffba3107345edc4719847b10b1c3418882/docs/CURRENT_STATE.md)의 모든 기존 미해결 의무를 보존하며 해당 업무에서 참조한다. 장기 backlog를 매회 ‘현재’로 재기록하지 않는다.
 
-## 최신 마일스톤: R3-D4S5B
+## 최신 마일스톤: R3-SF1
+[전략 선행/요구 역산](../research/empirical-validation/AI_INVESTMENT_OFFICE_STRATEGY_FIRST_R3SF1_v0.1_20261228.md) · [정보/에이전트 계약](../research/investment-strategies/STRATEGY_DECISION_REQUIREMENTS_v0.1.md) · [집계](../research/empirical-validation/R3SF1_STRATEGY_FIRST_OBSERVATIONS_v0.1.json) / [방법](../research/empirical-validation/R3SF1_STRATEGY_FIRST_METHOD_v0.1.mjs). v0.6.2 사용자 방향: 역사자료로 투자 전략/지표/요소·AI 구조 검증 후 필요한 정보 역산, 운영 API 병목 후순위(역사 실증 치명적 gate는 유지). 4 CSV SHA, 75 sorted portfolio cells×507+84 months, 96 policy tests, 591 prefix/4 fixtures/repeat. BM×OP joint 18.14→7.42%(구간 CAGR), OP×INV 17.05→13.87%, OP alone 최근14.56%, 단일 시장 gate trade-off. 월말 group returns/비용 제한, 개별주 거래·A+B·실제 AI 결과 0. 외부 thesis 13 phases 및 notebook 미래 universe/동일봉 stop 반례, TradingAgents memory cutoff/decision-vs-portfolio 참고, AI 증분 미확증. 다음: 실제 기업 단위 A 미래 이익·FCF/안전·업종/공시 자료(기존 역사자료로 가능한 범위) 및 B 가격/수급/시나리오 독립 검증, A/B/R 결합과 E0~E3 실제 비교. 최신 API 선정/로그인·자격·권리/실시간 시험은 요구 역산 이후. 
+
+## 직전 마일스톤: R3-D4S5B
 [청산 실증](../research/empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXIT_R3D4S5B_v0.1_20261228.md) ([사전등록](../research/empirical-validation/R3D4S5B_EXIT_PREREGISTRATION_v0.1.json), [집계](../research/empirical-validation/R3D4S5B_EXIT_OBSERVATIONS_v0.1.json), [코드](../research/empirical-validation/R3D4S5B_EXIT_METHOD_v0.1.mjs)). 목표 우선 gate v0.6.1(AGENTS/CANON/인계/운영표준 반영). 같은 개발자료 63/64 SHA, 194,987 유효 rows, 244 prefix/8 fixture/repeat. VCP2 782 matched/8 정책×2 비용: 2R 55.12%/+.994% mean net, time 54.35%/+.930%, ATR 57.54%/+.784% (payoff 1.009); rejection/climax +.929/+ .927%, 개선 미확증. 최신 독립 한국/미국 OHLCV 0. 후속 우선 후보 **A XR-A1/M2b**: B 동일 과거자료의 반복 개선 가치 감소, A 기업 현금창출·안전/공시 사건의 중요 미검증; R 신규 데이터 권리·시점/공급원 게이트 병행. 승인/현대 자료 확보 시 B OOS 심화. 매 채팅 시작 시 실제 목표·우선순위·성공조건 재판정.
 
-## 직전 마일스톤: R0-SL1
+## 이전 마일스톤: R0-SL1
 [연구 자가발전 원문](../research/methodology/AI_INVESTMENT_OFFICE_RESEARCH_SELF_IMPROVEMENT_R0SL1_v0.1_20261228.md) 및 [활성 개선 원장](../research/methodology/RESEARCH_LESSONS.md). 실제 5개 이전 기록의 재집계 15/15, synthetic 14/14, 재실행 동일. S2~S4 111 SHA 참조 중 unique 63(신시간표본 0); S5A 53 날짜 불일치/5 대규모 결측, 26/26 대비 실 모집단 규모 함정, 18.02% 미래 결측. DVC/Pandera/MLflow 8 원본 파일과 Dwork/SRE 방법을 부분 참고, 설치/외부 실행 없음. 운영 표준 v0.6 시험 적용: 적응적 탐색·실패를 기억하되 독립 동결 검증·기존 부정 증거/권리 유지, 메타 preflight·자료 lineage·표본/시장별 분모, 제한된 개선 기록, 다음 3개 다른 연구 회차에서 실제 적용 효과/부담 평가. [관측](../research/methodology/R0SL1_RESEARCH_SELF_IMPROVEMENT_OBSERVATIONS_v0.1.json)·[방법](../research/methodology/RESEARCH_SELF_IMPROVEMENT_AUDIT_v0.1.mjs). 새로운 투자 성과 실증 0, 품질/시간 절감 확증 0.
 
-## 다음 우선순위 (동급 독립 핵심 A/B; R 공통 게이트)
+## 다음 우선순위 (전략·판단·정보요구 선행, A/B 동급; 역사/운영 R gate 분리)
+현재는 전략 가설 검증 및 정보 요구 역산을 우선하며 아래 R 데이터/API 및 Claude Pro 운영 gate를 삭제하지 않고 후속 운영 시험으로 보존한다.
 | 우선·역할 | 다음 결정 / 실질 검증 | 기존 출발점 및 의존 |
 |---|---|---|
 | P0 B | **S5 고점·저점/거래량/정교 청산** (S5B 구간 제한 실증 후): 가격·거래량 climax/failed breakout 및 마지막 HL·ATR/추적·시간청산을 동일 entry/stop·risk 및 비용으로 실제 OHLCV replay. BB/일목/MTF/profile/AVWAP, 구조·가격 위치, 지속 추세와 실패 가설 분리. 신규 한미 기간·개별주, 수익/승률/목표·손절/현금·폭/낙폭. | [S4](../research/empirical-validation/AI_INVESTMENT_OFFICE_MULTI_LEG_RETEST_EXIT_R3D4S4_v0.1_20261228.md), [S3](../research/empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXECUTION_R3D4S3_v0.1_20261228.md), [S2](../research/empirical-validation/AI_INVESTMENT_OFFICE_CAUSAL_PRICE_LEVELS_R3D4S2_v0.1_20261228.md), [S1](../research/empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_STRUCTURE_R3D4S1_v0.1_20261228.md). S2/S3/S4는 동일 2006–17 수정 OHLCV/선택 편향; S4 VCP2 +.409% vs -.350%, retest 열위·20봉/HL trail 후보, 신규 시기 OOS 없음. |
