@@ -74,3 +74,5 @@
 
 
 **R3-D4S5A — [국내 수급 시간·가격 위치 실제 진단](../research/empirical-validation/AI_INVESTMENT_OFFICE_KR_FLOW_TIMING_R3D4S5A_v0.1_20261228.md)**: 100개 파일/254,664행, 빈티지 불일치·결측 게이트 실패→동결 수정 분석. 41일·65,783 종목일/후행 1·5일 관측, 사후 27일/65,511 품질 민감도, 외국인 단일/복합 전략 불승격. 국내 개별주 최근 관측 확보했으나 실행/PIT/시총/거래량/청산 미검증. 다음 S5 실제 OHLCV 고점 청산·선물/공매도/기관 세분화·거래량/시총 정규화·한미 시장 분리, A XR-A1/M2b 동급. KIS/공식 FSC 후보 및 R2-B2/R1-B 유지, KRX 중단 예정 이관 추적.
+
+**R3-D4S5B — [고점·거래량 warning 및 청산](../research/empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXIT_R3D4S5B_v0.1_20261228.md)**: 동일 기존 기간 63 files/194,987 valid rows, 782 VCP2 matched, 32 cohort×cost×policy, ATR win 증가/순익 감소, price rejection MDD 감소 후보, RVOL 고점 자동청산 불승격. 최신 독립 자료 0; B·R open gate, A XR-A1/M2b 다음 우선 후보(목표 우선 v0.6.1로 매회 재판정).
