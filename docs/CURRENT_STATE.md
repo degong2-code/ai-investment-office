@@ -1,7 +1,10 @@
-# 현재 상태 — 2026-12-28 KST
+# 현재 상태 — 2026-12-29 KST
 이 문서는 현재 의사결정·열린 게이트·다음 작업만 담는다. 역사 결과는 [연구 색인](../research/INDEX.md), [로드맵](ROADMAP.md), [공급원 등록부](../research/data-sources/SOURCE_REGISTRY.md)와 개별 고정 보고서가 정본이다. [직전 상세 상태 전문 스냅샷](https://github.com/degong2-code/ai-investment-office/blob/b95df8ffba3107345edc4719847b10b1c3418882/docs/CURRENT_STATE.md)의 모든 기존 미해결 의무를 보존하며 해당 업무에서 참조한다. 장기 backlog를 매회 ‘현재’로 재기록하지 않는다.
 
-## 최신 마일스톤: R3-SF1
+## 최신 마일스톤: R3-SF2
+[개별기업 FCF·주식희석](../research/empirical-validation/AI_INVESTMENT_OFFICE_ISSUER_CASH_DILUTION_R3SF2_v0.1_20261229.md) · [사전 조건](../research/empirical-validation/R3SF2_ISSUER_PREREGISTRATION_v0.1.json) · [집계](../research/empirical-validation/R3SF2_ISSUER_OBSERVATIONS_v0.1.json) / [방법](../research/empirical-validation/R3SF2_ISSUER_METHOD_v0.1.mjs). SEC 파생 498 CIK/2,476 rows SHA/9 fixtures/35 checks. 1,351 adjacent clean pairs: gross buys>0 vs buys>SBC precision84.83→88.92%, recall96.33→91.43%; 1,735 cash rows FCF−SBC alternative 38 positive→nonpositive, 54/346 top quintile slots replaced. 회계판별, 투자 적중률 아님. Source filed lag median769d; 1,122/1,122 pairs filed after next FY-end → 예측 eligible0. Apple original 2022 10-K vs 2024 comparative accession 7 fields 동일 spot check; 최초/정정/비교치 구분. A-02/03/Q-01 per-field original accession/시점·단위, 실제 주식수/현금흐름 비용 scenario, industry/안전 추가. **다음 우선 A: 원문 시점 복원 가능한 실제 기업 역사 패널 + 가격 연결; B: 신규 한미 독립 역사/수급·가격구조와 완결 trade policy 동급**. 실제 주가 백테스트/AI 효과 0; 운영 API 선택은 계속 후순위, hard gate 유지. 연구 개선 trial3/3 완료: preflight/분모/동결 유지, 절차 확대/시간절감 주장 보류.
+
+## 이전 마일스톤: R3-SF1
 [전략 선행/요구 역산](../research/empirical-validation/AI_INVESTMENT_OFFICE_STRATEGY_FIRST_R3SF1_v0.1_20261228.md) · [정보/에이전트 계약](../research/investment-strategies/STRATEGY_DECISION_REQUIREMENTS_v0.1.md) · [집계](../research/empirical-validation/R3SF1_STRATEGY_FIRST_OBSERVATIONS_v0.1.json) / [방법](../research/empirical-validation/R3SF1_STRATEGY_FIRST_METHOD_v0.1.mjs). v0.6.2 사용자 방향: 역사자료로 투자 전략/지표/요소·AI 구조 검증 후 필요한 정보 역산, 운영 API 병목 후순위(역사 실증 치명적 gate는 유지). 4 CSV SHA, 75 sorted portfolio cells×507+84 months, 96 policy tests, 591 prefix/4 fixtures/repeat. BM×OP joint 18.14→7.42%(구간 CAGR), OP×INV 17.05→13.87%, OP alone 최근14.56%, 단일 시장 gate trade-off. 월말 group returns/비용 제한, 개별주 거래·A+B·실제 AI 결과 0. 외부 thesis 13 phases 및 notebook 미래 universe/동일봉 stop 반례, TradingAgents memory cutoff/decision-vs-portfolio 참고, AI 증분 미확증. 다음: 실제 기업 단위 A 미래 이익·FCF/안전·업종/공시 자료(기존 역사자료로 가능한 범위) 및 B 가격/수급/시나리오 독립 검증, A/B/R 결합과 E0~E3 실제 비교. 최신 API 선정/로그인·자격·권리/실시간 시험은 요구 역산 이후. 
 
 ## 직전 마일스톤: R3-D4S5B

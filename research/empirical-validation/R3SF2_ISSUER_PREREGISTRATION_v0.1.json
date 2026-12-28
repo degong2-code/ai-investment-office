@@ -1,0 +1,29 @@
+{
+  "id": "R3-SF2",
+  "date": "2026-12-29 KST",
+  "status": "frozen in session before full-ledger parsing or calculated results; header and AAPL examples only observed",
+  "source": {
+    "repo": "weightedshares/sp500-buybacks-sbc-open-dataset",
+    "commit": "d29e66e385516c19b3cf5c92be7ce0109d6fa67b",
+    "path": "data/sp500-full-annual-ledger.csv",
+    "blob": "ba58062b4dd2274c746f8d46010488ffb852e441",
+    "bytes": 1631230,
+    "rights": "repo MIT, SEC-derived compiled data, no raw redistribution"
+  },
+  "objectives": [
+    "A: diagnose whether positive buyback, SBC-dollar filter and actual diluted weighted share count agree; not ownership or future return prediction",
+    "A: compare raw cash generation vs SBC-adjusted alternative; financial/REIT not pooled",
+    "Check as-of viability for forward FY diagnostic; no trading returns"
+  ],
+  "rules": {
+    "unit": "issuer CIK and fiscal year, fiscal-year pairs repeated, no independence assumption",
+    "clean": "valid unique CIK/FY, period_end and filed_date valid; filed_date >= period_end; period_end <= 2026-12-29, filed date <= same; pair adjacent fiscal years, 300–430 day end difference, both split_or_ma_discontinuity and antidilutive_eps_flip false; both diluted weighted shares >0",
+    "cash": "both STANDARD_FCF, non Financials/Real Estate, positive revenue, numeric OCF, capex>=0, SBC>=0, raw FCF and adjusted FCF formula match within max(1 USD,1e-9*max abs operands); no blank to zero",
+    "buyback": "current fiscal year numeric buybacks>=0 and SBC>=0; common eligible pair; baseline gross buyback>0; stricter gross buyback>SBC; outcome diluted weighted shares decreased from preceding FY strictly; classify both confusion, by sector and year; no claim of causality or exact cover share changes",
+    "cash_current": "on valid nonfinancial STANDARD_FCF rows, counts raw FCF>0 vs FCF-SBC>0, margin medians, count positive raw/nonpositive adjusted; compare top quintile per FY (floor n/5, deterministic CIK tie), overlap, sector groups",
+    "cash_next": "same adjacent FY pair (clean flags and cash both valid), earlier FY filed_date strictly at least 180 days prior to next period_end; target next-FY raw FCF>0 AND cash margin not lower separately, baseline CFO>0, FCF>0, adjusted FCF>0; confusion matrices, prevalence, group size, no thresholds optimized; if source row filed late, exclude from temporal diagnostic; no original-vintage claim",
+    "scope": "all rows, no sector threshold or parameter tuning; cohort current roster not historical membership; repeated company-years; no stock price, execution, capital return, transaction wins, Korean sample; no actual agents."
+  },
+  "secondary": "inspect alternative SimFin rights/vintage and Ceta event methodology only; do not trade or report contaminated event returns as strategy",
+  "success": "nontrivial actual denominators, validated source bytes and format; report negative as well as positive evidence and data contract, no strategy adoption from accounting proxies"
+}

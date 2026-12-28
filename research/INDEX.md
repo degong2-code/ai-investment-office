@@ -1,6 +1,6 @@
 # 연구 색인
 
-기준일: 2026-12-28 (KST). 원문별 관측·검증 한계와 다음 연구를 반드시 함께 읽는다. 아래 8건은 2026-12-26 연구 결과를 이관한 것이다. 정본은 향후 변경 이력을 추적하고, 연구 보고서는 작성 시점의 근거/한계를 보존한다. 제품 정본 외 7건의 연구 보고서는 확정된 매매 전략이 아니다.
+기준일: 2026-12-29 (KST). 원문별 관측·검증 한계와 다음 연구를 반드시 함께 읽는다. 아래 8건은 2026-12-26 연구 결과를 이관한 것이다. 정본은 향후 변경 이력을 추적하고, 연구 보고서는 작성 시점의 근거/한계를 보존한다. 제품 정본 외 7건의 연구 보고서는 확정된 매매 전략이 아니다.
 
 | 날짜 | 문서 | 내용과 검증 범위 |
 |---|---|---|
@@ -106,6 +106,8 @@
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXIT_R3D4S5B_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_EXIT_R3D4S5B_v0.1_20261228.md) | R3-D4S5B 63/64 파일, 194,987 유효행, 782 VCP2 matched, 8 exits×2 비용, 244 causal prefix/8 fixtures. 추적 stop 승률↑/순익↓, climax 필수 불승격. 기존 개발 기간/수정 자료, 현대 OOS 0. [집계](empirical-validation/R3D4S5B_EXIT_OBSERVATIONS_v0.1.json)·[방법](empirical-validation/R3D4S5B_EXIT_METHOD_v0.1.mjs)·[prereg](empirical-validation/R3D4S5B_EXIT_PREREGISTRATION_v0.1.json). 목표 우선 gate v0.6.1. |
 
 | 2026-12-28 | [AI_INVESTMENT_OFFICE_STRATEGY_FIRST_R3SF1_v0.1_20261228.md](empirical-validation/AI_INVESTMENT_OFFICE_STRATEGY_FIRST_R3SF1_v0.1_20261228.md) | R3-SF1 4 CSV SHA, 507+84개월 75 cell/96 policy, 가치·수익성/투자 조합·cash 노출 반례, 타 AI thesis source leakage 감사; 실제 individual/LLM 효과 미검증. [정보·에이전트 요구 역산](investment-strategies/STRATEGY_DECISION_REQUIREMENTS_v0.1.md)·[집계](empirical-validation/R3SF1_STRATEGY_FIRST_OBSERVATIONS_v0.1.json)·[방법](empirical-validation/R3SF1_STRATEGY_FIRST_METHOD_v0.1.mjs). v0.6.2. |
+
+| 2026-12-29 | [AI_INVESTMENT_OFFICE_ISSUER_CASH_DILUTION_R3SF2_v0.1_20261229.md](empirical-validation/AI_INVESTMENT_OFFICE_ISSUER_CASH_DILUTION_R3SF2_v0.1_20261229.md) | R3-SF2 498 CIK/2,476 rows, 1,351 dilution pairs, 1,735 cash rows. 실제 회계적 signal discrimination, future-PIT eligible 0/1,122; original SEC spot-check, 신규 trade 결과 0. [사전](empirical-validation/R3SF2_ISSUER_PREREGISTRATION_v0.1.json)·[집계](empirical-validation/R3SF2_ISSUER_OBSERVATIONS_v0.1.json)·[방법](empirical-validation/R3SF2_ISSUER_METHOD_v0.1.mjs). |
 
 - [데이터 공급원 및 공개 구현 등록부](data-sources/SOURCE_REGISTRY.md): 실제 근거·지연·검증 수준·재사용/유보 판단을 누적 갱신하는 원천 목록.
 
