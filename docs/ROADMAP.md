@@ -52,6 +52,8 @@
 | V1 | 확정 수용 게이트 통과 및 완성 판정 | 미확정 |
 | M | 유지보수·방법론 업데이트·기능 변경·회귀 테스트 | 이후 |
 
+**D4c-3B.1 후속(2026-12-28):** [24개 개별주 다중 신호](../research/empirical-validation/AI_INVESTMENT_OFFICE_MULTI_SIGNAL_POLICY_R3D4C3B_v0.1_20261228.md) 제한 실제 대입, 576 정책·110,592 평가. 단일 지표 대조, 조합 필수/수치·청산 공동 연구. 다음 D4c-3B.2 전체 ledger 독립 rerun 및 raw/PIT/시장·기간 확대, risk/exposure matched, 기술 계열·수급/MTF의 증분·임계값 강건성, M2b 동일 우선. 기존 전체 게이트 유지.
+
 **우선순위 업데이트:** [DL0](../research/investment-strategies/AI_INVESTMENT_OFFICE_DECISION_LOGIC_R3DL0_v0.1_20261227.md) → DL1 판단 계약을 먼저 설정, DP1 범위/필요도를 역산하며 가격-only 연구는 해당 범위에서 병행. 기존 [DP0](../research/price-drivers/AI_INVESTMENT_OFFICE_DECISION_PRIORITY_R3DP0_v0.1_20261227.md) 적용. DP1→DP1a/D4a 제한적 기술 진단→B3a/C4C(고가치 기업 사건·핵심 원천, 일부 완료)→B3b/L(가치·재무 위험, 기술 감사 일부 완료)→[DL2](../research/investment-strategies/AI_INVESTMENT_OFFICE_DUAL_DECISION_CONTRACT_R3DL2_v0.1_20261227.md)(사용자 확정 A/B 이원화)→D4b-1(시점 기술 감사)→D4b-1X(전체 지표 지도 완료)→D4b-1Y(계열별 심화 1차 완료)→D4b-2A(B 실제 수급/거래흐름 1차 완료)→D4b-2B(B 시장 폭·RS·거래대금/VWAP/VP/PIT 기술 감사 1차 완료)→D4b-3(B 파생 기술 감사 1차 완료)→B3c/M1(A/B 외부환경·매크로 PIT/API 1차 완료)→M2 A 기술 감사 및 D4c-1 B 정책 감사 완료→D4c-2 실행·시변 비용·과최적화 기술 감사 완료→D4c-3A 실제 역사 수정 OHLC 제한 실증 완료→**M2b 실제 기업 노출/B event-time 및 D4c-3B 데이터/원주가/PIT·시장/기간 확대 실증 동급 우선** 및 1Y 추가/동급 A-B 교대·연결→D5 A-only/B-only/A+B 통합으로 진행; R2-B2 실제 경제 실증 게이트 병행, 각 업무에 필요한 하드 게이트 후 제한적 실증. 전체 PIT 및 제품 수용 게이트는 그대로이며 순서만 조정한다. R1-B/R2-B2는 핵심 요구와 별도 승인 조건 유지.
 
 실증에 필요한 데이터의 접근 가능 여부는 R3 연구 중에도 확인한다. R2-B는 최종 데이터 요구 확정/공급원 선정이며, 연구 전 데이터를 고정하는 것을 의미하지 않는다. R1은 병행 조사할 수 있으나 AI 기술이 투자 분석 방법을 대체하지 않는다.

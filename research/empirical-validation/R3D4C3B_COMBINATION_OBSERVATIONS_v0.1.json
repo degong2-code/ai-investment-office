@@ -1,0 +1,650 @@
+{
+  "round": "R3-D4c-3B.1",
+  "status": "actual historical adjusted-price proxy, exploratory; observed aggregate subset preserved, full trial ledger and original execution script not retained after session-state interruption; independent rerun required before advancement",
+  "date": "2026-12-28 KST",
+  "source": {
+    "repo": "masaok/kaggle-boris-huge-stock-market-dataset",
+    "ref": "3397c3fddd868ddf3d6539c302771dba2ccc788d",
+    "cohorts": {
+      "prior": [
+        "AAPL",
+        "MSFT",
+        "IBM",
+        "JPM",
+        "BAC",
+        "XOM",
+        "CVX",
+        "WMT",
+        "KO",
+        "PFE",
+        "JNJ",
+        "GE"
+      ],
+      "expansion": [
+        "PG",
+        "CAT",
+        "DIS",
+        "MCD",
+        "HD",
+        "INTC",
+        "CSCO",
+        "MRK",
+        "WFC",
+        "UNH",
+        "BA",
+        "UPS"
+      ]
+    },
+    "blobs": {
+      "AAPL": {
+        "path": "Stocks/aapl.us.txt",
+        "sha": "26ccd86e42188ef7cb66c294486aa22b73a8c410"
+      },
+      "MSFT": {
+        "path": "Stocks/msft.us.txt",
+        "sha": "394efa0e43af2ff7581bb42f5db714ef0b4d1ccb"
+      },
+      "IBM": {
+        "path": "Stocks/ibm.us.txt",
+        "sha": "e0530eaf3cb338739b4de37b08ad7de3edeae929"
+      },
+      "JPM": {
+        "path": "Stocks/jpm.us.txt",
+        "sha": "0087c5a2248b4fc4ec55bffcab7c78e67bffcc8b"
+      },
+      "BAC": {
+        "path": "Stocks/bac.us.txt",
+        "sha": "6a341dfba37717274655f46abb75d6bac49726f0"
+      },
+      "XOM": {
+        "path": "Stocks/xom.us.txt",
+        "sha": "46647fb0b14bbdcbfa0ab3d238979e4429e4b54d"
+      },
+      "CVX": {
+        "path": "Stocks/cvx.us.txt",
+        "sha": "dde843bc38f41c1d261eb2d3bb563ebdd61770f7"
+      },
+      "WMT": {
+        "path": "Stocks/wmt.us.txt",
+        "sha": "521337da65b7e2e223e191edc2e27670c5ca6d67"
+      },
+      "KO": {
+        "path": "Stocks/ko.us.txt",
+        "sha": "62710551f4f774cb32e762a9602e7d0e7795ec21"
+      },
+      "PFE": {
+        "path": "Stocks/pfe.us.txt",
+        "sha": "e5a473f40122ba19126bb0df90f1aafb183da79c"
+      },
+      "JNJ": {
+        "path": "Stocks/jnj.us.txt",
+        "sha": "381cd3ca464b6095b3edcc508cb57bcbdc8f0c86"
+      },
+      "GE": {
+        "path": "Stocks/ge.us.txt",
+        "sha": "261cc113052de98ed8f284ed4f27ee6b0a071586"
+      },
+      "PG": {
+        "path": "Stocks/pg.us.txt",
+        "sha": "a02b32cdb3dd535e5f19bce41b50464a13f80d4f"
+      },
+      "CAT": {
+        "path": "Stocks/cat.us.txt",
+        "sha": "7b10674b089d0465baaeecd0dc69aabd713ad4e8"
+      },
+      "DIS": {
+        "path": "Stocks/dis.us.txt",
+        "sha": "de182b5503aa54370718146de8581ac8d72e8933"
+      },
+      "MCD": {
+        "path": "Stocks/mcd.us.txt",
+        "sha": "c267811952dc618cf23b49f5e6e7a9b87c405465"
+      },
+      "HD": {
+        "path": "Stocks/hd.us.txt",
+        "sha": "282243ee36e2801d6c8063531f79c9168199b21f"
+      },
+      "INTC": {
+        "path": "Stocks/intc.us.txt",
+        "sha": "6436328258cf3033c947118b98c225ea15e3e22b"
+      },
+      "CSCO": {
+        "path": "Stocks/csco.us.txt",
+        "sha": "858fcd61eb736390732b8482a90916b84e981254"
+      },
+      "MRK": {
+        "path": "Stocks/mrk.us.txt",
+        "sha": "ba6ebcb5f11dc1e015fb1f21996349472af7eeb6"
+      },
+      "WFC": {
+        "path": "Stocks/wfc.us.txt",
+        "sha": "8f262b5c56a89a664e8c77f288ef439369171116"
+      },
+      "UNH": {
+        "path": "Stocks/unh.us.txt",
+        "sha": "0047222830ee3ba729d285932c07f3600c24743e"
+      },
+      "BA": {
+        "path": "Stocks/ba.us.txt",
+        "sha": "137f66d0e2f615d6fb96352367b2cb03b7f25cdf"
+      },
+      "UPS": {
+        "path": "Stocks/ups.us.txt",
+        "sha": "e090024c14fabfc9f56f5d5d27848df1325469cb"
+      }
+    },
+    "rowsAll": 253142,
+    "windowRows": 76847,
+    "window": "2005-02-25 to 2017-11-10",
+    "calendarUnion": 3202,
+    "calendarIntersection": 3200,
+    "excluded": [
+      "2010-04-26 all zero volume",
+      "2010-11-19 CVX missing"
+    ],
+    "entryBlocked": [
+      "2010-04-27",
+      "2010-11-22"
+    ],
+    "evaluationIntervalsPerStock": 2984,
+    "assetIntervals": 71616,
+    "caveat": "adjusted OHLCV; archival mirror; redistribution rights not independently established; no raw data copied"
+  },
+  "plan": {
+    "triggers": [
+      "fresh close cross prior20 high",
+      "fresh close cross prior55 high",
+      "RSI14 Wilder cross up 30",
+      "RSI14 Wilder cross up 40",
+      "close cross up lower BB20 population SD k1.5",
+      "close cross up lower BB20 population SD k2"
+    ],
+    "guards": {
+      "breakout_pullback": [
+        "none",
+        "close>SMA200",
+        "SMA50>SMA200"
+      ],
+      "range": [
+        "none",
+        "ADX14 Wilder<20",
+        "ADX14 Wilder<25"
+      ]
+    },
+    "volume": [
+      "none",
+      ">=1",
+      ">=1.5",
+      "<=0.8"
+    ],
+    "volumeDefinition": "current volume / average prior 20 observed bars; current excluded; volume > 0 all cases",
+    "confirmation": [
+      "none",
+      "CLV >= .65; CLV=(C-L)/(H-L); H=L missing"
+    ],
+    "exits": [
+      "time 20 observed bars",
+      "SL5%, TP10%, max20",
+      "prior-close ATR14 Wilder SL1.5× TP3× max20",
+      "prior-close ATR14 Wilder SL2× TP4× max20"
+    ],
+    "priceExecution": "prior completed close -> next eligible open; no same-day reentry; brackets from executed entry; open gap fill proxy then intraday touch, dual-hit stop-first primary target-first sensitivity; time exit open i+20 or terminal open",
+    "sizing": "12 equal initial capital sleeves cohort, each full sleeve long or cash, no leverage no interest no ATR size matching",
+    "costBpsPerSide": [
+      10,
+      25
+    ],
+    "costArithmetic": "buy capital/(1+fee); sell proceeds*(1-fee)",
+    "periods": [
+      "2006-01-03..2009-12-31",
+      "2010..2013",
+      "2014..2017-11-10",
+      "2006-01-03..2017-11-10"
+    ],
+    "entrySpecs": 144,
+    "completePolicies": 576,
+    "dependentRecords": true,
+    "gate": "for paired comparison both configurations >=20 completed and >=8 active of 12 equities",
+    "fiveDay": "all fresh signals, next open to open five observed intervals later, 10bp each side, exclude gap-cross label; overlapping events, not independent trades",
+    "mdd": "observed close equity marks, endpoint liquidation at open, not intraday"
+  },
+  "observedCounts": {
+    "primaryAssetPolicyPeriodCost": 110592,
+    "cohortPolicyPeriodCost": 9216,
+    "forwardEventDiagnostics": 1152,
+    "ambiguitySensitivity": 864,
+    "pairedAblations": 12288,
+    "full10bpCohortPoliciesPassingCountGate": 1096,
+    "full10bpCohortPoliciesTotal": 1152,
+    "full10bpBeatOwnBuyholdCagr": 0,
+    "dualHitSensitiveConfigurations": 15,
+    "maxPositiveCagrDifferencePp": 0.072786,
+    "zeroTradesGroupCells": 24,
+    "checks": {
+      "prefix": 96,
+      "costMonotonic": 55296,
+      "roundtripAndLedger": 120960,
+      "entryClock": 866935,
+      "boundaryFixture": 8,
+      "dataSchema": 24
+    },
+    "note": "counts from completed in-session run; repeated dependent evaluations, not independent observations; complete underlying records unavailable"
+  },
+  "benchmark": [
+    {
+      "cohort": "prior",
+      "cagrPct": 11.4273,
+      "mddPct": 46.7477
+    },
+    {
+      "cohort": "expansion",
+      "cagrPct": 10.4493,
+      "mddPct": 53.5531
+    }
+  ],
+  "volumeAblations": {
+    "fields": [
+      "cohort",
+      "family",
+      "RVOL",
+      "eligiblePairsOf48",
+      "pairsBetterCAGR",
+      "medianCagrDeltaPp",
+      "medianMddMagnitudeDeltaPp_if_retained",
+      "medianExposureDeltaPp_if_retained"
+    ],
+    "rows": [
+      [
+        "prior",
+        "breakout",
+        ">=1",
+        48,
+        2,
+        -0.83109,
+        -1.18297,
+        -5.08406
+      ],
+      [
+        "prior",
+        "breakout",
+        ">=1.5",
+        48,
+        0,
+        -2.26989,
+        -1.17781,
+        -16.1137
+      ],
+      [
+        "prior",
+        "breakout",
+        "<=0.8",
+        48,
+        0,
+        -1.56478,
+        -4.91016,
+        -18.7053
+      ],
+      [
+        "expansion",
+        "breakout",
+        ">=1",
+        48,
+        5,
+        -0.397656,
+        -1.55867,
+        -4.85366
+      ],
+      [
+        "expansion",
+        "breakout",
+        ">=1.5",
+        48,
+        0,
+        -1.103621,
+        -5.30992,
+        -15.61523
+      ],
+      [
+        "expansion",
+        "breakout",
+        "<=0.8",
+        48,
+        0,
+        -1.48768,
+        -6.39496,
+        -19.76374
+      ],
+      [
+        "prior",
+        "pullback",
+        ">=1",
+        48,
+        23,
+        -0.012296
+      ],
+      [
+        "prior",
+        "pullback",
+        ">=1.5",
+        40,
+        23,
+        0.102498
+      ],
+      [
+        "prior",
+        "pullback",
+        "<=0.8",
+        28,
+        15,
+        0.084768
+      ],
+      [
+        "expansion",
+        "pullback",
+        ">=1",
+        48,
+        15,
+        -0.099052
+      ],
+      [
+        "expansion",
+        "pullback",
+        ">=1.5",
+        40,
+        7,
+        -0.462415
+      ],
+      [
+        "expansion",
+        "pullback",
+        "<=0.8",
+        33,
+        5,
+        -0.56956
+      ],
+      [
+        "prior",
+        "range",
+        ">=1",
+        48,
+        18,
+        -0.117017
+      ],
+      [
+        "prior",
+        "range",
+        ">=1.5",
+        48,
+        18,
+        -0.266605
+      ],
+      [
+        "prior",
+        "range",
+        "<=0.8",
+        44,
+        13,
+        -0.314669
+      ],
+      [
+        "expansion",
+        "range",
+        ">=1",
+        48,
+        1,
+        -0.890864
+      ],
+      [
+        "expansion",
+        "range",
+        ">=1.5",
+        47,
+        4,
+        -0.893418
+      ],
+      [
+        "expansion",
+        "range",
+        "<=0.8",
+        48,
+        5,
+        -0.781422
+      ]
+    ]
+  },
+  "example": {
+    "setup": "RSI14 crosses 40 with close>SMA200, no CLV, fixed SL5 TP10 max20, full period 10bps/side",
+    "fields": [
+      "cohort",
+      "RVOL",
+      "cagrPct",
+      "mddMagnitudePct",
+      "winPct",
+      "trades",
+      "meanNetTradePct",
+      "exposurePct"
+    ],
+    "rows": [
+      [
+        "prior",
+        "none",
+        0.2619258,
+        11.5783,
+        48.8636,
+        352,
+        0.141441,
+        15.2145
+      ],
+      [
+        "prior",
+        ">=1",
+        0.336017,
+        7.83907,
+        47.3913,
+        230,
+        0.195265,
+        9.9894
+      ],
+      [
+        "prior",
+        ">=1.5",
+        0.234053,
+        3.13404,
+        45.4545,
+        55,
+        0.538183,
+        2.41566
+      ],
+      [
+        "prior",
+        "<=0.8",
+        0.101339,
+        3.48356,
+        53.75,
+        80,
+        0.218244,
+        3.76173
+      ],
+      [
+        "expansion",
+        "none",
+        0.976938,
+        7.59655,
+        52.1994,
+        341,
+        0.45137,
+        14.8794
+      ],
+      [
+        "expansion",
+        ">=1",
+        1.144302,
+        7.2034,
+        53.0973,
+        226,
+        0.660779,
+        9.67382
+      ],
+      [
+        "expansion",
+        ">=1.5",
+        0.234513,
+        2.60293,
+        48.3871,
+        62,
+        0.611715,
+        2.90438
+      ],
+      [
+        "expansion",
+        "<=0.8",
+        0.423013,
+        3.53133,
+        56.044,
+        91,
+        0.623433,
+        4.20576
+      ]
+    ],
+    "exitComparison": {
+      "rvol": ">=1",
+      "fields": [
+        "cohort",
+        "exit",
+        "cagrPct",
+        "mddMagnitudePct"
+      ],
+      "rows": [
+        [
+          "prior",
+          "time20",
+          0.62578,
+          9.69612
+        ],
+        [
+          "prior",
+          "fixed5/10",
+          0.336017,
+          7.83907
+        ],
+        [
+          "prior",
+          "ATR1.5/3",
+          -0.199941,
+          10.06609
+        ],
+        [
+          "prior",
+          "ATR2/4",
+          0.240976,
+          9.32585
+        ],
+        [
+          "expansion",
+          "time20",
+          0.669031,
+          10.1215
+        ],
+        [
+          "expansion",
+          "fixed5/10",
+          1.144302,
+          7.2034
+        ],
+        [
+          "expansion",
+          "ATR1.5/3",
+          0.565656,
+          6.16929
+        ],
+        [
+          "expansion",
+          "ATR2/4",
+          0.588045,
+          7.46944
+        ]
+      ]
+    }
+  },
+  "eventExamples": {
+    "fields": [
+      "cohort",
+      "setup",
+      "RVOL",
+      "n",
+      "meanNetFiveDayPct"
+    ],
+    "rows": [
+      [
+        "prior",
+        "RSI40+aboveSMA200",
+        "none",
+        585,
+        -0.073636
+      ],
+      [
+        "prior",
+        "RSI40+aboveSMA200",
+        ">=1",
+        305,
+        -0.108979
+      ],
+      [
+        "prior",
+        "RSI40+aboveSMA200",
+        ">=1.5",
+        62,
+        0.179211
+      ],
+      [
+        "expansion",
+        "RSI40+aboveSMA200",
+        "none",
+        544,
+        0.319458
+      ],
+      [
+        "expansion",
+        "RSI40+aboveSMA200",
+        ">=1",
+        281,
+        0.419091
+      ],
+      [
+        "expansion",
+        "RSI40+aboveSMA200",
+        ">=1.5",
+        64,
+        0.238637
+      ],
+      [
+        "prior",
+        "breakout20+aboveSMA200",
+        "none",
+        1621,
+        0.051113
+      ],
+      [
+        "prior",
+        "breakout20+aboveSMA200",
+        ">=1.5",
+        327,
+        -0.122514
+      ],
+      [
+        "expansion",
+        "breakout20+aboveSMA200",
+        "none",
+        1628,
+        -0.145685
+      ],
+      [
+        "expansion",
+        "breakout20+aboveSMA200",
+        ">=1.5",
+        381,
+        -0.186353
+      ]
+    ]
+  }
+}
