@@ -114,6 +114,7 @@
 
 
 ## 이관 검증
+- 2026-12-29 Codex 이관 준비: [독립 복원](../docs/handoff/CODEX_HANDOFF_20261229.md) · [정본 26개 파일 baseline manifest](../docs/handoff/CODEX_HANDOFF_MANIFEST_20261229.json) · [harness pilot](../docs/handoff/CODEX_HARNESS_PILOT_20261229.md). 연구 결과 신규 승격 없음; R3-SF3 유지, 대상 환경 검증은 이관 후.
 - [MIGRATION_MANIFEST.md](MIGRATION_MANIFEST.md): 로컬 원본/공개본 SHA-256 및 이관 범위. 원문 미확인 상태에서 요약으로 재구성하지 않았다. D3A 공개본에서는 원시 관측값만 공개하지 않으며 자료 URL, 기간, 산식, 제한, 결과를 보존한다.
 - 다음 회차: [현재 상태](../docs/CURRENT_STATE.md)의 사용자 확정 DL2 기준 D4b-1 거래 판단 기술 감사 완료(경제 실증 미완), D4b-1X 전체 지도 완료, D4b-1Y 계열별 심화 1차 완료, D4b-2A 수급·체결·호가 기술 감사 1차 완료, D4b-2B 시장 폭·RS·거래대금/VWAP/VP/PIT/API 1차 완료, D4b-3 파생 기술 감사 1차 완료, B3c/M1 매크로 PIT/API 1차 완료, M2 6사 노출 기술 감사 1차 완료, D4c-1 B 거래 정책 기술 감사 1차 완료, D4c-2 체결/시변비용·과최적화 기술 감사 완료, D4c-3A 대량 역사 수정 OHLC 가격-only 제한 실증 1차 완료, **M2b 실제 노출/시장 반응 및 D4c-3B 원주가/PIT·시장/기간 확대 공동 우선**, 1Y 후속 패턴/고급/MTF, B3c/M 외부 환경과 기업·업종 가치/위험 연결은 동급 독립 축(다년 B3b/L 잔여 유지), D4b-2/3 수급/파생 및 D4c 매매정책 후속; B3a/C4C 사건·기대치/정의 기술 감사 일부 완료; DP1a/D4a 기술 진단은 일부 완료, R2-B2 raw/권리/시장·업종/실측 및 D4a 경제 실증 해당 게이트 통과 후. R1-B(Claude Pro, 승인 필요)·R2-B2(API 권리/실응답/뉴스/컨센서스) 병행. 전체 PIT 게이트 및 R3-D4 수급/파생, R3-D5 통합은 유지.
 

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "baseline_commit": "63f8c4093f5d896a8f6f3d5704c9513d198e7cea",
+  "baseline_branch": "main",
+  "last_research_milestone": "R3-SF3",
+  "purpose": "Frozen transfer integrity, not strategy validity or current-session semantic verification",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "git_blob_sha": "dd5818bfe81b35ba7ed40637f3e2e5b27f1ddc03"
+    },
+    {
+      "path": "decisions/0001-github-public.md",
+      "git_blob_sha": "16453a6b350a49102b7a4568d9db6c9566b0d131"
+    },
+    {
+      "path": "docs/COMPLETION_CRITERIA.md",
+      "git_blob_sha": "9827cef410283a44a0e919574e7a1a7c690738f1"
+    },
+    {
+      "path": "docs/CURRENT_STATE.md",
+      "git_blob_sha": "38216a9bb588c99b2fe3d8e214ada9a26f02fef6"
+    },
+    {
+      "path": "docs/HANDOFF_PROTOCOL.md",
+      "git_blob_sha": "01f391238ea39f3cfca17f70e3679d1736e484db"
+    },
+    {
+      "path": "docs/PROJECT_CANON.md",
+      "git_blob_sha": "448999c6554a16530d0d4e0234a3d45779f4fd59"
+    },
+    {
+      "path": "docs/QUALITY_POLICY.md",
+      "git_blob_sha": "6d675eb98e9e8759f7283cebb9996deee16ebecc"
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "git_blob_sha": "268395e2df65bb22036a87f0eb4629ab7d1f988d"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "54ec379d96dca6ceb47939448b614e2635bc65ca"
+    },
+    {
+      "path": "research/ai-operation/AI_INVESTMENT_OFFICE_CLAUDE_PRO_OPERATION_R1A_v0.1_20261227.md",
+      "git_blob_sha": "48c2568385a3614afbe4cdc54112efbfc581faf6"
+    },
+    {
+      "path": "research/data-sources/SOURCE_REGISTRY.md",
+      "git_blob_sha": "d31ab6f9c403271ce84740d228d3ddd7d3073924"
+    },
+    {
+      "path": "research/empirical-validation/AI_INVESTMENT_OFFICE_ISSUER_CASH_DILUTION_R3SF2_v0.1_20261229.md",
+      "git_blob_sha": "bf2608a2d935f09555a92260938bbab7264543cd"
+    },
+    {
+      "path": "research/empirical-validation/AI_INVESTMENT_OFFICE_KR_PRICE_VOLUME_R3SF3_v0.1_20261229.md",
+      "git_blob_sha": "8c8b6192554c7c785397ca2c4fa561fa43deb013"
+    },
+    {
+      "path": "research/empirical-validation/AI_INVESTMENT_OFFICE_PRICE_VOLUME_STRUCTURE_R3D4S1_v0.1_20261228.md",
+      "git_blob_sha": "2c21821c81c5a2422f15eba1c205cc8846838dc8"
+    },
+    {
+      "path": "research/empirical-validation/AI_INVESTMENT_OFFICE_RELEASE_REVISION_EVENTS_R3B3CM1A_v0.1_20261228.md",
+      "git_blob_sha": "fca20e8897007a24a99fa09d3139cf2b43d33a98"
+    },
+    {
+      "path": "research/empirical-validation/AI_INVESTMENT_OFFICE_STRATEGY_FIRST_R3SF1_v0.1_20261228.md",
+      "git_blob_sha": "6f6e44ccaf489cfe6181c760d72ad2e05f5b2e00"
+    },
+    {
+      "path": "research/empirical-validation/R3SF3_KR_METHOD_v0.1.mjs",
+      "git_blob_sha": "5959d2d06a6694fd9ac84e5108b80119d77a6591"
+    },
+    {
+      "path": "research/empirical-validation/R3SF3_KR_OBSERVATIONS_v0.1.json",
+      "git_blob_sha": "dd784ab9d5c4c2c4dc950bec7b9b065f2c177b3b"
+    },
+    {
+      "path": "research/empirical-validation/R3SF3_KR_PREREGISTRATION_v0.1.json",
+      "git_blob_sha": "8b6f71e56ac560a40571569e3761c87f78eb3fd7"
+    },
+    {
+      "path": "research/INDEX.md",
+      "git_blob_sha": "c1272b3fe63a65d3775c71cd3b89845cd4626510"
+    },
+    {
+      "path": "research/investment-strategies/AI_INVESTMENT_OFFICE_DUAL_DECISION_CONTRACT_R3DL2_v0.1_20261227.md",
+      "git_blob_sha": "3206f28fc1a51f53cbc87eebea3978dfb023823d"
+    },
+    {
+      "path": "research/investment-strategies/STRATEGY_DECISION_REQUIREMENTS_v0.1.md",
+      "git_blob_sha": "e2ad3685bd2d11a443f045a1585dd7f9e4288d8a"
+    },
+    {
+      "path": "research/methodology/RESEARCH_LESSONS.md",
+      "git_blob_sha": "f0fd49fa5fb6e03357309ca6f4e913178baaac43"
+    },
+    {
+      "path": "research/methodology/UDRP-alpha.4.md",
+      "git_blob_sha": "3becdba47360be9830fca96119869572bcbc90c8"
+    },
+    {
+      "path": "research/MIGRATION_MANIFEST.md",
+      "git_blob_sha": "c43d8b5e19f6fbcd43877b1dcd8d67264cd9513a"
+    },
+    {
+      "path": "research/RESEARCH_OPERATING_STANDARD.md",
+      "git_blob_sha": "5e719c1b618829d53e0f1438cfaf3ad211b62ad8"
+    }
+  ]
+}

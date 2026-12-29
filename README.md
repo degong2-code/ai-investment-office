@@ -7,10 +7,11 @@ AI-powered investment research and decision support system.
 ## 시작하기
 - [제품 정본](docs/PROJECT_CANON.md) — 승인된 방향과 잠정 설계
 - [현재 상태](docs/CURRENT_STATE.md) — 다음 작업과 검증 한계
-- [연구 색인](research/INDEX.md) — 기존 연구 8건(제품 정본 포함)의 위치
+- [연구 색인](research/INDEX.md) — 누적 연구와 실증·검증 한계의 위치
 - [로드맵](docs/ROADMAP.md) — 연구 → 검증 → 사양 → 구현 순서
 - [품질 정책](docs/QUALITY_POLICY.md) — 증거, 시점, 데이터, 검증
 - [완성 기준](docs/COMPLETION_CRITERIA.md) — V1.0 후보 수용 게이트
+- [Codex 독립 복원 인계 (2026-12-29)](docs/handoff/CODEX_HANDOFF_20261229.md) — 첫 세션 절차 및 기준 상태 확인
 - [인계 규칙](docs/HANDOFF_PROTOCOL.md) — AI·세션 변경 시 복원
 - [공개 저장소/정보 분리 결정](decisions/0001-github-public.md)
 

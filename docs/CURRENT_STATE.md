@@ -1,6 +1,9 @@
 # 현재 상태 — 2026-12-29 KST
 이 문서는 현재 의사결정·열린 게이트·다음 작업만 담는다. 역사 결과는 [연구 색인](../research/INDEX.md), [로드맵](ROADMAP.md), [공급원 등록부](../research/data-sources/SOURCE_REGISTRY.md)와 개별 고정 보고서가 정본이다. [직전 상세 상태 전문 스냅샷](https://github.com/degong2-code/ai-investment-office/blob/b95df8ffba3107345edc4719847b10b1c3418882/docs/CURRENT_STATE.md)의 모든 기존 미해결 의무를 보존하며 해당 업무에서 참조한다. 장기 backlog를 매회 ‘현재’로 재기록하지 않는다.
 
+## 운영 인계 준비 (연구 마일스톤 불변)
+[Codex 독립 복원 인계](handoff/CODEX_HANDOFF_20261229.md), [baseline manifest](handoff/CODEX_HANDOFF_MANIFEST_20261229.json), [harness pilot](handoff/CODEX_HARNESS_PILOT_20261229.md). 이관 준비만 시행. 실제 대상 Codex 환경의 복원/도구/권한은 미검증, 사용자 첫 확인 후 연구 재개. 제품 Claude Pro 기본 전제, A/B/R 연구 우선순위, 기존 backlog·미해결 게이트 유지.
+
 ## 최신 마일스톤: R3-SF3
 [국내 개별주 가격·거래량 정책](../research/empirical-validation/AI_INVESTMENT_OFFICE_KR_PRICE_VOLUME_R3SF3_v0.1_20261229.md) · [사전](../research/empirical-validation/R3SF3_KR_PREREGISTRATION_v0.1.json) · [집계](../research/empirical-validation/R3SF3_KR_OBSERVATIONS_v0.1.json) · [방법](../research/empirical-validation/R3SF3_KR_METHOD_v0.1.mjs). 신규 실제 12개 종목/20,554 raw OHLCV (2020–2026-12-24), 342/342 내부 검사. 사전 조건 5개 조합, T+2 30bp BASE 682 signals/109 closed win46.79% mean+1.339%; FULL26/6 win33.33% mean+1.783%, 모두 2020–23; PRICE_EXPAND 사건 +0.540% vs 순차 -0.309%; 최신 기업행위 체크 구간 BASE87/0 deals (24 pivot lost,30 chase,33 risk). **지표 조합 승격 없음, 최근 승률 미관측.** T+1 가상 비교, 실제 availability/권리/사건/가격 세션·거래량 범위 미확정. B 후보→실행 단계 및 no entry 결정 필요; source KR-11a는 역사 진단 한정(실운영 불충족). 다음 B 독립 universe/기업행위 원문·시점 gate, 구조적 entry/실제 시점 비교 및 A 원본 공시+가격 동급 우선; R/AI 증분은 유지.
 
