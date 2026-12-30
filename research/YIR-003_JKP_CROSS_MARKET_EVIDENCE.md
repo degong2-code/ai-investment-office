@@ -123,3 +123,6 @@ python research/tools/yir003_jkp_analysis.py --data-dir /path/to/private-jkp
 - [ZIP 접근/검증 및 다운로드 코드](tools/yir003_jkp_fetch.py), [통계·검산 코드](tools/yir003_jkp_analysis.py)
 - [264개 집계 결과(산술 연환산, 데이터 원시 수익률 없음)](artifacts/YIR003_JKP_AGGREGATE.csv): 세 가중·두 시장·8개 신호의 공통/장기 및 기간별/신호별 최대 공통 표본. 수치 컬럼은 본문 정의(%, %p, 단 active_break_even_bps_per_month는 bp). 통계적 구간 누락은 시간 단절 등 조건 미충족. n/n_min 및 n_median_long은 월수/세 군 최소 종목수/선택군 중앙 종목수.
 - 출처 표기: JKP Global Factor Data, CC BY-NC 4.0. 결과는 직접 집계·검산한 탐색 연구이며 저자/배포자가 이를 승인하거나 실투자 수익을 보장한다는 의미가 아니다.
+
+## 7. 2026-12-31 후속 원천 코드 감사
+[YIR-006](YIR-006_SELECTION_TIMING_INTERACTION.md#2-데이터원천-방법-확인과-핵심-제약)에서 현재 공개 JKP 생성 코드의 정렬 입력이 다음 달 초과수익 관측 여부(non-null)로 제한되는 것을 확인했다([확인 코드](https://github.com/bkelly-lab/jkp-data/blob/5795c66cb9296da342b1910a8a972808375be196/src/jkp/data/aux_functions.py#L10777-L10796)). 현재 코드와 YIR-003 사용 배포 자료의 생성 commit 동일성 및 실제 편향의 방향/크기는 미확인. 과거 월별 집계 계산 자체를 변경하지 않으나, 미래 정보 없는 실제 역사적 종목군을 구성해 별도 검증하기 전 실전 성과로 해석할 수 없다. 원천 데이터 권리·시점·거래비용 한계 유지.
