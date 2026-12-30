@@ -1,0 +1,233 @@
+{
+  "inputs": {
+    "JKP_KOR": {
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bmkt%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "sha256": "69153a49f9d3f56a85ecc04bdbedec9f1f33e1cf49dfe8178e85254638aeb6a1",
+      "bytes": 149494,
+      "member": "[kor]_[mkt]_[daily]_[vw].csv",
+      "rows": 9945,
+      "start": "1986-01-06",
+      "end": "2025-12-30",
+      "main_rows": 6409,
+      "main_max_gap_days": 11,
+      "main_weekend_rows": 0,
+      "main_min_stocks": 619
+    },
+    "JKP_USA": {
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bmkt%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "sha256": "850d27923749582243124e6d0eb8b39eb174665203a8e9066c7c5f506ab24f8c",
+      "bytes": 393883,
+      "member": "[usa]_[mkt]_[daily]_[vw].csv",
+      "rows": 26300,
+      "start": "1926-01-02",
+      "end": "2025-12-31",
+      "main_rows": 6539,
+      "main_max_gap_days": 7,
+      "main_weekend_rows": 0,
+      "main_min_stocks": 4199
+    },
+    "FF_USA": {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+      "sha256": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa",
+      "bytes": 178487,
+      "member": "F-F_Research_Data_Factors_daily.csv",
+      "header": "This file was created by using the 202610 CRSP database.",
+      "rows": 26360,
+      "start": "1926-07-01",
+      "end": "2026-10-30",
+      "main_rows": 6539,
+      "main_max_gap_days": 7,
+      "main_weekend_rows": 0
+    }
+  },
+  "audits": {
+    "JKP_KOR": {
+      "signal_phi": {
+        "sma200": {
+          "sma200": 1.0,
+          "sma50_200": 0.724054,
+          "mom252": 0.54973,
+          "breakout20": 0.314515,
+          "rsi30_55": -0.496812,
+          "rsi_sma": 0.11055
+        },
+        "sma50_200": {
+          "sma200": 0.724054,
+          "sma50_200": 1.0,
+          "mom252": 0.529385,
+          "breakout20": 0.064393,
+          "rsi30_55": -0.26024,
+          "rsi_sma": 0.112179
+        },
+        "mom252": {
+          "sma200": 0.54973,
+          "sma50_200": 0.529385,
+          "mom252": 1.0,
+          "breakout20": 0.210666,
+          "rsi30_55": -0.271447,
+          "rsi_sma": 0.088697
+        },
+        "breakout20": {
+          "sma200": 0.314515,
+          "sma50_200": 0.064393,
+          "mom252": 0.210666,
+          "breakout20": 1.0,
+          "rsi30_55": -0.522104,
+          "rsi_sma": -0.131009
+        },
+        "rsi30_55": {
+          "sma200": -0.496812,
+          "sma50_200": -0.26024,
+          "mom252": -0.271447,
+          "breakout20": -0.522104,
+          "rsi30_55": 1.0,
+          "rsi_sma": 0.243636
+        },
+        "rsi_sma": {
+          "sma200": 0.11055,
+          "sma50_200": 0.112179,
+          "mom252": 0.088697,
+          "breakout20": -0.131009,
+          "rsi30_55": 0.243636,
+          "rsi_sma": 1.0
+        }
+      }
+    },
+    "JKP_USA": {
+      "signal_phi": {
+        "sma200": {
+          "sma200": 1.0,
+          "sma50_200": 0.736182,
+          "mom252": 0.635157,
+          "breakout20": 0.402537,
+          "rsi30_55": -0.443666,
+          "rsi_sma": 0.077217
+        },
+        "sma50_200": {
+          "sma200": 0.736182,
+          "sma50_200": 1.0,
+          "mom252": 0.664745,
+          "breakout20": 0.175526,
+          "rsi30_55": -0.234695,
+          "rsi_sma": 0.077444
+        },
+        "mom252": {
+          "sma200": 0.635157,
+          "sma50_200": 0.664745,
+          "mom252": 1.0,
+          "breakout20": 0.224395,
+          "rsi30_55": -0.238314,
+          "rsi_sma": -0.014113
+        },
+        "breakout20": {
+          "sma200": 0.402537,
+          "sma50_200": 0.175526,
+          "mom252": 0.224395,
+          "breakout20": 1.0,
+          "rsi30_55": -0.46949,
+          "rsi_sma": -0.150811
+        },
+        "rsi30_55": {
+          "sma200": -0.443666,
+          "sma50_200": -0.234695,
+          "mom252": -0.238314,
+          "breakout20": -0.46949,
+          "rsi30_55": 1.0,
+          "rsi_sma": 0.295597
+        },
+        "rsi_sma": {
+          "sma200": 0.077217,
+          "sma50_200": 0.077444,
+          "mom252": -0.014113,
+          "breakout20": -0.150811,
+          "rsi30_55": 0.295597,
+          "rsi_sma": 1.0
+        }
+      }
+    },
+    "FF_USA": {
+      "signal_phi": {
+        "sma200": {
+          "sma200": 1.0,
+          "sma50_200": 0.743847,
+          "mom252": 0.664222,
+          "breakout20": 0.377855,
+          "rsi30_55": -0.409384,
+          "rsi_sma": 0.072748
+        },
+        "sma50_200": {
+          "sma200": 0.743847,
+          "sma50_200": 1.0,
+          "mom252": 0.674806,
+          "breakout20": 0.177792,
+          "rsi30_55": -0.212936,
+          "rsi_sma": 0.073425
+        },
+        "mom252": {
+          "sma200": 0.664222,
+          "sma50_200": 0.674806,
+          "mom252": 1.0,
+          "breakout20": 0.222457,
+          "rsi30_55": -0.206466,
+          "rsi_sma": 0.00957
+        },
+        "breakout20": {
+          "sma200": 0.377855,
+          "sma50_200": 0.177792,
+          "mom252": 0.222457,
+          "breakout20": 1.0,
+          "rsi30_55": -0.433065,
+          "rsi_sma": -0.154983
+        },
+        "rsi30_55": {
+          "sma200": -0.409384,
+          "sma50_200": -0.212936,
+          "mom252": -0.206466,
+          "breakout20": -0.433065,
+          "rsi30_55": 1.0,
+          "rsi_sma": 0.337501
+        },
+        "rsi_sma": {
+          "sma200": 0.072748,
+          "sma50_200": 0.073425,
+          "mom252": 0.00957,
+          "breakout20": -0.154983,
+          "rsi30_55": 0.337501,
+          "rsi_sma": 1.0
+        }
+      }
+    }
+  },
+  "rows": 672,
+  "cost_bps": [
+    0,
+    10,
+    25,
+    50
+  ],
+  "lags": [
+    2,
+    3
+  ],
+  "periods": {
+    "2000-25": [
+      "2000-01-01",
+      "2025-12-31"
+    ],
+    "2000-12": [
+      "2000-01-01",
+      "2012-12-31"
+    ],
+    "2013-19": [
+      "2013-01-01",
+      "2019-12-31"
+    ],
+    "2020-25": [
+      "2020-01-01",
+      "2025-12-31"
+    ]
+  },
+  "annualizer": 252,
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}
