@@ -8,3 +8,4 @@
 
 ## 신규 연구
 - 2026-12-30 [YIR-001 — 주식 수익의 원천, 개인의 경쟁우위와 AI의 투자 가치](YIR-001_RETURN_SOURCES_AI_EDGE.md): 대표 연구·반증·한국/미국 차이·공개 재사용 자산 탐색. 문헌 기반, 자체 백테스트/실전 미수행. [통합 지식](../knowledge/RETURN_SOURCES_AND_DECISIONS.md).
+- 2026-12-30 [YIR-002 — 대표 투자 방법의 비교와 실증 후보](YIR-002_INVESTMENT_METHODS_COMPARISON.md): 실제 규칙 후보·문헌 수치/반례·공개 JKP 데이터 경로 및 후속 실증 요청. 자체 백테스트 미수행. [통합 지식](../knowledge/INVESTMENT_METHODS_AND_IMPLEMENTATION.md).
