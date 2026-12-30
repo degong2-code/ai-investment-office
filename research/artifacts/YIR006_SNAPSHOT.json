@@ -1,0 +1,1016 @@
+{
+  "inputs": [
+    {
+      "name": "kor_mkt_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bmkt%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 149494,
+      "sha256": "69153a49f9d3f56a85ecc04bdbedec9f1f33e1cf49dfe8178e85254638aeb6a1",
+      "member": "[kor]_[mkt]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_be_me_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bbe_me%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 337278,
+      "sha256": "f460c20ea8bd5b64ae5d6785743f19074cdd95f61dc247803d11720a49b63fca",
+      "member": "[kor]_[be_me]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_gp_at_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bgp_at%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 335652,
+      "sha256": "ea6103584e6930e1f97eb4139874986315780f7dc19a567a0fd7b00af9da2762",
+      "member": "[kor]_[gp_at]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_f_score_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bf_score%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 308688,
+      "sha256": "350f7760a7376311ac14104c962a03bf5e09c47a1b578fcdf106d6ab7894e65e",
+      "member": "[kor]_[f_score]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_sale_gr1_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bsale_gr1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 331164,
+      "sha256": "468d665acc0ef85d8b18600fa8c2ee0c781a69278666e3a01634c58efa8872be",
+      "member": "[kor]_[sale_gr1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_niq_at_chg1_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bniq_at_chg1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 168827,
+      "sha256": "707ae13d63307326885455ad78b637b44583134166a0ed163220603ccebd6328",
+      "member": "[kor]_[niq_at_chg1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_niq_su_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bniq_su%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 135021,
+      "sha256": "e1af0db89a3f5cfb5dab01f45b62716cee28c2c43b2e88fbb11b2a60a39ca767",
+      "member": "[kor]_[niq_su]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_ret_12_1_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bret_12_1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 410950,
+      "sha256": "28baabb4e91e4317e67d30fbfa337f62faba37cdf510010571a3b6cac5303889",
+      "member": "[kor]_[ret_12_1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_ret_1_0_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bret_1_0%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 424768,
+      "sha256": "43853e6e02b3d6e2ec14d4518cd3bcef4918dfdc3ecd4c01f6ae3410333e63c6",
+      "member": "[kor]_[ret_1_0]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_be_me_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bbe_me%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 118384,
+      "sha256": "a0ef7275ea787f781d72384147eee2220757e8faaac2fe7be468e232db3bced6",
+      "member": "[kor]_[be_me]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_gp_at_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bgp_at%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 117222,
+      "sha256": "c7691373f15e96c3e0e9b42a5d15e6ec8e03701e3e35ccab6871a0d06eb18094",
+      "member": "[kor]_[gp_at]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_f_score_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bf_score%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 108875,
+      "sha256": "d53817c42320e87c6c18369e25fe591a6993f958ef0dc708819c1d1c5ee63970",
+      "member": "[kor]_[f_score]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_sale_gr1_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bsale_gr1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 118131,
+      "sha256": "15a7d180b2311856a5b3d74ad09d5c1c795eaa945bb9ab2e57f422652bddae6c",
+      "member": "[kor]_[sale_gr1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_niq_at_chg1_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bniq_at_chg1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 59636,
+      "sha256": "c01eeb29c8fe1ca5b4f262919e3934c9f25f6ad3797f892028adf32ec85b59ff",
+      "member": "[kor]_[niq_at_chg1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_niq_su_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bniq_su%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 47248,
+      "sha256": "8d73f351a5f48a4626382f842f7a03ab245acfde0d0cf966fb7763567d19dd7e",
+      "member": "[kor]_[niq_su]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_ret_12_1_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bret_12_1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 148684,
+      "sha256": "0d061fc0444c620f682b5b525cb84d068933e8ee9e4cc9ba04fcb150d0c2c3e4",
+      "member": "[kor]_[ret_12_1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_ret_1_0_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bret_1_0%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 154472,
+      "sha256": "cf31d21a9c86cff91aebe7676fdb6676c233fee203f1189bfe46d9cbab1b5b41",
+      "member": "[kor]_[ret_1_0]_[daily]_[vw].csv"
+    },
+    {
+      "name": "kor_mkt_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/%5Bkor%5D_%5Bmkt%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 150410,
+      "sha256": "a3913ad9d60ea9ae35e353601c076661ac7138b11b21879347b704b4baa2e70c",
+      "member": "[kor]_[mkt]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "kor_be_me_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bbe_me%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 340978,
+      "sha256": "0476056c71e83ef226716b848017058d2765e1f26bb9056f7410f1d94528bcb2",
+      "member": "[kor]_[be_me]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "kor_gp_at_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bgp_at%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 339202,
+      "sha256": "13ad9a15997c40602036414d18ce793dea1b3b6491cb312e098c0ccb2db67095",
+      "member": "[kor]_[gp_at]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "kor_f_score_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bf_score%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 313538,
+      "sha256": "c619675b19359c5adf0ff38aa1df04f9d27216cb2813d5d5e2019b83e9e9fb67",
+      "member": "[kor]_[f_score]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "kor_sale_gr1_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bsale_gr1%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 336570,
+      "sha256": "9c1766f3c5766ea3195b688a92f186b36e563c2554522e4b52ba1a6856d67ae7",
+      "member": "[kor]_[sale_gr1]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "kor_niq_at_chg1_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bniq_at_chg1%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 169163,
+      "sha256": "768fa0e9f7b219f79b88b0f4fb290a9f0932275c29a9cb26512b478f4e46e56e",
+      "member": "[kor]_[niq_at_chg1]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "kor_niq_su_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bniq_su%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 137664,
+      "sha256": "f4356c70a62ea304f240d6a1a2c4a3fb26dd04c8ec14431b33c00eb4aea5e218",
+      "member": "[kor]_[niq_su]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "kor_ret_12_1_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bret_12_1%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 417883,
+      "sha256": "6625f7605570894bf01bff037cf38a2524d5cdc9d115a098b8f37f5f78a45b52",
+      "member": "[kor]_[ret_12_1]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "kor_ret_1_0_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Bkor%5D_%5Bret_1_0%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 432258,
+      "sha256": "b2a97601c7f1afef44e148c5cabb8b5291f8411823f287df188d6f59f89c182c",
+      "member": "[kor]_[ret_1_0]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "usa_mkt_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bmkt%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 393883,
+      "sha256": "850d27923749582243124e6d0eb8b39eb174665203a8e9066c7c5f506ab24f8c",
+      "member": "[usa]_[mkt]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_be_me_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bbe_me%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 822389,
+      "sha256": "6a951f7e84d9c9040b5cb6482a240413168873a64171942e4ec77f4aa0925b8a",
+      "member": "[usa]_[be_me]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_gp_at_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bgp_at%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 822664,
+      "sha256": "8da1d88e760757aeb186be1998953da0ee0381e0a772c2557d0ae2f2362be6d9",
+      "member": "[usa]_[gp_at]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_f_score_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bf_score%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 801025,
+      "sha256": "922f98d5d4357061b650abaf0d1fc7640b3b98d595ec22a76ad0e1a398c0ae62",
+      "member": "[usa]_[f_score]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_sale_gr1_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bsale_gr1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 821298,
+      "sha256": "84e1a4c54020d82711d0e6c534dec4cefe645c7e2acbbce379e213afcaed5ca1",
+      "member": "[usa]_[sale_gr1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_niq_at_chg1_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bniq_at_chg1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 649122,
+      "sha256": "e5671669645feb84165250248d8f6ddc19aad9ddbf24245c6b82e6d8038469e7",
+      "member": "[usa]_[niq_at_chg1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_niq_su_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bniq_su%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 668937,
+      "sha256": "627ae5a998ae0a52a00afe256c392e87d71b4b9f33c2a4a6a587a0b45ac4dbee",
+      "member": "[usa]_[niq_su]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_ret_12_1_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bret_12_1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 1145928,
+      "sha256": "2990c7bc34378b214fa6e33143dd29383c1fcdf639b42b9b2906101df93819a9",
+      "member": "[usa]_[ret_12_1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_ret_1_0_vw_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bret_1_0%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 1155304,
+      "sha256": "bff4b6c406190233ca878a1fca51cb0bafccaa07d983ae96b8911ec46a27978c",
+      "member": "[usa]_[ret_1_0]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_be_me_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bbe_me%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 299999,
+      "sha256": "d88bacda827d8c823461e3d98784d3286b65838793eb009ba59d4979b0f51636",
+      "member": "[usa]_[be_me]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_gp_at_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bgp_at%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 299939,
+      "sha256": "4ecd7b6b6f7e04d8c351fb014e7972234e8d2b5523c107e19b213db7abb6e355",
+      "member": "[usa]_[gp_at]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_f_score_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bf_score%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 293680,
+      "sha256": "a7f4738101710ec7c80fed72a6c19d20a357b861125488cd420e700963dbf262",
+      "member": "[usa]_[f_score]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_sale_gr1_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bsale_gr1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 298641,
+      "sha256": "8fc6d0c3b73fc05af4cf0acb67f4fd1d14e49e55c6710472e9abada87f24fc2c",
+      "member": "[usa]_[sale_gr1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_niq_at_chg1_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bniq_at_chg1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 237585,
+      "sha256": "f96cefb9a8b9ab908232499e5bde978ffdca7a15048e5bda0b015e41b1c3ed21",
+      "member": "[usa]_[niq_at_chg1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_niq_su_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bniq_su%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 246309,
+      "sha256": "2e3f3a34b72a98ab5ea140c5fb532d26a46de9fb18ded781b433a3761d5f4d0c",
+      "member": "[usa]_[niq_su]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_ret_12_1_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bret_12_1%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 416579,
+      "sha256": "72196fd7c5328923b5066b248695da9892811d4964106305f12df5918283c606",
+      "member": "[usa]_[ret_12_1]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_ret_1_0_vw_factor.zip",
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bret_1_0%5D_%5Bdaily%5D_%5Bvw%5D.zip",
+      "bytes": 423498,
+      "sha256": "6f80eb9b6505c15fb1608183e97da1d16bebe518d83f0b43ffb1202b8cfb7a3e",
+      "member": "[usa]_[ret_1_0]_[daily]_[vw].csv"
+    },
+    {
+      "name": "usa_mkt_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/%5Busa%5D_%5Bmkt%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 397614,
+      "sha256": "0275b7f6c85b7d93d974174bd3e325abb05cc0d7aff75437f9e18051361a49bd",
+      "member": "[usa]_[mkt]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "usa_be_me_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bbe_me%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 838131,
+      "sha256": "218871a8b72def3179d18932f687a818ff6c1165d1aaeaa74e5eff32275f8fc3",
+      "member": "[usa]_[be_me]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "usa_gp_at_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bgp_at%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 837617,
+      "sha256": "e936f7f326b29dbcb47e09bb35694717295be94d67faeeb60c2a7347c3138b37",
+      "member": "[usa]_[gp_at]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "usa_f_score_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bf_score%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 813003,
+      "sha256": "5f18daa03c5da553bfc159c8ee01e6a1d75096c7c7cf1030c6d386eea0d4019b",
+      "member": "[usa]_[f_score]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "usa_sale_gr1_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bsale_gr1%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 830165,
+      "sha256": "aee8b0c85c81b480d1ff481bb8c271aa11c97651df2cade7da75eca9dfec70e2",
+      "member": "[usa]_[sale_gr1]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "usa_niq_at_chg1_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bniq_at_chg1%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 649575,
+      "sha256": "6e86b9ce43ec9fd3cb18e737b0373c41d2f8a904806d4684c5367e262d601599",
+      "member": "[usa]_[niq_at_chg1]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "usa_niq_su_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bniq_su%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 680641,
+      "sha256": "1eead3af63dd0ea2a71427dfca07a3057bb2d13388671ef52010f198097983ce",
+      "member": "[usa]_[niq_su]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "usa_ret_12_1_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bret_12_1%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 1160237,
+      "sha256": "77f3958a839c7b1e3756425adeb9e7bd8a46dd2d8faf9041730e234a0645758a",
+      "member": "[usa]_[ret_12_1]_[daily]_[vw_cap].csv"
+    },
+    {
+      "name": "usa_ret_1_0_vw_cap_day.zip",
+      "url": "https://data.jkpfactors.com/public/portfolios/%5Busa%5D_%5Bret_1_0%5D_%5Bdaily%5D_%5Bvw_cap%5D.zip",
+      "bytes": 1173191,
+      "sha256": "4a43f7d980fffab930e49165e30935ae86d7332acdc09146c82e509f1670fa0f",
+      "member": "[usa]_[ret_1_0]_[daily]_[vw_cap].csv"
+    }
+  ],
+  "manifest_sha256": "3a5647ad2c053c88410b4cdcddd0377405bb2cb30c3e3932905064d7ba322ca2",
+  "source_aux_blob_sha": "1946bebc80a88f6809cc75d28e29b4ddbbe5c0db",
+  "source_code": "https://github.com/bkelly-lab/jkp-data/blob/5795c66cb9296da342b1910a8a972808375be196/src/jkp/data/aux_functions.py",
+  "qa": [
+    {
+      "country": "kor",
+      "weight": "vw",
+      "code": "be_me",
+      "all_rows": 23532,
+      "valid_dates": 7802,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw",
+      "code": "gp_at",
+      "all_rows": 23521,
+      "valid_dates": 7802,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw",
+      "code": "f_score",
+      "all_rows": 21875,
+      "valid_dates": 7276,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw",
+      "code": "sale_gr1",
+      "all_rows": 23079,
+      "valid_dates": 7556,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw",
+      "code": "niq_at_chg1",
+      "all_rows": 11709,
+      "valid_dates": 3868,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw",
+      "code": "niq_su",
+      "all_rows": 9515,
+      "valid_dates": 3170,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw",
+      "code": "ret_12_1",
+      "all_rows": 27876,
+      "valid_dates": 8981,
+      "outside_market_dates": 1,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw",
+      "code": "ret_1_0",
+      "all_rows": 28740,
+      "valid_dates": 9192,
+      "outside_market_dates": 2,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw_cap",
+      "code": "be_me",
+      "all_rows": 23532,
+      "valid_dates": 7802,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw_cap",
+      "code": "gp_at",
+      "all_rows": 23521,
+      "valid_dates": 7802,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw_cap",
+      "code": "f_score",
+      "all_rows": 21875,
+      "valid_dates": 7276,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw_cap",
+      "code": "sale_gr1",
+      "all_rows": 23079,
+      "valid_dates": 7556,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw_cap",
+      "code": "niq_at_chg1",
+      "all_rows": 11709,
+      "valid_dates": 3868,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw_cap",
+      "code": "niq_su",
+      "all_rows": 9515,
+      "valid_dates": 3170,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw_cap",
+      "code": "ret_12_1",
+      "all_rows": 27876,
+      "valid_dates": 8981,
+      "outside_market_dates": 1,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "kor",
+      "weight": "vw_cap",
+      "code": "ret_1_0",
+      "all_rows": 28740,
+      "valid_dates": 9192,
+      "outside_market_dates": 2,
+      "2013-25_market_days": 3170,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1697,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1473,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3217,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw",
+      "code": "be_me",
+      "all_rows": 56925,
+      "valid_dates": 18951,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw",
+      "code": "gp_at",
+      "all_rows": 56925,
+      "valid_dates": 18951,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw",
+      "code": "f_score",
+      "all_rows": 55239,
+      "valid_dates": 18369,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw",
+      "code": "sale_gr1",
+      "all_rows": 56079,
+      "valid_dates": 18692,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw",
+      "code": "niq_at_chg1",
+      "all_rows": 43801,
+      "valid_dates": 14146,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw",
+      "code": "niq_su",
+      "all_rows": 46182,
+      "valid_dates": 15393,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw",
+      "code": "ret_12_1",
+      "all_rows": 78006,
+      "valid_dates": 26001,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw",
+      "code": "ret_1_0",
+      "all_rows": 78828,
+      "valid_dates": 26275,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw_cap",
+      "code": "be_me",
+      "all_rows": 56925,
+      "valid_dates": 18951,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw_cap",
+      "code": "gp_at",
+      "all_rows": 56925,
+      "valid_dates": 18951,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw_cap",
+      "code": "f_score",
+      "all_rows": 55239,
+      "valid_dates": 18369,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw_cap",
+      "code": "sale_gr1",
+      "all_rows": 56079,
+      "valid_dates": 18692,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw_cap",
+      "code": "niq_at_chg1",
+      "all_rows": 43801,
+      "valid_dates": 14146,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw_cap",
+      "code": "niq_su",
+      "all_rows": 46182,
+      "valid_dates": 15393,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw_cap",
+      "code": "ret_12_1",
+      "all_rows": 78006,
+      "valid_dates": 26001,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    },
+    {
+      "country": "usa",
+      "weight": "vw_cap",
+      "code": "ret_1_0",
+      "all_rows": 78828,
+      "valid_dates": 26275,
+      "outside_market_dates": 0,
+      "2013-25_market_days": 3249,
+      "2013-25_missing": 0,
+      "2013-19_market_days": 1741,
+      "2013-19_missing": 0,
+      "2020-25_market_days": 1508,
+      "2020-25_missing": 0,
+      "2000-12_market_days": 3269,
+      "2000-12_missing": 0
+    }
+  ],
+  "spread_checks": [
+    {
+      "country": "kor",
+      "code": "be_me",
+      "rows": 7808,
+      "max_abs_error": 1.1188966420050406e-16
+    },
+    {
+      "country": "kor",
+      "code": "gp_at",
+      "rows": 7807,
+      "max_abs_error": 1.734723475976807e-16
+    },
+    {
+      "country": "kor",
+      "code": "f_score",
+      "rows": 7297,
+      "max_abs_error": 1.1796119636642288e-16
+    },
+    {
+      "country": "kor",
+      "code": "sale_gr1",
+      "rows": 7679,
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "country": "kor",
+      "code": "niq_at_chg1",
+      "rows": 3902,
+      "max_abs_error": 1.0928757898653885e-16
+    },
+    {
+      "country": "kor",
+      "code": "niq_su",
+      "rows": 3170,
+      "max_abs_error": 1.0451708942760263e-16
+    },
+    {
+      "country": "kor",
+      "code": "ret_12_1",
+      "rows": 9252,
+      "max_abs_error": 1.1796119636642288e-16
+    },
+    {
+      "country": "kor",
+      "code": "ret_1_0",
+      "rows": 9488,
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "country": "usa",
+      "code": "be_me",
+      "rows": 18975,
+      "max_abs_error": 1.0668549377257364e-16
+    },
+    {
+      "country": "usa",
+      "code": "gp_at",
+      "rows": 18975,
+      "max_abs_error": 1.0581813203458523e-16
+    },
+    {
+      "country": "usa",
+      "code": "f_score",
+      "rows": 18413,
+      "max_abs_error": 1.0755285551056204e-16
+    },
+    {
+      "country": "usa",
+      "code": "sale_gr1",
+      "rows": 18693,
+      "max_abs_error": 1.0928757898653885e-16
+    },
+    {
+      "country": "usa",
+      "code": "niq_at_chg1",
+      "rows": 14525,
+      "max_abs_error": 1.0928757898653885e-16
+    },
+    {
+      "country": "usa",
+      "code": "niq_su",
+      "rows": 15394,
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "country": "usa",
+      "code": "ret_12_1",
+      "rows": 26002,
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "country": "usa",
+      "code": "ret_1_0",
+      "rows": 26276,
+      "max_abs_error": 1.1557595158695477e-16
+    }
+  ],
+  "rows": 1584,
+  "primary": 96,
+  "periods": {
+    "2013-25": [
+      "2013-02-01",
+      "2025-12-31"
+    ],
+    "2013-19": [
+      "2013-02-01",
+      "2019-12-31"
+    ],
+    "2020-25": [
+      "2020-01-01",
+      "2025-12-31"
+    ],
+    "2000-12": [
+      "2000-01-01",
+      "2012-12-31"
+    ]
+  },
+  "cost_base": [
+    10,
+    10
+  ],
+  "cost_sens": [
+    [
+      0,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      25
+    ],
+    [
+      25,
+      50
+    ],
+    [
+      50,
+      50
+    ]
+  ],
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "note": "Outputs are arithmetic excess diagnostics, not executable returns. No original data published."
+}
