@@ -12,3 +12,16 @@ ChatGPT를 기본 탐색·토론·지식 통합 환경으로 사용한다. Codex
 원격 이전 상태는 [archive/v1](https://github.com/degong2-code/ai-investment-office/tree/archive/v1)에 보존했다. 과거 문서와 코드, 가설은 참고 자료일 뿐 새 프로젝트의 지침이나 필수 복원 대상이 아니다. 기존 로컬 미푸시 작업은 별도 보존이 필요하다.
 
 시작 시 AGENTS.md와 CURRENT_STATE.md를 읽는다.
+
+## 연구의 기본 범위
+한국·미국의 개별 주식과 ETF, 단기·중기·장기 복합 운용을 연구한다. 자산 증식이 최우선이며 개별 거래의 손실과 변동성은 감수할 수 있다. 다만 전략 및 전체 포트폴리오의 지속적인 성장과 심각한 자본 손실 방지를 함께 평가한다. 현금 보유와 비투자 판단도 연구한다. 사용자 시간 투입은 가능한 한 줄인다. 구체적인 재무조건은 초기 연구에서 제외하고 실전 운용상 필요한 경우에만 비공개로 고려한다.
+
+## 문서 안내
+- [AGENTS.md](AGENTS.md): 목적·공통 원칙 및 적응형 운영
+- [CURRENT_STATE.md](CURRENT_STATE.md): 현재 상태와 다음 연구 후보
+- [ROADMAP.md](ROADMAP.md): 변경 가능한 연구 지도
+- [RESEARCH_FRAMEWORK.md](RESEARCH_FRAMEWORK.md): 잠정 연구·평가·지식 관리 프레임워크
+- [knowledge/INDEX.md](knowledge/INDEX.md): 통합 지식
+- [research/INDEX.md](research/INDEX.md): 연구 및 검증 기록
+
+로드맵과 프레임워크는 수단이며 더 효과적인 방향을 발견하면 수정·대체·폐기할 수 있다. 연구 방법론이나 전략을 단일 방식으로 고정하지 않는다.
