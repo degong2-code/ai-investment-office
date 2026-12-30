@@ -11,3 +11,4 @@
 - 2026-12-30 [YIR-002 — 대표 투자 방법의 비교와 실증 후보](YIR-002_INVESTMENT_METHODS_COMPARISON.md): 실제 규칙 후보·문헌 수치/반례·공개 JKP 데이터 경로 및 후속 실증 요청. 자체 백테스트 미수행. [통합 지식](../knowledge/INVESTMENT_METHODS_AND_IMPLEMENTATION.md).
 - 2026-12-30 [YIR-003 — 한국·미국 JKP 공통 기준 선별 신호 실증](YIR-003_JKP_CROSS_MARKET_EVIDENCE.md): 60 ZIP·3 가중·8 신호, 155개월 공통 자료 직접 집계/검산, 기간 및 가중별 차이, 신뢰구간 및 비용 한계. 집계 실증만, 개별 거래 백테스트 및 실전 미수행.
 - 2026-12-30 [YIR-004 — 개별 종목 데이터 실현 가능성과 정보 시점 검증](YIR-004_INDIVIDUAL_STOCK_DATA_FEASIBILITY.md): FSC·DART 문서/파일 목록·접근 실패, 미국 EDGAR·OSAP·AV 데모 실제 응답 및 재무 시점 진단, 권리·거래 데이터 한계. 전략 실증 미수행. [통합 지식](../knowledge/POINT_IN_TIME_STOCK_DATA.md).
+- 2026-12-30 [YIR-005 — 가격·거래량·수급 및 일별 시장 타이밍 실증](YIR-005_MARKET_TIMING_AND_FLOW.md): JKP 양국 시장 및 FF 미국 실제 일별 집계·현금·비용·노출 비교, 672행 및 검산, 기간·지연·고승률 반례. 개별주/실거래 미수행. [통합 지식](../knowledge/MARKET_TIMING_AND_TRADING_FLOW.md).
