@@ -1,0 +1,35 @@
+{
+  "cik": 320193,
+  "us_gaap_tags": 512,
+  "recent_submission_count": 1000,
+  "changed_groups_since_2022": 34,
+  "facts_sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+  "submissions_sha256": "221a81c10669d7a810d5ced67d05a99b87751a0ea497564b2c52ac51786ee0b6",
+  "examples": {
+    "deferred_revenue_recognized_early": {
+      "filed": "2023-11-03",
+      "accepted": "2023-11-02T22:08:27.000Z",
+      "accn": "0000320193-23-000106",
+      "val": 8200000000
+    },
+    "deferred_revenue_recognized_later": {
+      "filed": "2025-10-31",
+      "accepted": "2025-10-31T10:01:26.000Z",
+      "accn": "0000320193-25-000079",
+      "val": 8169000000
+    },
+    "FY2025_income_before": null,
+    "FY2025_income_after": {
+      "filed": "2025-10-31",
+      "accepted": "2025-10-31T10:01:26.000Z",
+      "accn": "0000320193-25-000079",
+      "val": 112010000000
+    },
+    "FY2025_income_later": {
+      "filed": "2026-11-03",
+      "accepted": "2026-11-03T13:05:15.000Z",
+      "accn": "0000320193-26-000026",
+      "val": 112010000000
+    }
+  }
+}
