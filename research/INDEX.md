@@ -1,7 +1,10 @@
 # 연구 기록 색인
 
-초기 상태: 새 프로젝트의 투자 연구·실증 기록은 아직 없다. 초기 설계는 [연구 프레임워크](../RESEARCH_FRAMEWORK.md), [로드맵](../ROADMAP.md), [현재 상태](../CURRENT_STATE.md)에 기록한다.
+초기 설계는 [연구 프레임워크](../RESEARCH_FRAMEWORK.md), [로드맵](../ROADMAP.md), [현재 상태](../CURRENT_STATE.md)에 기록한다.
 
 의미 있는 탐색·비교·실증 결과를 필요에 따라 이 색인에서 연결한다. 연구 질문·목적, 직접 근거와 버전·시점·권리, 방법·조건, 결과와 실패·한계, 판단 변화, 재현/후속 자료를 과제에 맞춰 보존한다. 단순 대화를 전부 보고서로 만들지 않는다. 통합 지식 변화는 [지식 색인](../knowledge/INDEX.md)에도 연결한다.
 
 이전 프로젝트 [archive/v1](https://github.com/degong2-code/ai-investment-office/tree/archive/v1)은 선택적으로 재사용 가능하다. 자동 계승하거나 새 연구의 검증 결과로 취급하지 않는다. 공개 저장소에는 개인정보, 계좌 정보, 권리 없는 원자료를 기록하지 않는다.
+
+## 신규 연구
+- 2026-12-30 [YIR-001 — 주식 수익의 원천, 개인의 경쟁우위와 AI의 투자 가치](YIR-001_RETURN_SOURCES_AI_EDGE.md): 대표 연구·반증·한국/미국 차이·공개 재사용 자산 탐색. 문헌 기반, 자체 백테스트/실전 미수행. [통합 지식](../knowledge/RETURN_SOURCES_AND_DECISIONS.md).
