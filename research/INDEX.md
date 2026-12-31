@@ -13,3 +13,4 @@
 - 2026-12-30 [YIR-004 — 개별 종목 데이터 실현 가능성과 정보 시점 검증](YIR-004_INDIVIDUAL_STOCK_DATA_FEASIBILITY.md): FSC·DART 문서/파일 목록·접근 실패, 미국 EDGAR·OSAP·AV 데모 실제 응답 및 재무 시점 진단, 권리·거래 데이터 한계. 전략 실증 미수행. [통합 지식](../knowledge/POINT_IN_TIME_STOCK_DATA.md).
 - 2026-12-30 [YIR-005 — 가격·거래량·수급 및 일별 시장 타이밍 실증](YIR-005_MARKET_TIMING_AND_FLOW.md): JKP 양국 시장 및 FF 미국 실제 일별 집계·현금·비용·노출 비교, 672행 및 검산, 기간·지연·고승률 반례. 개별주/실거래 미수행. [통합 지식](../knowledge/MARKET_TIMING_AND_TRADING_FLOW.md).
 - 2026-12-31 [YIR-006 — 종목선정×시장 타이밍의 결합 증분 및 원천 시점 감사](YIR-006_SELECTION_TIMING_INTERACTION.md): JKP 52 ZIP, 주 96 및 총 1,584행 비교, 동일노출·비용 분해·기간/가중·월초 민감도, 미래 수익률 관측 필터 위험. 실제 투자상품/개별주/PIT 체결 미검증. [통합 지식](../knowledge/SELECTION_TIMING_INTERACTION.md).
+- 2026-12-31 [YIR-007 — 기업 실적·기대 및 업종별 가치와 거시 빈티지](YIR-007_EARNINGS_EXPECTATIONS_AND_SECTOR_DRIVERS.md): SEC 8 JSON, 동일 태그 7개/145개 분기 예측오차·검산·반례, 가이던스와 공식 최초/개정 발표 사례, 업종별 후보 및 시장 기대 분리. 가격/투자수익률 미검증. [통합 지식](../knowledge/EARNINGS_EXPECTATIONS_AND_SECTOR_DRIVERS.md).
