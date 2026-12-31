@@ -1,0 +1,477 @@
+{
+  "study": "nonrepresentative selected issuer disclosure diagnostic",
+  "labels": [
+    "2019-01-01",
+    "2025-10-31",
+    "2025-12-31"
+  ],
+  "latest_audit_cutoff": "2026-12-31",
+  "inputs": {
+    "AAPL": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "bytes": 3859564,
+      "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+      "entity": "Apple Inc.",
+      "ni_periods": 55,
+      "assets_periods": 71,
+      "labels": 20,
+      "rows": 20,
+      "excluded_ambiguous": 0,
+      "missing_inputs": 0
+    },
+    "MSFT": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "bytes": 4938072,
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "entity": "MICROSOFT CORP",
+      "ni_periods": 55,
+      "assets_periods": 70,
+      "labels": 20,
+      "rows": 20,
+      "excluded_ambiguous": 0,
+      "missing_inputs": 0
+    },
+    "NVDA": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "bytes": 4146627,
+      "sha256": "7988499a02062e73c52c5e49154dcd9c69f82a1d0809af3b5432f087e701de66",
+      "entity": "NVIDIA CORP",
+      "ni_periods": 56,
+      "assets_periods": 71,
+      "labels": 21,
+      "rows": 21,
+      "excluded_ambiguous": 0,
+      "missing_inputs": 0
+    },
+    "JPM": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "bytes": 8260517,
+      "sha256": "1b613fa67cac30ee5688b7d434b5a1d216fae39539b22bce7cf2296da17676fe",
+      "entity": "JPMORGAN CHASE & CO",
+      "ni_periods": 56,
+      "assets_periods": 71,
+      "labels": 21,
+      "rows": 21,
+      "excluded_ambiguous": 0,
+      "missing_inputs": 0
+    },
+    "CAT": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000018230.json",
+      "bytes": 5937122,
+      "sha256": "0fe50d57bf90ee91f2997ca309353b4b86c2adc192ba9c469623ea7c2f52cfb7",
+      "entity": "CATERPILLAR INC",
+      "ni_periods": 11,
+      "assets_periods": 72,
+      "labels": 0,
+      "rows": 0,
+      "excluded_ambiguous": 0,
+      "missing_inputs": 0,
+      "alternative_tag_10Q_rows_2019_to_label_end": {
+        "NetIncomeLoss": 0,
+        "NetIncomeLossAvailableToCommonStockholdersBasic": 70,
+        "ProfitLoss": 70
+      }
+    },
+    "XOM": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000034088.json",
+      "bytes": 3122723,
+      "sha256": "9b95535419e5662e3deed01de803e83deead477a4c81316e1c45186368fdd8b8",
+      "entity": "Exxon Mobil Corporation",
+      "ni_periods": 54,
+      "assets_periods": 69,
+      "labels": 21,
+      "rows": 21,
+      "excluded_ambiguous": 0,
+      "missing_inputs": 0
+    },
+    "WMT": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "bytes": 3818425,
+      "sha256": "05aff527f9a1343daa31292b3747885b9dc4dade59223c65e2e142698f9fe93b",
+      "entity": "Walmart Inc.",
+      "ni_periods": 56,
+      "assets_periods": 74,
+      "labels": 21,
+      "rows": 21,
+      "excluded_ambiguous": 0,
+      "missing_inputs": 0
+    },
+    "JNJ": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+      "bytes": 4218885,
+      "sha256": "9ce98e50414e9a6704eaf485e1868c2298c6ae36acc85a82c0a3737485303be7",
+      "entity": "Johnson & Johnson",
+      "ni_periods": 46,
+      "assets_periods": 71,
+      "labels": 21,
+      "rows": 21,
+      "excluded_ambiguous": 0,
+      "missing_inputs": 0
+    }
+  },
+  "excluded": [],
+  "all": {
+    "n": 145,
+    "label_changes": 0,
+    "prior_vintage_changes": 0,
+    "median_last_age_days": 92,
+    "median_filing_lag_days": 32,
+    "seasonal": {
+      "mae_usd": 3504268965.5172415,
+      "mae_asset_bp": 181.6474391104091,
+      "median_ae_asset_bp": 77.88595271210015,
+      "better_than_seasonal": 0,
+      "worse_than_seasonal": 0
+    },
+    "persistence": {
+      "mae_usd": 3464310344.827586,
+      "mae_asset_bp": 164.40872531792786,
+      "median_ae_asset_bp": 72.80462594001858,
+      "better_than_seasonal": 74,
+      "worse_than_seasonal": 71
+    },
+    "half": {
+      "mae_usd": 2993420689.6551723,
+      "mae_asset_bp": 153.54765037096146,
+      "median_ae_asset_bp": 73.73956626719782,
+      "better_than_seasonal": 87,
+      "worse_than_seasonal": 58
+    }
+  },
+  "by_issuer": {
+    "AAPL": {
+      "n": 20,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 91.0,
+      "median_filing_lag_days": 34.0,
+      "seasonal": {
+        "mae_usd": 3197500000,
+        "mae_asset_bp": 92.48676721602735,
+        "median_ae_asset_bp": 60.22889769913901,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 2851200000,
+        "mae_asset_bp": 82.02667884450646,
+        "median_ae_asset_bp": 70.94212994797442,
+        "better_than_seasonal": 10,
+        "worse_than_seasonal": 10
+      },
+      "half": {
+        "mae_usd": 2491050000.0,
+        "mae_asset_bp": 72.03111854836379,
+        "median_ae_asset_bp": 49.44028394956514,
+        "better_than_seasonal": 11,
+        "worse_than_seasonal": 9
+      }
+    },
+    "MSFT": {
+      "n": 20,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 92.0,
+      "median_filing_lag_days": 26.0,
+      "seasonal": {
+        "mae_usd": 3179450000,
+        "mae_asset_bp": 86.9878110108613,
+        "median_ae_asset_bp": 75.06083915223448,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 2237500000,
+        "mae_asset_bp": 68.76923474207139,
+        "median_ae_asset_bp": 40.287116366469455,
+        "better_than_seasonal": 15,
+        "worse_than_seasonal": 5
+      },
+      "half": {
+        "mae_usd": 2115225000.0,
+        "mae_asset_bp": 61.35995728705548,
+        "median_ae_asset_bp": 60.42158512996986,
+        "better_than_seasonal": 17,
+        "worse_than_seasonal": 3
+      }
+    },
+    "NVDA": {
+      "n": 21,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 91,
+      "median_filing_lag_days": 24,
+      "seasonal": {
+        "mae_usd": 4027809523.8095236,
+        "mae_asset_bp": 638.715684318241,
+        "median_ae_asset_bp": 391.5555238570716,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 1931380952.3809524,
+        "mae_asset_bp": 376.6526803726863,
+        "median_ae_asset_bp": 314.90035291675315,
+        "better_than_seasonal": 15,
+        "worse_than_seasonal": 6
+      },
+      "half": {
+        "mae_usd": 2604404761.904762,
+        "mae_asset_bp": 447.77571330746997,
+        "median_ae_asset_bp": 347.47412191453594,
+        "better_than_seasonal": 16,
+        "worse_than_seasonal": 5
+      }
+    },
+    "JPM": {
+      "n": 21,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 92,
+      "median_filing_lag_days": 33,
+      "seasonal": {
+        "mae_usd": 3358904761.904762,
+        "mae_asset_bp": 9.53212407070301,
+        "median_ae_asset_bp": 7.255861597996812,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 3766619047.6190476,
+        "mae_asset_bp": 10.55647091042035,
+        "median_ae_asset_bp": 7.040313372170766,
+        "better_than_seasonal": 10,
+        "worse_than_seasonal": 11
+      },
+      "half": {
+        "mae_usd": 2794000000.0,
+        "mae_asset_bp": 7.925941864307442,
+        "median_ae_asset_bp": 5.048270541923334,
+        "better_than_seasonal": 12,
+        "worse_than_seasonal": 9
+      }
+    },
+    "CAT": {
+      "n": 0
+    },
+    "XOM": {
+      "n": 21,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 92,
+      "median_filing_lag_days": 35,
+      "seasonal": {
+        "mae_usd": 4658904761.904762,
+        "mae_asset_bp": 129.2511876098628,
+        "median_ae_asset_bp": 85.30042490772406,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 3652571428.571429,
+        "mae_asset_bp": 100.74844903887806,
+        "median_ae_asset_bp": 49.21595427066996,
+        "better_than_seasonal": 11,
+        "worse_than_seasonal": 10
+      },
+      "half": {
+        "mae_usd": 3464690476.1904764,
+        "mae_asset_bp": 96.22861389983326,
+        "median_ae_asset_bp": 73.73956626719782,
+        "better_than_seasonal": 16,
+        "worse_than_seasonal": 5
+      }
+    },
+    "WMT": {
+      "n": 21,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 92,
+      "median_filing_lag_days": 33,
+      "seasonal": {
+        "mae_usd": 2170809523.8095236,
+        "mae_asset_bp": 88.43779920080999,
+        "median_ae_asset_bp": 85.09675039404407,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 2759952380.952381,
+        "mae_asset_bp": 111.55504302514115,
+        "median_ae_asset_bp": 116.70645621146282,
+        "better_than_seasonal": 8,
+        "worse_than_seasonal": 13
+      },
+      "half": {
+        "mae_usd": 2207190476.1904764,
+        "mae_asset_bp": 89.45222573398118,
+        "median_ae_asset_bp": 85.13674099598268,
+        "better_than_seasonal": 10,
+        "worse_than_seasonal": 11
+      }
+    },
+    "JNJ": {
+      "n": 21,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 91,
+      "median_filing_lag_days": 26,
+      "seasonal": {
+        "mae_usd": 3906428571.428571,
+        "mae_asset_bp": 217.36735272759964,
+        "median_ae_asset_bp": 113.71385275918676,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 6963333333.333333,
+        "mae_asset_bp": 392.07530424182573,
+        "median_ae_asset_bp": 238.7927768657659,
+        "better_than_seasonal": 5,
+        "worse_than_seasonal": 16
+      },
+      "half": {
+        "mae_usd": 5211642857.142858,
+        "mae_asset_bp": 291.7883521982665,
+        "median_ae_asset_bp": 149.94718552424106,
+        "better_than_seasonal": 5,
+        "worse_than_seasonal": 16
+      }
+    }
+  },
+  "subperiod": {
+    "2019-22": {
+      "n": 84,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 92.0,
+      "median_filing_lag_days": 32.0,
+      "seasonal": {
+        "mae_usd": 2957023809.5238094,
+        "mae_asset_bp": 124.44105542473359,
+        "median_ae_asset_bp": 81.38635115057482,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 2602416666.6666665,
+        "mae_asset_bp": 114.58702127370378,
+        "median_ae_asset_bp": 64.91820461602248,
+        "better_than_seasonal": 45,
+        "worse_than_seasonal": 39
+      },
+      "half": {
+        "mae_usd": 2314589285.714286,
+        "mae_asset_bp": 102.932987214337,
+        "median_ae_asset_bp": 73.5224852840901,
+        "better_than_seasonal": 53,
+        "worse_than_seasonal": 31
+      }
+    },
+    "2023-25": {
+      "n": 61,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 92,
+      "median_filing_lag_days": 31,
+      "seasonal": {
+        "mae_usd": 4257852459.0163937,
+        "mae_asset_bp": 260.42344287429006,
+        "median_ae_asset_bp": 66.14061044440791,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 4651180327.868853,
+        "mae_asset_bp": 233.01566203456431,
+        "median_ae_asset_bp": 83.09676351809047,
+        "better_than_seasonal": 29,
+        "worse_than_seasonal": 32
+      },
+      "half": {
+        "mae_usd": 3928204918.032787,
+        "mae_asset_bp": 223.24653078336235,
+        "median_ae_asset_bp": 75.1881761723979,
+        "better_than_seasonal": 34,
+        "worse_than_seasonal": 27
+      }
+    },
+    "ex_NVDA": {
+      "n": 124,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 92.0,
+      "median_filing_lag_days": 32.5,
+      "seasonal": {
+        "mae_usd": 3415604838.709677,
+        "mae_asset_bp": 104.24072016392142,
+        "median_ae_asset_bp": 65.89393595493235,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 3723919354.83871,
+        "mae_asset_bp": 128.46418454252523,
+        "median_ae_asset_bp": 57.478903237016794,
+        "better_than_seasonal": 59,
+        "worse_than_seasonal": 65
+      },
+      "half": {
+        "mae_usd": 3059302419.354839,
+        "mae_asset_bp": 103.71870422848824,
+        "median_ae_asset_bp": 54.80615166394085,
+        "better_than_seasonal": 71,
+        "worse_than_seasonal": 53
+      }
+    },
+    "ex_JPM": {
+      "n": 124,
+      "label_changes": 0,
+      "prior_vintage_changes": 0,
+      "median_last_age_days": 92.0,
+      "median_filing_lag_days": 31.0,
+      "seasonal": {
+        "mae_usd": 3528887096.774194,
+        "mae_asset_bp": 210.79600052842383,
+        "median_ae_asset_bp": 97.34086627342899,
+        "better_than_seasonal": 0,
+        "worse_than_seasonal": 0
+      },
+      "persistence": {
+        "mae_usd": 3413112903.225806,
+        "mae_asset_bp": 190.46434904823155,
+        "median_ae_asset_bp": 109.86517269030796,
+        "better_than_seasonal": 64,
+        "worse_than_seasonal": 60
+      },
+      "half": {
+        "mae_usd": 3027193548.387097,
+        "mae_asset_bp": 178.2093913277335,
+        "median_ae_asset_bp": 86.08564504491935,
+        "better_than_seasonal": 75,
+        "worse_than_seasonal": 49
+      }
+    }
+  },
+  "checks": {
+    "prefix_unchanged": 145,
+    "csv_formula_and_date": 145,
+    "primary_release_or_filing_anchors": [
+      [
+        "2024-07-28",
+        16599000000,
+        "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2025/"
+      ],
+      [
+        "2024-10-27",
+        19309000000,
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/R2.htm"
+      ],
+      [
+        "2025-04-27",
+        18775000000,
+        "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2026/"
+      ]
+    ]
+  }
+}
